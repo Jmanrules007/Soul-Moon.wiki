@@ -16,7 +16,7 @@
       - Wand of healing
         - She pulls out a 2ft light blue wand with 6 red rings around it. "The rings indicate number of charges available. Each one equals a single casting of the cure wounds spell. Each dawn it regains charges. If you ever empty its charges there is a small chance of the wand breaking. It is a bit pricey though at 100pp."
 
-# 5/20/2020
+# 2020-05-20
 
 - Escaped the Stygian Sea
 - Advanced to 6th level!
