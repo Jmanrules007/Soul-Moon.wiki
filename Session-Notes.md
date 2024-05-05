@@ -87,3 +87,11 @@
 
 - Escaped the Stygian Sea
 - Advanced to 6th level!
+
+# 2020-09-16
+- Shop thievery
+  - You find 2 wands, 3 rings, multiple potions, a book of spell scrolls, and 300gp plus the soul coin we spent there
+
+# 2020-10-20
+- Defeated clockwork kraken
+  - It bears the mark of Lady BlackEyes
