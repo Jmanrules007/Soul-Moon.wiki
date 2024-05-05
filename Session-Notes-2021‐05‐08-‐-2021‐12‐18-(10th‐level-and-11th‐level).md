@@ -532,7 +532,7 @@
 - Decided instead to reconvene in the surface town so we can all meet up
   - Plan is for Isari to cast Control Weather and dissipate the surface red mist, which would make it easier for us to confront Beelzebufo
 
-# /2021-12-18
+# 2021-12-18
 - Isari dispersed mist at dawn with Control Weather
 - As the red mist disappears, a familiar fog drops over the city
 - Everyone in the city freezes in place except children (and us)
