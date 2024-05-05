@@ -1,0 +1,189 @@
+# 2021-02-09
+- At sea
+  - Chase kept watch overnight
+    - 4-5 days away from Bigwitch Landing
+    - Found person overboard on broken pieces of wood
+    - Alec's new character Kree’madyl
+      - Aarakocra knight
+    - Call from Lady BlackEyes
+      - APB for a gnome named Toser Fonginair
+      - a boot for a hat on his head
+      - Responsible for the death of a child
+      - Call literally for his head
+      - 100 pp reward per crew member
+- Bigwitch Landing
+  - Gigantic port city
+  - “Meet the one with the silver pall at the Bar Upon the Shore”
+    - Docking our ship at the east-most beaches past the ruined bridge
+    - Asked dockhand about the bar location: past the ruins at the parallel west-facing docks
+  - SS Cinder docked in our spot
+  - Neutral territory not affiliated with the pirates or the navy
+  - Snow’s Shops of Curiosities and Disappointments
+    - Magic item shop
+    - Associated with the Silver Paws
+    - Items
+      - Bowl of Forgetfulness: those who hold it forget the events of the last minute
+      - Sword of Mercy
+        - Cursed magic item
+        - Targets can’t go below 1 hp
+      - Circlet of Magic Item Detection
+        - Always aware of closest magical item, which is itself, and constantly alerts the wearer of this fact
+      - Gloves (?)
+        - +1 to attack and hit with unarmed strikes
+        - 1 gp
+        - Appears to make the enchanted items weaker and prone to breaking
+      - Stone of Voice Amplification
+        - Thaumaturgy-style voice amplification
+        - 2 sp
+      - Mariner’s Armor
+        - 100 gp
+      - Ring of Feather Falling
+        - 200 gp
+      - Ring of Protection
+        - 200 gp
+      - Bracers of Defense
+        - 250 gp
+        - Paid half up-front
+        - 1 month to make
+      - Traded my Ring of Spell Storing for the Ring of Feather Falling and Ring of Protection
+      - Bought a Stone of Voice Amplification for Isari
+      - Bought potions for Kal
+  - Bar Upon the Shore
+    - Coal
+      - Black tabaxi
+      - Lost father and nephew
+      - Silver Paw pin on hat
+      - Leader of this chapter of the Silver Paws
+      - A ship crew was captured and is being sold to slavery
+      - Members of the Steadfast Trees were taken from their home and also are being sold into slavery
+      - Asking our party to make a deal to buy back enslaved people for 4000 pp as a first operation to form a pact between the pirates and the Silver Paws
+      - Some organization is trading in nonhuman races as slaves
+      - Slaves are broken and it’s unclear whether they can be restored
+      - Auction house is hidden in a ruined temple
+
+# 2021-02-23
+- Tavern
+  - Looking for 4 Silver Paw tabaxi at the auction
+    - Gale of the Storm (“Gale”)
+      - Grey fur tiger markings
+    - Art of the Shadows (“Shadow”)
+      - Black female
+    - Call of the Owl (“Owl”)
+      - White with grey speckles
+    - Prime Canvas (“Canvas”)
+      - Tan fur
+  - Relkul bought a barrel of vodka with party gold
+    - Took to ship
+  - Isari was poisoned!
+  - Chase attacked someone suspicious!
+    - Chase and Isari killed him!
+    - Shortsword with poison-coated scabbard
+    - Light crossbow with 10 bolts (poison-coated)
+    - 10 gp (pocketed)
+    - Note: “I cannot speak from a fire, do you have ale”
+    - Hip has uncorked bottle to coat the crossbow bolts (enough to apply poison to 10 more bolts)
+    - Isari found 3 assassin’s blood doses
+      - DC 10 con saving throw, failed save, take 1d12 poison damage and poisoned for 24 hours (half on success and not poisoned)
+      - Worth 150gp apiece
+- Next day town prep
+  - Chase sold full plate and tridents
+    - 4 plate armor: sells for 1500gp apiece, offering to buy for 1000gp apiece
+    - 3 +1 tridents: 300gp apiece
+    - +5500gp and a +1 greataxe for Kal
+  - 95gp to have fine clothing altered to specifications
+    - Chase gave 200gp
+    - Chase gave Isari another 200gp and she ordered a revamped outfit for Kal
+- Auction House
+  - Auction room
+    - 5 nobles with bodyguards
+    - Auctioneer (black beard)
+    - 3 guards in armor
+    - Chase’s mother Reedsin is on display
+      - Clad in infernal iron collar with blue infernal writing
+        - Granting magical abilities and controlling her mind
+      - Eyes look wrong
+    - Walks, Gnarled Root, Quills behind her
+    - Multiple unfamiliar tabaxi up front
+    - One cage covered with cloth
+      - It’s Hars! They’re a changeling!
+    - auctions:
+      - Reedsin: won for 375gp
+      - Chase intimidated two other nobles out of bidding on the tabaxi
+      - Isari won three aarakocra (450gp total)
+      - Tabaxi x8
+        - Isari immediately upped the bid from 100gp starting to 500gp apiece
+        - Isari won for 1500gp apiece (12000gp total)
+      - Hars
+        - Isari won for 1500gp
+    - Chase was knocked unconscious
+    - Party finished combat and revived Chase
+
+# 2021-04-10
+- Auction house
+  - Chase took some potions and went outside to look for tabaxi
+  - Everyone was rounded up outside by Coal of the Silver Paws
+  - Hars freed by Coal
+  - Picked up all the money we spent plus the money from the other auctioneers
+    - +250pp
+    - Gave the borrowed funds to Coal
+  - Left the final prisoner with Coal (they won’t last the night)
+  - On the way back, ran into an elven child crying for help
+    - Father went missing
+    - Mysterious storm cloud persisting on the mountaintop
+    - Chase gave money to help him for the evening
+      - -10gp
+- Boon
+  - Chase’s unarmed strikes are +1 weapons
+- Ship
+  - Isari reaches out to Zariel
+  - Long rest
+- Kid’s apartment complex
+  - Kid is Daryl
+  - With mother Clara
+  - Father Zindan is missing
+  - We were given the route that Zindan would have traveled on
+  - Occasional snowstorms
+  - Recommend renting horses for travel
+    - Mr Chevy: run of the mill horses (DMG prices and features)
+    - Mr Ford: specializes in mustangs (faster) and broncos (carry more weight)
+  - Coffee is new to us
+    - Chase took .25 pounds of whole coffee beans
+- Town
+  - Hars bought an arcane focus
+  - Gave money to Hars for materials required for teleportation circle spell
+    - -50gp
+  - Paid for use of Snow’s teleportation circle
+    - -2pp
+  - Kal bought hot chocolate supplies
+  - Went back to seamstress for warm clothing
+    - Weather-proofed ponchos
+      - -3gp apiece
+  - Rented two draft horses and a cart
+    - -11gp
+    - names: Silverado and Tahoe
+- Trek up the mountain
+  - Nothing on first two nights’ watch
+  - Third night, SNOWGOLEM FIGHT
+    - Chase got 8 temp hp and bless (d4 attack/saving throw bonus)
+
+# 2021-04-24
+- Found wrecked wagons and dead bodies
+- Found Zindan!
+- Dragons and snow people found us!
+- DRAGON FIGHT
+  - WE KILLED DAGRON
+- Zindan was killed in one hit by evil snowmen
+  - Hoping we can get him revived in town with enough coin
+- Chase went mountain climbing to find the hoard
+  - Exhausted, but found it!
+  - More gold than will fit in the bag of holding
+    - 100 platinum pieces and a shit ton of gold
+      - Bag can hold another 15550 gold pieces
+      - I pocketed the platinum and put the gold in the party ledger
+  - Also found an almost assuredly cursed spear
+    - It gave me nasty frostbite when I grabbed it
+    - Then it tried to float and stab me
+    - Had to stuff it in the bag of holding
+- Dragon harvest
+  - gallstones: Ioun stones of fortitude, reserve, and self-preservation
+- Advanced to 10th level!
