@@ -59,7 +59,7 @@
     - Half-elf
     - Friend to Odalis
 
-2020-05-15
+# 2020-05-15
 - Xaltrax Castle
   - Arrival
     - As you all start to rouse from your brief respites, you hear one of the skeletons shout from the deck of the Bathýs: “Land ho!”
