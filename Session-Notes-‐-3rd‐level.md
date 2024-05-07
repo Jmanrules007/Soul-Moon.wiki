@@ -10,10 +10,11 @@
     - Chase passes the horn to Isari and says "“I figured if anyone could make a tune come out of that thing, it’d be our troubadour”, and so starts the Chasari back-and-forth
 - We're going to follow the X's to see if there's more treasure!
   - Chase is excited! "On The Trail We Blaze" is inexplicably playing in the background
-- We found smoke and murmuring voices at the first X. The party, sans Isari, decide to start being stealthy. Isari supposedly didn't hear this decision and started playing her lute, like a dumbass (note written by Tea).
+- We found smoke and murmuring voices at the first X. The party, sans Isari, decide to start being stealthy. Isari supposedly didn't hear this decision and started playing her lute, like a dumbass (note written by Tea)
   - We're detected! Oh no! Who could've seen this coming! (I'm sorry - Tea)
-    - Chase succeeds the stealth check (only Chase understands Goblin), Odalis and Isari are spotted! Isari loudly gives Chase shit for hiding, she and Odalis snark the Goblins+their Bugbear commander. Combat ensues.
-    - This encounter is where "Kitty" and "Cheshire" originated from! Nothing else really notable happens except Chase misses all of their attacks.
+    - Chase succeeds the stealth check (only Chase understands Goblin), Odalis and Isari are spotted! Isari loudly gives Chase shit for hiding, she and Odalis snark the Goblins+their Bugbear commander. Combat ensues
+    - This encounter is where "Kitty" and "Cheshire" originated from! Chase doesn't land most attacks and gets downed, but not much else happened
+    - Bugbear says ""The chiefs and their boss will make you pay." when Isari lands the final blow
 ***
 
 ***
