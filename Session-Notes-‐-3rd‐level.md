@@ -5,7 +5,7 @@
    - We met eachother and Mead at a banquet of which we and one of his retainers were the only guests. He acknowledged the small names we'd made for ourselves and hired us to retrieve a magical item (note: LINK) from the within the ruins of temple on a completely untouched island.
     - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
 - The party is accosted by Goblins set up on an extremely rickety 7t Watchtower.
- - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
+  - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
 
 ***
 
