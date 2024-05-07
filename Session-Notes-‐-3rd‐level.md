@@ -6,7 +6,7 @@
      - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
 - The party is accosted by Goblins set up on an extremely rickety 7ft tall watchtower.
   - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
-    - We quickly dispatch of the goblin with no issues, Odalis decapitates the final one.
+    - We quickly dispatch of the goblin with no issues, Odalis decapitates the final one. We loot a ram alarm horn from them, and so starts the Chasari back-and-forth
 
 ***
 
