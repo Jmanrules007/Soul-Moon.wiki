@@ -16,42 +16,24 @@
   - Ranger senses: 6 small fiends (spined devils), 1 medium, 1 large
   - Hezrou with a black metal band spiraled around its arm
 - DEVIL FIGHT
-  - Chase (21)
-    - Activated astral self while jumping down toward one barbed devil, hit with ice devil spear, it died after piercing plus cold damage (doesn’t appear to resist/immune cold), ran within 10 feet of Hezrou
-  - Kal (21)
-    - Rage and dash to catch up
-  - Hezrou, medium devil, spined devils: surprised
-  - Hars (12)
-    - Spiritual weapon 4th level hit a flyin’ guy
-  - Relkul (9)
-    - Flanked barbed devil with Kal and hit plus piercer plus sneak attack, insta-killed
-  - Isari (9)
-    - Dash, bardic inspiration to Kal
-  - Solandyr (9)
-    - Jumped out of apparatus, ran up
-  - Chase
-    - Failed stench save but is immune to poison, stunned hezrou, hit 4 times
-  - Kal
-    - Threw hand axes, killed one flying devil
-  - Hezrou: stunned
-  - Medium devil
-    - Made of shadows, missed attack on Chase
-  - Spined devils
-    - Missed attacks
-  - Hars
-    - Moved spiritual weapon, ran forward, cast lightning bolt through Kal at enemy
-  - Relkul
-    - Ran up to spined devil, fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
-  - Isari
-    - Eldritch blast three beams killed spined devil, Mantle of Inspiration to Solandyr, Relkul, and Kal, ran down side alley toward the hezrou
-  - Solandyr
-    - Ran beside Asari, tried to cast sunbeam, failed save against wild magic, removed 9 years of age
-  - Chase
-    - Hit shadow devil with ice devil spear, failed save and is slowed, hit and stunned hezrou
-  - Kal
-    - Cool sword did lots of damage, killed the hezrou! Metal spiral falls to the ground, hit shadow devil twice
-  - Shadow devil
-    - Attempted to phase through the wall, attacks of opportunity from Chase (crit) and Kal (dead)
+  - Chase activated astral self while jumping down toward one barbed devil, hit with ice devil spear, it died after piercing plus cold damage (doesn’t appear to resist/immune cold), ran within 10 feet of Hezrou
+  - Kal raged and dashed to catch up
+  - Hezrou, medium devil, spined devils all surprised at start of combat
+  - Hars cast _spiritual weapon_ at 4th level and hit one of the devils in flight
+  - Relkul flanked barbed devil with Kal and hit plus piercer plus sneak attack, insta-killed
+  - Isari dashed and gave a Bardic Inspiration to Kal
+  - Solandyr jumped out of apparatus and ran up
+  - Chase failed stench save but is immune to poison, stunned hezrou, hit 4 times
+  - Kal threw hand axes and killed a flying devil
+  - Medium devil made of shadows, missed attack on Chase
+  - Spined devils missed attacks
+  - Hars moved spiritual weapon, ran forward, cast lightning bolt through Kal at enemy
+  - Relkul ran up to spined devil, fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
+  - Isari cast _eldritch blast_, three beams hit and killed spined devil, Mantle of Inspiration to Solandyr, Relkul, and Kal, ran down side alley toward the hezrou
+  - Solandyr ran up beside Asari, tried to cast sunbeam, failed save against wild magic, removed 9 years of age
+  - Chase hit shadow devil with ice devil spear, failed save and is slowed, hit and stunned hezrou
+  - Kal's cool sword did lots of damage and killed the hezrou! Metal spiral falls to the ground, hit shadow devil twice
+  - Shadow devil attempted to phase through the wall, attacks of opportunity from Chase (crit) and Kal killed it
 - Solandyr is now 15 years old??
 - Isari dispelled the new portal
 - Solandyr shopping for augury and divination supplies
@@ -239,8 +221,7 @@
     - Cast Sunbeam on 4 ghosts + Chase: Captain, ghost 1, ghost 2, ghost 3, Chase all failed, lots of damage and blinded
   - Ghosts
     - One blind ghost used horrifying visage targets anyone in 60 feet that can see the ghost (Relkul isn’t here yet and Chase can’t see), Hars and Kal failed and are frightened, other two blind ghosts skipping turns, one used withering touch on Kal, hit for 19 necrotic damage (144/155), one hit Solandyr with withering touch
-  - Kal (12)
-    - Skipped turn, now immune to horrifying visage
+  - Kal skipped turn, now immune to horrifying visage
   - Hars (10)
     - Cast Sunbeam on two ghosts killing one, saved against Horrifying Visage
   - Relkul (8)
@@ -481,25 +462,13 @@
   - Some wolves
     - Cold breath on Chase, saved
     - One tried to run past, Chase hit with claws and stunned it
-  - Isari (11)
-    - Fire Storm crossing several enemies and Chase
-      - Chase succeeded, no damage
-      - Wiped the board of lots of enemies
+  - Isari cast _fire storm_, wiping out several enemies, Chase saved for no damage
     - Bardic Inspiration to Chase (d8)
-  - More wolves
-    - Ran past Chase and used cold breath on Kal
-  - Chase
-    - Killed one
-    - Hit another, stunned
-    - Hit more
-    - Ran up to the last wolf and blocked its path
-  - Kal
-    - Ran to stunned wolf
-    - Hit a bunch, killed it
-  - Hars
-    - Damaged last wolf
-  - Sol
-    - Fire bolt killed it
+  - Wolves ran past Chase and used cold breath on Kal
+  - Chase killed a wolf, stunned another, and blocked the path of a third
+  - Kal killed the stunned wolf
+  - Hars damaged the last wolf
+  - Sol cast _fire bolt_ to kill it
 - Kal skinned the wolves for pelts, Chase helped
   - Got 2 wolf pelts
 - Isari pressed ahead toward the dragon’s den
