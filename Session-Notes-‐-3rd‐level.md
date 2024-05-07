@@ -12,8 +12,8 @@
   - Chase is excited! "On The Trail We Blaze" is inexplicably playing in the background
 - We found smoke and murmuring voices at the first X. The party, sans Isari, decide to start being stealthy. Isari supposedly didn't hear this decision and started playing her lute, like a dumbass (note written by Tea).
   - We're detected! Oh no! Who could've seen this coming! (I'm sorry - Tea)
-    - Chase succeeds the stealth check (only Chase understands Goblin), Odalis and Isari are spotted! Isari loudly gives Chase shit for hiding, she and Odalis snark the Goblins+their Hobgoblin commander. Combat ensues.
-    - This encounter is where "Kitty" and "Cheshire" originated from!
+    - Chase succeeds the stealth check (only Chase understands Goblin), Odalis and Isari are spotted! Isari loudly gives Chase shit for hiding, she and Odalis snark the Goblins+their Bugbear commander. Combat ensues.
+    - This encounter is where "Kitty" and "Cheshire" originated from! Nothing else really notable happens except Chase misses all of their attacks.
 ***
 
 ***
