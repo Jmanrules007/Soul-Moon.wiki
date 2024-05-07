@@ -183,11 +183,14 @@
   - More gold than will fit in the bag of holding
     - 100 platinum pieces and a shit ton of gold
       - Bag can hold another 15550 gold pieces
-      - I pocketed the platinum and put the gold in the party ledger
-  - Also found an almost assuredly cursed spear
+      - Chase pocketed the platinum and put the gold in the party ledger
+  - Also found an almost assuredly cursed spear (note: LINK)
     - It gave me nasty frostbite when I grabbed it
     - Then it tried to float and stab me
     - Had to stuff it in the bag of holding
 - Dragon harvest
-  - gallstones: Ioun stones of fortitude, reserve, and self-preservation
+  - Gallstones: Ioun stones of fortitude, reserve, and self-preservation (Obtained by: )
+  - Dragon Tongue: +2 bonus to verbal charisma checks (Obtained by: Isari)
+  - Dragon Scale (enough for armour sets): +2 AC bonus, advantage on magical saving throws
+    - Everyone except for Isari got Dragon Scale Armour, Isari got accessories which only gave the second trait
 - Advanced to 10th level!
