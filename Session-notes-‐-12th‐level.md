@@ -1,7 +1,7 @@
 # 2022-01-01
 - 12th level!
-  - Chase took a level in ranger!
-- Gave tuning forks to Solandyr to identify
+  - Chase took a level in ranger
+- Gave tuning forks to Solandyr to _identify_
 - Group voted to hunt down Beelzebufo after mists were dissipated and before it could regroup
 - Kal found his ancestral sword and wrapped it in magical cloths to prevent telepathic speech
   - But then drew the sword when the guards tried to stop him from taking it
@@ -14,66 +14,45 @@
   - stealth 20, investigation 22: three spiky winged devils wielding spears
   - Chase climbed the building, sees another spined devil
   - Ranger senses: 6 small fiends (spined devils), 1 medium, 1 large
+  - Hezrou with a black metal band spiraled around its arm
 - DEVIL FIGHT
   - Chase (21)
-    - Sees Hezrou with a black metal band spiraled around its arm
-    - Activated astral self while jumping down toward one barbed devil, failed save, took force damage
-    - Hit with ice devil spear, died after piercing plus cold damage (doesn’t appear to resist/immune cold)
-    - Ran within 10 feet of Hezrou
+    - Activated astral self while jumping down toward one barbed devil, hit with ice devil spear, it died after piercing plus cold damage (doesn’t appear to resist/immune cold), ran within 10 feet of Hezrou
   - Kal (21)
-    - Rage
-    - Dash
-  - Hezrou
-    - Surprised
-  - Medium devil
-    - Surprised
-  - spined devils
-    - surprised
+    - Rage and dash to catch up
+  - Hezrou, medium devil, spined devils: surprised
   - Hars (12)
     - Spiritual weapon 4th level hit a flyin’ guy
   - Relkul (9)
     - Flanked barbed devil with Kal and hit plus piercer plus sneak attack, insta-killed
   - Isari (9)
-    - Dash
-    - Bardic inspiration to Kal
+    - Dash, bardic inspiration to Kal
   - Solandyr (9)
     - Jumped out of apparatus, ran up
   - Chase
-    - Failed stench save but is immune to poison, no effect
-    - Stunned hezrou, hit 4 times
+    - Failed stench save but is immune to poison, stunned hezrou, hit 4 times
   - Kal
     - Threw hand axes, killed one flying devil
-  - Hezrou
-    - Stunned
+  - Hezrou: stunned
   - Medium devil
-    - Made of shadows
-    - Missed attack on Chase
+    - Made of shadows, missed attack on Chase
   - Spined devils
     - Missed attacks
   - Hars
-    - Moved spiritual weapon
-    - Ran forward, cast lightning bolt through Kal at enemy
+    - Moved spiritual weapon, ran forward, cast lightning bolt through Kal at enemy
   - Relkul
-    - Ran up to spined devil
-    - Fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
+    - Ran up to spined devil, fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
   - Isari
-    - Eldritch blast three beams killed spined devil
-    - Mantle of inspiration to Solandyr, Relkul, and Kal
-    - Ran down side alley toward the hezrou
+    - Eldritch blast three beams killed spined devil, Mantle of Inspiration to Solandyr, Relkul, and Kal, ran down side alley toward the hezrou
   - Solandyr
-    - Ran beside Asari, tried to cast sunbeam
-    - Failed save against wild magic, removed 9 years of age
+    - Ran beside Asari, tried to cast sunbeam, failed save against wild magic, removed 9 years of age
   - Chase
-    - Hit shadow devil with ice devil spear, it failed save and is slowed
-    - Hit hezrou, saved against slow and stunning strike
-    - Claws hit, finally stunned hezrou again
+    - Hit shadow devil with ice devil spear, failed save and is slowed, hit and stunned hezrou
   - Kal
-    - Cool sword did lots of damage
-      - Killed the hezrou! Metal spiral falls to the ground
-    - Hit shadow devil twice
+    - Cool sword did lots of damage, killed the hezrou! Metal spiral falls to the ground, hit shadow devil twice
   - Shadow devil
     - Attempted to phase through the wall, attacks of opportunity from Chase (crit) and Kal (dead)
-- Solandyr is now 15 years old
+- Solandyr is now 15 years old??
 - Isari dispelled the new portal
 - Solandyr shopping for augury and divination supplies
   - Investigation 25: success!
@@ -233,17 +212,12 @@
     - Thinks we’re monsters and is attempting to cast spells at us
 - HARS BAD TRIP FIGHT
   - Chase
-    - Three unarmed strikes (holding back for normal damage)
-      - Two hits
-      - Two stunning strikes
-        - Saved once, failed second one, stunned
-  - Hars
-    - Stunned
+    - Three unarmed strikes (holding back for normal damage), two hits, stunned
+  - Hars: stunned
   - Kal
-    - Grappled
+    - Grappled Hars
   - Isari
-    - Lesser Restoration removed poison
-    - Combat ended
+    - Lesser Restoration removed poison, combat ended
 - Chase passive perception 17: Isari is smiling but it seems hollow as she leaves to help Relkul
 - Isari to Relkul: she’s “thinking of things to come”, is a little worried, isn’t going into details
 - As the ship leaves the island, it enters a green fog
@@ -257,74 +231,35 @@
   - The big guy is the ghost captain and says he’ll possess Chase
 - PIRATE GHOST FIGHT
   - Isari (24)
-    - Cast Fly on self with Ollamh Harp
-    - Flew from privy to 10 feet above the deck
-    - Mantle of Inspiration for Chase, Kal, Hars, Solandyr, self
-      - Chase and Kal stepped in-between the ghosts and the rest of the party
-  - Legendary action: forced obedience
-    - Kal failed save, is forced to bow until end of his next turn, speed 0, no actions/reactions
+    - Cast Fly on self with Ollamh Harp, flew from privy to 10 feet above the deck, Mantle of Inspiration for Chase, Kal, Hars, Solandyr, self, Chase and Kal stepped in-between the ghosts and the rest of the party
+  - Legendary action: forced obedience, Kal failed save, is forced to bow until end of his next turn, speed 0, no actions/reactions
   - Ghost captain
-    - Possession on Chase, Charisma save
-      - Chase succeeded, immune for 24 hours
+    - Possession on Chase, Chase succeeded on save and is immune for 24 hours
   - Solandyr (18)
-    - Cast Sunbeam on 4 ghosts + Chase
-      - Captain, ghost 1, ghost 2, ghost 3, Chase all failed
-      - Lots of damage and blinded
+    - Cast Sunbeam on 4 ghosts + Chase: Captain, ghost 1, ghost 2, ghost 3, Chase all failed, lots of damage and blinded
   - Ghosts
-    - One blind ghost used horrifying visage targets anyone in 60 feet that can see the ghost (Relkul isn’t here yet and Chase can’t see)
-      - Hars and Kal failed and are frightened
-    - Other two blind ghosts skipping turns
-    - One used withering touch on Kal
-      - Hit for 19 necrotic damage (144/155)
-    - One used withering touch on Solandyr
-      - Hit
+    - One blind ghost used horrifying visage targets anyone in 60 feet that can see the ghost (Relkul isn’t here yet and Chase can’t see), Hars and Kal failed and are frightened, other two blind ghosts skipping turns, one used withering touch on Kal, hit for 19 necrotic damage (144/155), one hit Solandyr with withering touch
   - Kal (12)
-    - Skipped turn, immune to horrifying visage
+    - Skipped turn, now immune to horrifying visage
   - Hars (10)
-    - Cast Sunbeam on two ghosts
-      - Kills a ghost
-    - Saves against Horrifying Visage
+    - Cast Sunbeam on two ghosts killing one, saved against Horrifying Visage
   - Relkul (8)
-    - Boots of Haste, ran from privy onto the deck
-    - Ran past a ghost to run alongside Kal
-      - Opportunity attack missed
-        - Relkul used Riposte reaction to attack back, did some damage
-    - Hit a blinded ghost for some more damage
+    - Boots of Haste, ran from privy onto the deck, ran past a ghost to run alongside Kal, opportunity attack missed, Relkul used Riposte reaction to attack back, did some damage, hit a blinded ghost for some more damage
   - Chase (6)
-    - Arms of astral self
-    - Attacked ghost captain twice (both are blinded so disadvantage is canceled)
-      - 15 damage, failed save, stunned
+    - Arms of astral self, hit ghost captain twice (both are blinded so disadvantage is canceled) for 15 damage, stunned
   - Isari
-    - Plays a discordant 4-note ascending tune on the Ollamh Harp
-      - Flames spring up across the deck, cast Fire Storm
-        - Lots of failures, 52 damage
-          - Chase auto-failed for blindness but evasion halved damage
-        - Ship is on fire
-          - Hull, sails, and front mangonel took the damage
-        - Ghost captain resisted
-    - Mantle of Inspiration
-  - Ghost captain
-    - Stunned
+    - Plays a discordant 4-note ascending tune on the Ollamh Harp, flames sprung up across the deck as she cast Fire Storm for 52 damage, lots of failed saves (Chase auto-failed for blindness but evasion halved damage), ship is now on fire, hull, sails, and front mangonel took the damage, Mantle of Inspiration
+  - Ghost captain: stunned
   - Solandyr
-    - Fireball on just ghost captain
-      - Auto-failed but resisted
+    - Fireball on just ghost captain, auto-failed but resisted
   - Ghosts
-    - Withering touch on Solandyr
-      - Critical hit, Solandyr’s down
+    - Crit withering touch on Solandyr, knocked unconscious
   - Kal
-    - Rage
-    - 15 magical slashing damage, and a critical hit, ghost captain died
-      - Captain explodes in cloud of necrotic damage
-        - Kal saved, Chase failed
-          - Necrotic damage (Kal takes half)
-    - HP: 137/155
+    - Rage, 15 magical slashing damage, killed ghost captain with a crit, he exploded in a cloud of necrotic damage, Kal saved, Chase failed
   - Hars
     - Twinned Cure Wounds self and Solandyr 18 hit points
   - Relkul
-    - Ran up to last ghost
-    - Hit for 16 damage with sneak attack (resisted)
-    - Feinting attack bonus action for advantage hit for 23 damage (resisted)
-    - Third attack hit for 17 damage (resisted), killed ghost!
+    - Ran up to last ghost, hit for 16 damage with sneak attack (resisted), feinting attack bonus action for advantage hit for 23 damage (resisted), third attack hit for 17 damage (resisted), killed last ghost!
 - Isari used Mantle of Inspiration to reset everyone’s temp HP
 - Isari cast Create Water to put out the fire
 - Chase used Quickened Healing to regain 5 hit points
