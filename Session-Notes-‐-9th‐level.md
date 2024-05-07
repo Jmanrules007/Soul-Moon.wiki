@@ -177,7 +177,8 @@
     - After killing the Devil, Isari cast "Dispel Magic" to break the collar off - the dragon is hungee
   - WE KILLED DAGRON
 - Zindan was killed in one hit by evil snowmen
-  - Hoping we can get him revived in town with enough coin
+  - Fuck
+    - Hoping we can get him revived in town with enough coin
 - Chase went mountain climbing to find the hoard
   - Exhausted, but found it!
   - More gold than will fit in the bag of holding
