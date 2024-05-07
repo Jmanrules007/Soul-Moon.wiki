@@ -1,6 +1,6 @@
 # 2020-09-16
 - Shop thievery
-  - You find 2 wands, 3 rings, multiple potions, a book of spell scrolls, and 300gp plus the soul coin we spent there
+  - 2 wands, 3 rings, multiple potions, a book of spell scrolls, and 300gp plus the soul coin we spent there
 
 # 2020-10-20
 - Defeated clockwork kraken
@@ -11,32 +11,20 @@
   - Shaking Clams
     - Fortune-teller
   - Ghostly Oyster
-    - Bar with fighting pit
-    - No-weapons fighting
+    - Bar with fighting pit (no-weapons fighting)
   - Wretched Crossbow
     - Open-mic night
   - Thankful Seagull
-    - BlackEyes thinks it’s front for a black-market animal trade
+    - BlackEyes thinks it’s a front for a black-market animal trade
     - Possible reward for bringing proof of animal mistreatment
-- We’re going to expose the animal trade!
-- Thankful Seagull
-  - Somasi
-    - Thankful Seagull owner
-  - We bought all the animals!
+    - Somasi - owner
+    - We’re going to expose the animal trade!
+    - We bought all the animals! Somasi was hanged for crimes!
 - Ghostly Oyster
-  - Folx
-    - Goblin monk
-  - Folx vs Kal
-    - Ki point counter
-      - 1 (flurry of blows)
-      - 1 (stunning strike)
-      - 1 (flurry of blows)
-      - 1 (stunning strike)
-      - 1 (flurry of blows)
-  - Kal vs Chase
-    - Butt royally kicked
-- Thankful Seagull
-  - After Somasi was hanged, Chase returned to the tavern in the cover of night to look for Isari’s soul coins
+  - Folx (goblin monk)
+  - Kal beat Folx!
+  - Kal kicked Chase’s butt
+- Chase returned to Thankful Seagull in the cover of night to look for Isari’s soul coins
   - Broke into safe in Somasi’s quarters and found:
     - 15 soul coins (Isari’s collection)
     - 100 platinum pieces
