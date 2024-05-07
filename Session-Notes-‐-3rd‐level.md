@@ -1,3 +1,10 @@
+# 2020-01-20
+
+- First session
+ - Party arrives on the beach of the starting island, unnamed at the time (note: now known as "Nunyabithnus" | note: LINK). We recall our invitation to meet the Pirate Lord Mead (note: LINK), a banquet where he acknowledged the small names we'd made for ourselves and hired us to retrieve a magical item (note: LINK) from the within a temple there, with the condition that success would make us a part of his crew, and failure would cause us to be hunted by his Armada.
+***
+
+***
 # 2020-03-25
 
 - Ships Haven
