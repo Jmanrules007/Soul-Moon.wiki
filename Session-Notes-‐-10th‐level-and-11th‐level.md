@@ -495,8 +495,8 @@
   - Asking for help researching in the libraries on how to recreate the statue
 - More ice on another statue!
 - Chase ran real fast to see what’s happening
-- Statue collapsed as I was getting a clear view
-- Can’t see anyone out there but I can trace the path of the ice magic
+- Statue collapsed as Chase was getting a clear view
+- Chase can’t see anyone out there but they can trace the path of the ice magic
 - Survival 26: staying on the path of the ice magic
 - 500 feet out, found an area someone had been walking around in
 - Good group survival: got another 1000 ft, found a cave
