@@ -122,6 +122,7 @@
 - Auction house
   - Chase took some potions and went outside to look for tabaxi
   - Everyone was rounded up outside by Coal of the Silver Paws
+  - Isari rolled a nat 20 on Dispel Magic to remove the collar from Reedsin and without breaking it past being able to research it
   - Hars freed by Coal
   - Picked up all the money we spent plus the money from the other auctioneers
     - +250pp
