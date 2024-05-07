@@ -89,7 +89,7 @@
     - 3 +1 tridents: 300gp apiece
     - +5500gp and a +1 greataxe for Kal
   - 95gp to have fine clothing altered to specifications
-    - Chase gave 200gp
+    - Chase gave 200gp for this: ![chase-fancy-outfit](https://github.com/Jmanrules007/Soul-Moon/assets/10900984/f0f61c3f-b28a-4cc5-b413-c8b7901ebf7d)
     - Chase gave Isari another 200gp and she ordered a revamped outfit for Kal
 - Auction House
   - Auction room
