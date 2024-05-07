@@ -3,7 +3,7 @@
   - Chase kept watch overnight
     - 4-5 days away from Bigwitch Landing
     - Found person overboard on broken pieces of wood
-    - Alec's new character Kree’madyl
+      - Alec's new character Kree’madyl
       - Aarakocra knight
     - Call from Lady BlackEyes
       - APB for a gnome named Toser Fonginair
@@ -24,8 +24,7 @@
     - Items
       - Bowl of Forgetfulness: those who hold it forget the events of the last minute
       - Sword of Mercy
-        - Cursed magic item
-        - Targets can’t go below 1 hp
+        - Cursed magic item, targets can’t go below 1 hp
       - Circlet of Magic Item Detection
         - Always aware of closest magical item, which is itself, and constantly alerts the wearer of this fact
       - Gloves (?)
@@ -35,6 +34,7 @@
       - Stone of Voice Amplification
         - Thaumaturgy-style voice amplification
         - 2 sp
+        - bought for Isari
       - Mariner’s Armor
         - 100 gp
       - Ring of Feather Falling
@@ -46,7 +46,6 @@
         - Paid half up-front
         - 1 month to make
       - Traded my Ring of Spell Storing for the Ring of Feather Falling and Ring of Protection
-      - Bought a Stone of Voice Amplification for Isari
       - Bought potions for Kal
   - Bar Upon the Shore
     - Coal
@@ -73,7 +72,6 @@
     - Prime Canvas (“Canvas”)
       - Tan fur
   - Relkul bought a barrel of vodka with party gold
-    - Took to ship
   - Isari was poisoned!
   - Chase attacked someone suspicious!
     - Chase and Isari killed him!
@@ -115,8 +113,7 @@
         - Isari won for 1500gp apiece (12000gp total)
       - Hars
         - Isari won for 1500gp
-    - Chase was knocked unconscious
-    - Party finished combat and revived Chase
+    - Chase was knocked unconscious, revived after fight
 
 # 2021-04-10
 - Auction house
