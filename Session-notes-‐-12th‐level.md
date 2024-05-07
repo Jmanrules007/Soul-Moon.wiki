@@ -1,0 +1,589 @@
+# 2022-01-01
+- 12th level!
+  - Chase took a level in ranger!
+- Gave tuning forks to Solandyr to identify
+- Group voted to hunt down Beelzebufo after mists were dissipated and before it could regroup
+- Kal found his ancestral sword and wrapped it in magical cloths to prevent telepathic speech
+  - But then drew the sword when the guards tried to stop him from taking it
+  - Sword now talkin’ in his head
+- Kal knocked the guards out to take the sword
+- Tracking the beelzebufo
+  - Chase survival 29: heading toward the cave, red fog is spilling out
+  - Relkul and Chase snuck ahead to scout for the beelzebufo in the tunnels
+- devil ambush
+  - stealth 20, investigation 22: three spiky winged devils wielding spears
+  - Chase climbed the building, sees another spined devil
+  - Ranger senses: 6 small fiends (spined devils), 1 medium, 1 large
+- DEVIL FIGHT
+  - Chase (21)
+    - Sees Hezrou with a black metal band spiraled around its arm
+    - Activated astral self while jumping down toward one barbed devil, failed save, took force damage
+    - Hit with ice devil spear, died after piercing plus cold damage (doesn’t appear to resist/immune cold)
+    - Ran within 10 feet of Hezrou
+  - Kal (21)
+    - Rage
+    - Dash
+  - Hezrou
+    - Surprised
+  - Medium devil
+    - Surprised
+  - spined devils
+    - surprised
+  - Hars (12)
+    - Spiritual weapon 4th level hit a flyin’ guy
+  - Relkul (9)
+    - Flanked barbed devil with Kal and hit plus piercer plus sneak attack, insta-killed
+  - Isari (9)
+    - Dash
+    - Bardic inspiration to Kal
+  - Solandyr (9)
+    - Jumped out of apparatus, ran up
+  - Chase
+    - Failed stench save but is immune to poison, no effect
+    - Stunned hezrou, hit 4 times
+  - Kal
+    - Threw hand axes, killed one flying devil
+  - Hezrou
+    - Stunned
+  - Medium devil
+    - Made of shadows
+    - Missed attack on Chase
+  - Spined devils
+    - Missed attacks
+  - Hars
+    - Moved spiritual weapon
+    - Ran forward, cast lightning bolt through Kal at enemy
+  - Relkul
+    - Ran up to spined devil
+    - Fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
+  - Isari
+    - Eldritch blast three beams killed spined devil
+    - Mantle of inspiration to Solandyr, Relkul, and Kal
+    - Ran down side alley toward the hezrou
+  - Solandyr
+    - Ran beside Asari, tried to cast sunbeam
+    - Failed save against wild magic, removed 9 years of age
+  - Chase
+    - Hit shadow devil with ice devil spear, it failed save and is slowed
+    - Hit hezrou, saved against slow and stunning strike
+    - Claws hit, finally stunned hezrou again
+  - Kal
+    - Cool sword did lots of damage
+      - Killed the hezrou! Metal spiral falls to the ground
+    - Hit shadow devil twice
+  - Shadow devil
+    - Attempted to phase through the wall, attacks of opportunity from Chase (crit) and Kal (dead)
+- Solandyr is now 15 years old
+- Isari dispelled the new portal
+- Solandyr shopping for augury and divination supplies
+  - Investigation 25: success!
+  - Bought the things
+- Tuning forks attuned to different planes of reality
+  - Nine Hells
+  - Pandemonium
+  - Limbo
+  - Beastlands
+  - Arcadia
+  - Chase left the tuning forks with Solandyr
+
+# 2022-01-15
+- Isari offered to take Ziyathai shopping
+  - Gave Isari 100pp
+- Drinking at the pub
+  - Chase Perception 27: saw drug-dealer in the corner
+    - Told Solandyr, he ignored it
+  - Relkul asked for a barrel of their finest brew
+    - Insight: they’re trying to sell him swill
+    - He called them out
+    - They said go somewhere else
+    - Chase asked where
+      - Persuasion 22: Golden Pony pub
+      - Gave the bartender 1pp tip
+- Golden Pony pub
+  - People are drunk and disorderly
+  - Relkul questions
+    - what they have
+      - Grog
+        - Chase asked for a barrel: 2sp
+          - Gave 1pp and said to keep the change
+    - where to get supplies
+      - The Storehouse
+    - Golden Bahamut statue
+      - Everywhere
+- Picked up provisions
+  - Minus meats since we can now catch more fish than we’ll ever need
+- Isari shopping for trinkets and clothing (buying gifts for the crew)
+  - Investigation 20+: found a hole-in-the-wall shop hidden away
+    - Rust bag of tricks
+    - Broom of flying
+      - Command word is the draconic word for “fly”
+    - Crown of the forest
+      - Makes the wearer believe illusions are real, harder to save against
+    - Deck of illusions
+    - Dust of deliciousness
+    - Emerald pen
+      - Widow used it to write her husband’s books
+        - Can display words in the air
+    - Insignia of claws
+      - Symbol of the Cult of the Dragon
+        - Used by their operatives to improve their ability to combat without weapons
+    - Spellwrought tattoo, 3rd level (summon lesser demons)
+  - Isari bought everything for 800gp (80pp)
+  - Put everything in a burlap sack previously used to store corn
+  - Ziyathai looked around too
+    - Something with icy magic
+      - A visual effect when held, with some combative uses
+        - 200gp
+        - Sold!
+        - White chromatic rose
+- Isari’s gifts
+  - Kal: spellwrought tattoo 3rd level
+  - Relkul: rust bag of tricks
+    - Solandyr cast identify: it’s legit
+      - Relkul immediately used it and summoned a giant boar
+  - Chase: Insignia of Claws
+  - Solandyr: broom of flying
+  - Hars: deck of illusions
+- Setting out for the next port town
+  - Teleportation Circle status: 158/365
+- Approaching Port Pablo
+  - Plateau above the water
+  - Houses built alongside the cliff sides
+  - Perception 17: wind blows and catches the flag of a ship in port
+    - Opalescent claw clutching a gem of Solandyr’s color
+    - We let Solandyr know
+- Isari was approaching Solandyr on another topic but pivoted to a summons regarding the earpiece missive
+- Captain not onboard, in storehouse
+- To the storehouse!
+  - Solandyr’s mom!
+    - She’s iridescent! Same as Solandyr apparently!
+    - She saw Solandyr, presumably recognized he’d lost years
+- Back to her ship!
+  - Went in captain’s quarters
+  - Ship name is Gwawr
+  - She revealed it’s his birthday
+  - He revealed he’s been de-aged 9 years (28 to 19)
+  - Solandyr apparently was going to be sacrificed to a demon
+  - Flag was changed in honor of her son when he was kidnapped
+  - She doesn’t like BlackEyes
+  - Acts as an independent pirate ship
+  - We all have some wine together and toast to Solandyr’s birth
+  - Gave a book of “Possible Locations of Holy Artifacts” to Solandyr
+    - Sentient weapons formed from ancient heroes
+    - Voluntarily transformed themselves to act as guides for future heroes fighting fiendish incursions
+    - Kal has one!
+    - There’s also a crystal orb
+  - Gave Solandyr a sending stone to stay in touch
+  - Suggested not working with BlackEyes
+    - She made a deal with a being from another realm (great old one warlock)
+    - Try Lordess Bellatrix (halfling monk) instead
+- Port Pablo activities
+  - Chase took displacer kitten hunting for rats, 2sp apiece
+    - D100: killed 16 rats for 32sp
+  - Relkul went looking for rumors about his commanding officer (an admiral in the navy, Relkul was his lieutenant)
+  - Isari went shopping for supplies to make Solandyr a proper birthday meal
+
+# 2022-02-26
+- Travel downtime
+  - Isari learning how to divine with tarot cards, with Solandyr’s help
+  - Chase training displacer kitten with live rats
+    - Isari raised an eyebrow, Relkul on standby to kill anything that gets away
+  - Isari read Kal’s fortune
+  - Solandyr reading book on magic relics
+    - All the weapons were adventurers that traveled together, so talking to Kal’s sword might shed more insight
+      - He knows where one of the weapons is
+      - Double-bladed sword always mentioned as being kept amongst an order of monks (don’t know which)
+      - Rapier held by a thieves’ guild
+        - No guns
+        - Katana was held by someone with claws
+  - Relkul crafting gifts for the crew
+    - Forge plus smith’s tools
+  - +7 days of teleportation circle (165/365)
+- Arrived at Port Randomname
+  - Medium-sized
+  - Solandyr found a hole-in-the-wall magic shop (nat-20 portent roll used for investigation)
+    - Terry and Rory’s Delve Into Shopkeeping
+      - Ridiculous magic items
+      - Komodo dragon shopkeep is Terry, Rory is literally Rory the Centurion from Doctor Who
+      - Bought belt of fire giant strength for Kal (-1000pp)
+      - Bought magic map that displays the layout of the town you’re in (-100pp)
+        - Had it upgraded to allow us to specify a location without being there (-100pp)
+          - They’ll teleport it to us when it’s done in a week
+  - Chase and Kal bought a week of food supplies
+  - Solandyr looking for drug deals
+    - Picked up drugs and spices
+  - Isari picked up a kraken and Aboleth gold statue, and a ship in a bottle
+    - Took 100pp spending money from party ledger
+  - Relkul went shopping at the smithy with Kal
+    - Took 1000pp spending money from party ledger
+    - Kal wanted to make sure Relkul wasn’t uncomfortable around him since he made a demon deal
+      - Relkul: “I’m always comfortable around you”
+      - THEY KISSED
+  - Chase picked up ballista bolts and mangonel stones
+    - 40gp for 20 of each
+    - Took job to kill foxes terrorizing a local hen house (training Waver)
+      - Waver killed 2 foxes
+      - Farmer paid 20sp
+- Solandyr cooking dinner for the party using the “spices” (definitely drugs)
+  - Con saves from everyone
+  - Chase saved (and is immune to poison and disease anyway)
+  - Relkul failed save with a 9, got an upset stomach
+  - Hars super failed with a 6 (nat-1), having a terrible acid trip
+    - can’t hold a cohesive shape
+    - Thinks we’re monsters and is attempting to cast spells at us
+- HARS BAD TRIP FIGHT
+  - Chase
+    - Three unarmed strikes (holding back for normal damage)
+      - Two hits
+      - Two stunning strikes
+        - Saved once, failed second one, stunned
+  - Hars
+    - Stunned
+  - Kal
+    - Grappled
+  - Isari
+    - Lesser Restoration removed poison
+    - Combat ended
+- Chase passive perception 17: Isari is smiling but it seems hollow as she leaves to help Relkul
+- Isari to Relkul: she’s “thinking of things to come”, is a little worried, isn’t going into details
+- As the ship leaves the island, it enters a green fog
+  - Otherworldly voices coming through singing a song
+    - “Three times around / Went our valiant ship / And 3 times around / When we went twee”
+  - As the song ends, a transparent green ship appears beside us
+  - 6 ghosts appear on the deck
+    - No weapons drawn
+  - The largest of them speaks to us
+  - Chase introduced themself as captain
+  - The big guy is the ghost captain and says he’ll possess me
+- PIRATE GHOST FIGHT
+  - Isari (24)
+    - Cast Fly on self with Ollamh Harp
+    - Flew from privy to 10 feet above the deck
+    - Mantle of Inspiration for Chase, Kal, Hars, Solandyr, self
+      - Chase and Kal stepped in-between the ghosts and the rest of the party
+  - Legendary action: forced obedience
+    - Kal failed save, is forced to bow until end of his next turn, speed 0, no actions/reactions
+  - Ghost captain
+    - Possession on Chase, Charisma save
+      - Chase succeeded, immune for 24 hours
+  - Solandyr (18)
+    - Cast Sunbeam on 4 ghosts + Chase
+      - Captain, ghost 1, ghost 2, ghost 3, Chase all failed
+      - Lots of damage and blinded
+  - Ghosts
+    - One blind ghost used horrifying visage targets anyone in 60 feet that can see the ghost (Relkul isn’t here yet and Chase can’t see)
+      - Hars and Kal failed and are frightened
+    - Other two blind ghosts skipping turns
+    - One used withering touch on Kal
+      - Hit for 19 necrotic damage (144/155)
+    - One used withering touch on Solandyr
+      - Hit
+  - Kal (12)
+    - Skipped turn, immune to horrifying visage
+  - Hars (10)
+    - Cast Sunbeam on two ghosts
+      - Kills a ghost
+    - Saves against Horrifying Visage
+  - Relkul (8)
+    - Boots of Haste, ran from privy onto the deck
+    - Ran past a ghost to run alongside Kal
+      - Opportunity attack missed
+        - Relkul used Riposte reaction to attack back, did some damage
+    - Hit a blinded ghost for some more damage
+  - Chase (6)
+    - Arms of astral self
+    - Attacked ghost captain twice (both are blinded so disadvantage is canceled)
+      - 15 damage, failed save, stunned
+  - Isari
+    - Plays a discordant 4-note ascending tune on the Ollamh Harp
+      - Flames spring up across the deck, cast Fire Storm
+        - Lots of failures, 52 damage
+          - Chase auto-failed for blindness but evasion halved damage
+        - Ship is on fire
+          - Hull, sails, and front mangonel took the damage
+        - Ghost captain resisted
+    - Mantle of Inspiration
+  - Ghost captain
+    - Stunned
+  - Solandyr
+    - Fireball on just ghost captain
+      - Auto-failed but resisted
+  - Ghosts
+    - Withering touch on Solandyr
+      - Critical hit, Solandyr’s down
+  - Kal
+    - Rage
+    - 15 magical slashing damage, and a critical hit, ghost captain died
+      - Captain explodes in cloud of necrotic damage
+        - Kal saved, Chase failed
+          - Necrotic damage (Kal takes half)
+    - HP: 137/155
+  - Hars
+    - Twinned Cure Wounds self and Solandyr 18 hit points
+  - Relkul
+    - Ran up to last ghost
+    - Hit for 16 damage with sneak attack (resisted)
+    - Feinting attack bonus action for advantage hit for 23 damage (resisted)
+    - Third attack hit for 17 damage (resisted), killed ghost!
+- Isari used Mantle of Inspiration to reset everyone’s temp HP
+- Isari cast Create Water to put out the fire
+- Chase used Quickened Healing to regain 5 hit points
+  - Again to regain 6 hit points
+- Hars healed Chase and Solandyr for 24 hit points
+- Kal used dragon blood to reset the sails
+- Chase told Isari she could always talk to him if something went wrong
+  - She’s going through some shit
+- Chase looked for evidence of fiends
+  - Survival 22: no sign of fiends at all
+- Chase whispered once Isari was out of earshot: “I’m getting stronger”
+
+# 2022-03-12
+- Next week of travel
+  - We press forward to get repairs
+  - Relkul made metal trinkets for the party
+    - Made Waver a name tag!
+  - Isari added items to bag of holding
+    - 5000gp diamond
+    - Leather and studded leather armor
+  - Teleportation Circle status: 172/365
+- Naval port town
+  - Naval captain sent us to dock 5 to speak to the shipyard about repairs
+  - Naval sergeant checked us in
+    - Directed us to shipyard
+    - warehouse beyond that for supplies
+    - Tailor down the road
+      - Peculiar drow but can make normal clothes and naval uniforms
+  - Isari and Solandyr looking for magic shops
+    - Isari wants something in particular, gets spending money from Chase
+      - Isari asked for 200gp, Chase gave her 200pp
+    - Solandyr Investigation 29 with bardic inspiration: found Cord’s Communication Cavalcade
+      - “Fist-sized crystal” 100gp
+        - Personal communication devices
+        - based on what the navy uses for ship-to-ship comms but more portable
+  - Chase, Relkul, and Kal headed for the tailor
+    - Looking for something like naval uniforms
+      - Investigation 9: no whites, more browns and purples
+      - Relkul dissuades them
+      - Chase “gets the hint” but will definitely steal things
+      - Relkul bought a lieutenant uniform for Chase to keep him from stealing one later
+        - Used his naval rank to charge the cost to his old admiral
+      - Kal bought a shirt
+- Shipyard
+  - 3 crews can fix the ship in a day for 30pp
+    - Sold!
+    - Got voucher
+    - Kal working with the repair crews to learn carpentry
+    - Friend Ship III: Kal gave Chase the naval uniform
+
+# 2022-05-07
+- The group learned that a relic is in town
+- One of the relics is owned by a tutor
+- Sol’s father’s ship pulled into port
+  - Captain Llewelyn
+- Chase and Hars going over in naval uniforms to check out the other ship and see if it has the relic
+  - Solandyr recalls a crystal orb
+  - Sol’s mom’s book says it’s imbued with a spirit of a wizard
+- Pretending to be making a surprise naval inspection
+- Picked the lock and got into the captain’s quarters
+  - Crew member noticed me
+  - Convinced them the captain left their cabin open and I need to take a look
+  - Maps of naval ports, drew a quick rendition
+  - Portrait of captain, a woman dragonborn, and Solandyr
+  - Perception 22: Dusty safe in the corner, room is clean, picture of Solandyr has scrapes around it on the end table, seems to be handled regularly, two windows with no latches
+    - Relayed info over earpiece
+  - Hars earpiece: ornate door one deck below
+    - Belonged to advisor to the captain
+  - Kinross is magical advisor to Llewelyn
+  - Insight on Jenkins: doesn’t seem to be withholding anything
+- Chase and Isari sneaking back onto Llewelyn’s ship, starting with the safe
+  - Isari flew up from the water, Chase climbed the side of the ship
+  - Chase picked the lock on the safe (Dex 23)
+    - Paperwork
+    - 300pp 400gp
+    - Took it all and closed the safe
+- Relkul, Solandyr, and Hars tracking Kinross
+  - Headed for the barracks
+  - Found Llewelyn and Kinross
+    - Kinross has the orb on a staff
+  - Llewelyn thought Sol was dead and wants to take him back but he refuses
+  - Says Llewelyn’s a bad dad
+  - Sol cast Fireball on the room, forced a bad save for Kinross
+    - Llewelyn saves
+    - Murdered four naval officers
+    - Kinross revealed his arcanaloth form when losing concentration
+- FIEND FIGHT
+  - Relkul learned Kinross’ AC (17) and current HP (92 after fireball)
+  - Isari (24)
+    - Cast Burning Hands at 4th level to burn through the floor
+      - Kept it minimally focused to avoid setting too large a fire
+      - Nat-20 to contain the fire
+      - 25 fire damage, successfully burned a hole
+    - Jumped into the room
+      - Sees a single bed, a burning green flame, and infernal writing on the walls
+      - We found Magic Boi Kinross’ room!
+  - Hars (21)
+    - Blight on Kinross, he failed the save for 
+  - Solandyr (21)
+    - Telekinesis to take the staff from Kinross, divination forced a failed save, Kinross cast counterspell but I think it didn’t work?
+  - Kinross (20)
+    - Cast Invisibility
+  - Navy (19): ran
+  - Relkul (17)
+    - Said they should stop fighting, Daddy agreed
+  - Daddy (15)
+    - Stood down
+  - Chase (7)
+    - Joined Isari
+    - Infernal writing protects from divination or scrying
+    - Footlocker under the bed
+    - Opened it, lots of scrolls and books
+      - Dumped it all in the bag of holding
+    - Investigation 20: not much more of interest, but any time we move closer to the green flame stand, the flame gets higher
+    - Green flame displays an empty room filed with ice and navy equipment
+      - Communication image
+      - Chase put their hand in to test it and took 3 fire damage
+  - Isari
+    - Checking out the other room, not much of interest
+  - Hars
+  - Sol
+    - Found Kinross in the next room
+  - Kinross
+    - Turns and moves out of sight
+  - Relkul
+    - Boots of haste
+    - Used rain to locate Kinross
+    - Action surge attacks!
+  - Daddy
+  - Chase
+    - Climbed out of the room and ship
+  - Isari
+    - Polymorphed into a bird and flew out of the room and ship
+  - Hars
+    - Hurts Kinross with more necrotic damage
+  - Sol
+    - Killed Kinross!!
+
+# 2022-05-21
+- Solandyr has a cool magical artifact!
+  - Staff with orb sitting on top
+  - Blackness of the staff absorbs light
+  - Intelligence check: the staff is suppressing the orb’s communication with its wielder
+  - Tried to remove the orb but athletics was so bad he dislocated his shoulder and took 2 damage to put it back
+- We set sail before the navy catches up with us
+- Isari checking in with Solandyr
+  - He says he’s fine
+  - She says she’s fine
+  - They’re lying
+  - Isari helped remove the orb from the staff
+- Orb is a Scottish dwarf
+  - He can help change damage types of spells
+  - Galnur Thundersmith
+    - But really he’s GalnORB
+- Touched orb to Kal’s sword
+  - They can now talk to each other!
+- 1 week travel to the equator
+  - Chase examining Kinross’ papers
+    - spell scrolls
+      - Expeditious Retreat
+      - Invisibility
+      - Gaseous Form
+      - Arcane Eye
+      - Legend Lore
+      - Teleportation Circle
+      - Chain Lightning
+    - Gave scrolls to Solandyr
+    - Reports addressed to Veltiuss
+      - Grand Admiral of the Navy!
+  - Training Waver by hunting rats
+    - Animal Handling 6: Waver wasn’t into it
+    - I let the rats roam free
+  - Relkul made a thin platinum gauntlet
+    - Got a nat-20 from Solandyr’s divination
+    - Star patterns across the knuckles
+    - Gave it to Chase!!!
+  - Isari’s giving things to party members
+    - Before she leaves 😭 (not permanent, character break)
+    - Gave Hars the Ioun stone of fortitude
+  - Teleportation Circle status: 181/365
+- Arrived in icy waters
+  - Group perception checks: icy domes with smoke coming from chimneys
+  - Igloos!
+- White-scaled kobold village
+  - They have fish to trade and don’t care about money
+  - Relkul gifted them with a hand crossbow design to use for distanced fishing
+  - Got my map filled out from the local kobold perspective
+    - ½ day travel over land is “abandoned dragon den”
+      - Apparently we killed their white dragon 😬
+  - 25 lbs of fish for Kal’s half-plate (can use as crab cage)
+  - Gave them 106gp, taught them to use the coins as fish bait/lures
+- To the white dragon lair!
+  - Chase and Relkul navigating up front
+- Found a pack of large white wolves
+- Wintery storm obscures our vision
+- BIG DOG FIGHT
+  - Chase (24)
+    - Ran between front wolves and activated arms of astral self
+    - Hit front wolf with ice spear
+      - 16 piercing, immune to cold, slowed
+    - Hit wolf in middle of second row
+      - 13 piercing, immune to cold, slowed
+    - Ran to wolf in middle of third row
+  - Kal (21)
+    - Ran up toward front wolf, about 10 feet away
+    - Javelin of lightning hit for 10 damage
+  - Hars
+    - Bless on everyone but Chase (since they ran ahead)
+  - Sol (17)
+    - Fireball centered on Chase
+      - Chase succeeded on save, no damage
+      - 51 damage, one got double and super-died
+  - Relkul (16)
+    - Boots of haste
+    - Ran past the pack leader to attack the super-damaged second-in-command, killed it
+    - Turned around to attack the pack leader
+    - nat-1
+      - Hit for damage
+  - Some wolves
+    - Cold breath on Chase, saved
+    - One tried to run past, I hit with claws and stunned it
+  - Isari (11)
+    - Fire Storm crossing several enemies and Chase
+      - Chase succeeded, no damage
+      - Wiped the board of lots of enemies
+    - Bardic Inspiration to Chase (d8)
+  - More wolves
+    - Ran past Chase and used cold breath on Kal
+  - Chase
+    - Killed one
+    - Hit another, stunned
+    - Hit more
+    - Ran up to the last wolf and blocked its path
+  - Kal
+    - Ran to stunned wolf
+    - Hit a bunch, killed it
+  - Hars
+    - Damaged last wolf
+  - Sol
+    - Fire bolt killed it
+- Kal skinned the wolves for pelts, Chase helped
+  - Got 2 wolf pelts
+- Isari pressed ahead toward the dragon’s den
+- Found the cavern about 300 feet ahead
+  - Chase stealth 22: made it to the entrance
+  - Perception 12: doesn’t look like anything’s been passing through
+- Treasures frozen in the walls
+  - Sol cast Sunbeam and changed damage type to fire to melt the ice walls
+  - drops: 250gp (melted), 2 greatswords, 1 spear, 1 great axe, 4 longswords, 1 shield made of metal (tri-colored with star in center)
+  - Sol cast Identify on the shield: +2 shield, can be used as thrown weapon, can bounce between 3 enemies, d6 bludgeoning on hit, returns to your hand at end of next turn
+- Sol cast fireball at point-blank to max damage
+  - Stacked a bunch of fire damage
+  - Found a magic whip
+    - soulsnap
+    - changes damage type based on the user’s alignment
+    - Extra damage is a dice equal to twice your proficiency (e.g. +2 would be a d4)
+    - 20 foot range
+- 13th level!!
+  - Chase took Ranger 2
+    - Hit point increase: 5 (total 82)
+    - Fighting Style: Blind Fighting
+    - Spells: Goodberry and Hunter’s Mark
