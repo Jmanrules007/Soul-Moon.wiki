@@ -173,8 +173,8 @@
 - Dragons and snow people found us!
 - DRAGON FIGHT
   - White Dragon ridden by an Ice Devil
-   - Dragon was collared by the same type of collar used on Reedsin
-   - Isari cast "Dispel Magic" to break the collar off - the dragon is hungee
+    - Dragon was collared by the same type of collar used on Reedsin
+    - Isari cast "Dispel Magic" to break the collar off - the dragon is hungee
   - WE KILLED DAGRON
 - Zindan was killed in one hit by evil snowmen
   - Hoping we can get him revived in town with enough coin
