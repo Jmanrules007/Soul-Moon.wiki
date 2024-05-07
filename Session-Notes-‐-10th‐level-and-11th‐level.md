@@ -68,8 +68,7 @@
 
 # 2021-05-22
 - Dragon scale armor was an even trade with the spare leather
-- Added ice devil spear homebrew item
-  - attuned
+- Chase attuned to ice devil spear (homebrew item)
 - Leaving for Skull Island
 - Solandyr scrying on Toser
   - Toser failed save
@@ -85,7 +84,7 @@
 - Travel
   - day 1
     - Successfully fought the storm
-    - Relkul interaction
+    - Relkul/Chase interaction
       - Relkul explained his heightened mental acuity from consuming the dragon
       - Chase revealed Astral Self’s name of “Kitty”
       - Told Relkul “You’re all mad”
@@ -146,7 +145,7 @@
 - SHIP FIGHT
   - Chase activated boots of haste, arms and visage of the astral self
   - Ship approached and fired at our hull, 45 damage
-  - Solandyr cast control water and dropped the enemy ship 100 ft. downward, 34 falling damage
+  - Solandyr cast _control water_ and dropped the enemy ship 100 ft. downward, 34 falling damage
   - Water elemental left the ship and sped forward
   - Hars blessed the party
   - Fire elemental didn’t do shit
@@ -297,8 +296,7 @@
 # 2021-07-17
 - BADBOG FIGHT
   - Badbog
-    - Casts Magnify Gravity
-      - Kal failed
+    - Casts Magnify Gravity, Kal failed save
   - Chase
     - Activated arms/visage/body of astral self
   - Relkul
@@ -306,65 +304,41 @@
   - Solandyr
     - Tried to find Badbog’s arcane focus but couldn’t
   - Kal
-    - Rage and ran forward
-    - Hit but Badbog cast Temporal Shunt
-    - Kal failed, teleported to the start of his next turn
+    - Rage and ran forward, hit but Badbog cast Temporal Shunt, Kal failed, teleported to the start of his next turn
   - Isari
-    - Tried to mock Badbog but failed
-    - Closed in
+    - Tried to mock Badbog but failed, closed in
   - Badbog
     - Repositioned and started readying a spell
   - Chase
-    - Circled the fight area to get closer to Badbog (behind Kal’s dad)
-    - Readied a dart when Badbog casts her readied spell
+    - Circled the fight area to get closer to Badbog (behind Kal’s dad), readied a dart when Badbog casts her readied spell
   - Relkul
     - Readied a crossbow bolt “in case things escalate”
   - Solandyr
-    - Moved 30 feet forward
-    - Readied telekinesis in case combat kicks off
+    - Moved 30 feet forward, readied telekinesis in case combat kicks off
   - Kal
-    - Reappears in place
-      - Triggers Badbog’s spell which triggers Chase’s dart
-        - Hit for 12 damage
-        - Badbog succeeded in concentration check
-        - Cast pulse wave
-          - Kal saved for half damage
-    - Hit for 10 lightning damage and 12 lightning damage, cut away component pouch
+    - Reappears in place, triggers Badbog’s spell which triggers Chase’s dart which hit for 12 damage (Badbog succeeded in concentration), cast pulse wave, Kal saved for half, hit for 10 lightning damage and 12 lightning damage, cut away component pouch
   - Isari
-    - Bardic inspiration to Kal
-    - Cast dispel magic on Badbog’s mage armor
+    - Bardic inspiration to Kal, _dispel magic_ on Badbog’s mage armor
   - Badbog
-    - Used a Chronurgy wizard feature on Kal, con save
-      - Kal saved
-    - Misty Step 30 feet away
+    - Used a Chronurgy wizard feature on Kal, con save, Kal saved, _misty step_ 30 feet away
   - Chase
     - Took component pouch, tried to rally the crowds against their leader but they didn’t take action
   - Relkul
     - Sat down
-  - Solandyr
   - Kal
-    - Hit Badbog
-      - Temporal Shunt, Counterspelled by Solandyr
-      - 10 damage
-    - 11 damage, 12 damage
+    - Hit Badbog, Temporal Shunt, Counterspelled by Solandyr, hit a bunch
   - Isari
-    - Vicious Mockery succeeded
-    - Mantle of Inspiration gave us temp hit points
+    - Vicious Mockery succeeded, Mantle of Inspiration gave us temp hit points
   - Badbog
-    - Finger of Death on Kal
-      - Saved for half damage
+    - Finger of Death on Kal, saved for half damage
   - Kal’s dad
-    - Woke up, got swole
-    - Fell unconscious
-  - Chase
+    - Woke up, got swole, fell unconscious
   - Relkul
     - Told Isari to help papa
   - Solandyr
     - Sees books and a dagger on Badbog’s person
   - Kal
-    - Attacked, Temporal Shunt was Counterspelled
-    - 12 damage
-    - DEAD
+    - Attacked, Temporal Shunt was Counterspelled, 12 damage, DEAD
 - Relkul kissed Kal on the cheek!
 - Isari revived Kal’s father
 - Solandyr found Badbog’s spell book with lots of fancy spells including dunamancy
