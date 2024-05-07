@@ -7,7 +7,7 @@
      - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
 - The party is accosted by Goblins set up on an extremely rickety 7ft tall watchtower.
   - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
-    - We quickly dispatch of the goblin with no issues, Odalis decapitates the final one. Chase loots a ram alarm horn from them, and Odalis finds a map of the island with several x's on it under a hatch in the tower
+    - We quickly dispatch of the goblins with no issues, Odalis decapitates the final one. Chase loots a ram alarm horn from them, and Odalis finds a map of the island with several x's on it under a hatch in the tower
     - Chase passes the horn to Isari and says "“I figured if anyone could make a tune come out of that thing, it’d be our troubadour”, and so starts the Chasari back-and-forth
 - We're going to follow the X's to see if there's more treasure!
   - Chase is excited! "On The Trail We Blaze" is inexplicably playing in the background
