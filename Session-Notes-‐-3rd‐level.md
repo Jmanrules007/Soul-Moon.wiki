@@ -1,4 +1,5 @@
 # 2020-01-20 -  (PBP - Nunyabithnus Island Surface)
+### This is a recounting of the early days when we were running play-by-post and weren't taking notes!
 
 - First session
  - We arrive on the beach of the starting island, unnamed at the time (note: now known as "Nunyabithnus" | note: LINK). We recall our invitation to meet the Pirate Lord Mead (note: LINK).
