@@ -118,7 +118,7 @@
     - Kal realized he missed his birthday!
 - 6 castings of teleportation circle
 
-6/5/2021
+# 2021-06-05
 - Travel to Skull Island finished (time skip)
   - 15 castings of teleportation circle
 - Teleportation circle status
@@ -197,7 +197,7 @@
 - Short rest
   - Chase used 4 hit dice
 
-6/19/2021
+# 2021-06-19
 - loot from Lightningwing’s ship
   - 22,000gp
   - 1600pp
@@ -241,7 +241,7 @@
   - Killed with the help of an angel friend
 - Sent away by pirate lords
 
-7/3/2021
+# 2021-07-03
 - Relkul went back to BlackEyes’ ship to see if there were magic pink frogs in the chamberpot
   - Found the eggs
   - Broke one, it’s yolky
@@ -294,7 +294,7 @@
     - One prisoner looks a little like Kal, dad I guess
   - Kal’s going to fight the orc chief next session
 
-7/17/2021
+# 2021-07-17
 - BADBOG FIGHT
   - Badbog
     - Casts Magnify Gravity
