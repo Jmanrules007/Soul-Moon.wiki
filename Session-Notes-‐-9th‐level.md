@@ -185,8 +185,8 @@
       - Bag can hold another 15550 gold pieces
       - Chase pocketed the platinum and put the gold in the party ledger
   - Also found an almost assuredly cursed spear (note: LINK)
-    - It gave me nasty frostbite when I grabbed it
-    - Then it tried to float and stab me
+    - It gave Chase nasty frostbite when they grabbed it
+    - Then it tried to float and stab Chase
     - Had to stuff it in the bag of holding
 - Dragon harvest
   - Gallstones: Ioun stones of fortitude, reserve, and self-preservation (Obtained by: )
