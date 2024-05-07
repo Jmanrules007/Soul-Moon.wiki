@@ -254,7 +254,7 @@
     - No weapons drawn
   - The largest of them speaks to us
   - Chase introduced themself as captain
-  - The big guy is the ghost captain and says he’ll possess me
+  - The big guy is the ghost captain and says he’ll possess Chase
 - PIRATE GHOST FIGHT
   - Isari (24)
     - Cast Fly on self with Ollamh Harp
@@ -385,8 +385,8 @@
   - Sol’s mom’s book says it’s imbued with a spirit of a wizard
 - Pretending to be making a surprise naval inspection
 - Picked the lock and got into the captain’s quarters
-  - Crew member noticed me
-  - Convinced them the captain left their cabin open and I need to take a look
+  - Crew member noticed Chase
+  - Chase convinced them the captain left their cabin open and they need to take a look
   - Maps of naval ports, drew a quick rendition
   - Portrait of captain, a woman dragonborn, and Solandyr
   - Perception 22: Dusty safe in the corner, room is clean, picture of Solandyr has scrapes around it on the end table, seems to be handled regularly, two windows with no latches
@@ -424,7 +424,7 @@
   - Hars (21)
     - Blight on Kinross, he failed the save for 
   - Solandyr (21)
-    - Telekinesis to take the staff from Kinross, divination forced a failed save, Kinross cast counterspell but I think it didn’t work?
+    - Telekinesis to take the staff from Kinross, divination forced a failed save, Kinross cast counterspell but it looks like it didn't work?
   - Kinross (20)
     - Cast Invisibility
   - Navy (19): ran
@@ -496,7 +496,7 @@
       - Grand Admiral of the Navy!
   - Training Waver by hunting rats
     - Animal Handling 6: Waver wasn’t into it
-    - I let the rats roam free
+    - Chase let the rats roam free
   - Relkul made a thin platinum gauntlet
     - Got a nat-20 from Solandyr’s divination
     - Star patterns across the knuckles
@@ -545,7 +545,7 @@
       - Hit for damage
   - Some wolves
     - Cold breath on Chase, saved
-    - One tried to run past, I hit with claws and stunned it
+    - One tried to run past, Chase hit with claws and stunned it
   - Isari (11)
     - Fire Storm crossing several enemies and Chase
       - Chase succeeded, no damage
