@@ -28,7 +28,7 @@
   - Griffons and Gargoyles
     - run by “Bubble of a Cauldron” (tabaxi old woman)
       - Helped map the region around Ships Haven
-      - As you kiss her hand her entire body tenses for a moment. "I see a storm. And human birds. And some one in plate armor with a large blade as tall as them. And ice. Be aware of your travels." She pushes back her hood and you see milk white unseeing eyes. The fur around her mouth and nose is extremely gray. You notice an old looking rat sitting on her shoulder. "Beware Chases the Stars Across the Tumultuous Seas. You travel is frought with peril."
+      - As Chase kisses her hand her entire body tenses for a moment. "I see a storm. And human birds. And some one in plate armor with a large blade as tall as them. And ice. Be aware of your travels." She pushes back her hood and they see milk white unseeing eyes. The fur around her mouth and nose is extremely gray. They notice an old looking rat sitting on her shoulder. "Beware Chases the Stars Across the Tumultuous Seas. You travel is frought with peril."
     - Wares
       - Potion of healing
       - Potion of greater healing
