@@ -1,4 +1,9 @@
-# 2020-04-16
+# 5th-level
+
+> [!NOTE]
+> The Stygian Sea arc was run by Mario who usually takes session notes, so the below are more broad events and session planning notes.
+
+## 2020-04-16
 
 - Stygian Sea setting
   - Avernus with a heaping helping of Saltmarsh
@@ -41,7 +46,7 @@
     - Half-elf
     - Friend to Odalis
 
-# 2020-05-15
+## 2020-05-15
 - Xaltrax Castle
   - Arrival
     - As you all start to rouse from your brief respites, you hear one of the skeletons shout from the deck of the Bathýs: “Land ho!”
@@ -65,7 +70,7 @@
   - Power-hungry bearded devil (allergic to lawful good creatures)
   - Spy animated pile of robes
 
-# 2020-05-20
+## 2020-05-20
 
 - Escaped the Stygian Sea
 - Advanced to 6th level!

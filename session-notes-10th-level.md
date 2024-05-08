@@ -1,4 +1,6 @@
-# 2021-05-08
+# 10th-level
+
+## 2021-05-08
 - 10th level!
 - Isari and Kree decided to check the dragon’s hoard for components for Raise Dead spell (500gp diamond)
   - Found diamonds stuck in the ice wall
@@ -66,7 +68,7 @@
 - Isari checked in with Ziyithaih
 - Solandyr attempted to scry
 
-# 2021-05-22
+## 2021-05-22
 - Dragon scale armor was an even trade with the spare leather
 - Chase attuned to ice devil spear (homebrew item)
 - Leaving for Skull Island
@@ -117,7 +119,7 @@
     - Kal realized he missed his birthday!
 - 6 castings of teleportation circle
 
-# 2021-06-05
+## 2021-06-05
 - Travel to Skull Island finished (time skip)
   - 15 castings of teleportation circle
 - Teleportation circle status
@@ -196,7 +198,7 @@
 - Short rest
   - Chase used 4 hit dice
 
-# 2021-06-19
+## 2021-06-19
 - loot from Lightningwing’s ship
   - 22,000gp
   - 1600pp
@@ -240,7 +242,7 @@
   - Killed with the help of an angel friend
 - Sent away by pirate lords
 
-# 2021-07-03
+## 2021-07-03
 - Relkul went back to BlackEyes’ ship to see if there were magic pink frogs in the chamberpot
   - Found the eggs
   - Broke one, it’s yolky
@@ -293,7 +295,7 @@
     - One prisoner looks a little like Kal, dad I guess
   - Kal’s going to fight the orc chief next session
 
-# 2021-07-17
+## 2021-07-17
 - BADBOG FIGHT
   - Badbog
     - Casts Magnify Gravity, Kal failed save
@@ -376,14 +378,15 @@
   - Bought 600gp of magic inks
 - Isari bought ingredients for halfling dishes
 
-# 2021-09-25
-- Recap
-  - Watermelon festival / beauty contest
-  - Everyone signed up
-  - Isari won!
-  - Hars got drunk
-  - Hauled off 3 kegs of watermelon wine
-  - Picking up a commission of earrings of walkie-talkie and meeting with a Blackeyes contact
+## 2021-08-28
+- Watermelon festival / beauty contest
+- Everyone signed up
+- Isari won!
+- Hars got drunk
+- Hauled off 3 kegs of watermelon wine
+- Picking up a commission of earrings of walkie-talkie and meeting with a Blackeyes contact
+
+## 2021-09-25
 - Water is cloudy
   - Solandyr: it’s mucus
 - Chase looking for the perimeter to sail around the mucus barrier
@@ -452,7 +455,7 @@
 - Isari asked the merrow to search the equator for a man-o-war ship (her dad is likely stationed there)
 - We all resurfaced and saw another ship (Sol’s mom)
 
-# 2021-11-20
+## 2021-11-20
 - Arrived at destination island
 - Almost completely covered with a red fog
 - Town is surrounded by giant stone wall with statues that appear to repel the mist
@@ -506,7 +509,7 @@
 - Decided instead to reconvene in the surface town so we can all meet up
   - Plan is for Isari to cast Control Weather and dissipate the surface red mist, which would make it easier for us to confront Beelzebufo
 
-# 2021-12-18
+## 2021-12-18
 - Isari dispersed mist at dawn with Control Weather
 - As the red mist disappears, a familiar fog drops over the city
 - Everyone in the city freezes in place except children (and us)

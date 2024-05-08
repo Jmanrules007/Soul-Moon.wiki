@@ -1,4 +1,6 @@
-# 2022-01-01
+# 12th-level
+
+## 2022-01-01
 - 12th level!
   - Chase took a level in ranger
 - Gave tuning forks to Solandyr to _identify_
@@ -47,7 +49,7 @@
   - Arcadia
   - Chase left the tuning forks with Solandyr
 
-# 2022-01-15
+## 2022-01-15
 - Isari offered to take Ziyathai shopping
   - Gave Isari 100pp
 - Drinking at the pub
@@ -144,7 +146,7 @@
   - Relkul went looking for rumors about his commanding officer (an admiral in the navy, Relkul was his lieutenant)
   - Isari went shopping for supplies to make Solandyr a proper birthday meal
 
-# 2022-02-26
+## 2022-02-26
 - Travel downtime
   - Isari learning how to divine with tarot cards, with Solandyr’s help
   - Chase training displacer kitten with live rats
@@ -253,7 +255,7 @@
   - Survival 22: no sign of fiends at all
 - Chase whispered once Isari was out of earshot: “I’m getting stronger”
 
-# 2022-03-12
+## 2022-03-12
 - Next week of travel
   - We press forward to get repairs
   - Relkul made metal trinkets for the party
@@ -291,7 +293,7 @@
     - Kal working with the repair crews to learn carpentry
     - Friend Ship III: Kal gave Chase the naval uniform
 
-# 2022-05-07
+## 2022-05-07
 - The group learned that a relic is in town
 - One of the relics is owned by a tutor
 - Sol’s father’s ship pulled into port
@@ -338,7 +340,7 @@
       - Sees a single bed, a burning green flame, and infernal writing on the walls
       - We found Magic Boi Kinross’ room!
   - Hars (21)
-    - Blight on Kinross, he failed the save for 
+    - Blight on Kinross, he failed the save for
   - Solandyr (21)
     - Telekinesis to take the staff from Kinross, divination forced a failed save, Kinross cast counterspell but it looks like it didn't work?
   - Kinross (20)
@@ -379,7 +381,7 @@
   - Sol
     - Killed Kinross!!
 
-# 2022-05-21
+## 2022-05-21
 - Solandyr has a cool magical artifact!
   - Staff with orb sitting on top
   - Blackness of the staff absorbs light

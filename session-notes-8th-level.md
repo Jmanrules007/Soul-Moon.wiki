@@ -1,4 +1,6 @@
-# 2021-01-12
+# 8th-level
+
+## 2021-01-12
 - Found a sunken frigate
   - Relkul dove down to check it out
 - Isari’s infernal script is glowing
@@ -15,7 +17,7 @@
   - Bastard: 75 gp and a ring
 - Some notes referring to songs and visions of a blue woman standing on a shipwreck calling out: “Jakesh”
 
-# 2021-01-26
+## 2021-01-26
 - The Gypsy Vixen
   - We found a boat!
   - All the history checks are bad, but: frigate

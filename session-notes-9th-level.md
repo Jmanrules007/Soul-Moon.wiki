@@ -1,4 +1,6 @@
-# 2021-02-09
+# 9th-level
+
+## 2021-02-09
 - At sea
   - Chase kept watch overnight
     - 4-5 days away from Bigwitch Landing
@@ -60,7 +62,7 @@
       - Slaves are broken and it’s unclear whether they can be restored
       - Auction house is hidden in a ruined temple
 
-# 2021-02-23
+## 2021-02-23
 - Tavern
   - Looking for 4 Silver Paw tabaxi at the auction
     - Gale of the Storm (“Gale”)
@@ -115,7 +117,7 @@
         - Isari won for 1500gp
     - Chase was knocked unconscious, revived after fight
 
-# 2021-04-10
+## 2021-04-10
 - Auction house
   - Chase took some potions and went outside to look for tabaxi
   - Everyone was rounded up outside by Coal of the Silver Paws
@@ -164,7 +166,7 @@
   - Third night, SNOWGOLEM FIGHT
     - Chase got 8 temp hp and bless (d4 attack/saving throw bonus)
 
-# 2021-04-24
+## 2021-04-24
 - Found wrecked wagons and dead bodies
 - Found Zindan!
 - Dragons and snow people found us!

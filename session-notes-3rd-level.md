@@ -1,5 +1,9 @@
-# 2020-01-20 -  (PBP - Nunyabithnus Island Surface)
-### This is a recounting of the early days when we were running play-by-post and weren't taking notes!
+# 3rd-level
+
+## 2020-01-20 -  (PBP - Nunyabithnus Island Surface)
+
+> [!NOTE]
+> This is a recounting of the early days when we were running play-by-post and weren't taking notes!
 
 - First session
  - We arrive on the beach of the starting island, unnamed at the time (note: now known as "Nunyabithnus" | note: LINK). We recall our invitation to meet the Pirate Lord Mead (note: LINK).
@@ -19,7 +23,7 @@
 ***
 
 ***
-# 2020-03-25
+## 2020-03-25
 
 - Ships Haven
   - Island port village

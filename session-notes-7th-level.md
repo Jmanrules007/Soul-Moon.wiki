@@ -1,12 +1,14 @@
-# 2020-09-16
+# 7th-level
+
+## 2020-09-16
 - Shop thievery
   - 2 wands, 3 rings, multiple potions, a book of spell scrolls, and 300gp plus the soul coin we spent there
 
-# 2020-10-20
+## 2020-10-20
 - Defeated clockwork kraken
   - It bears the mark of Lady BlackEyes
 
-# 2020-11-17
+## 2020-11-17
 - Tavern options
   - Shaking Clams
     - Fortune-teller
@@ -31,7 +33,7 @@
     - Book (ledger of purchases from animal trade)
     - 2 spell scrolls (unknown specifics)
 
-# 2020-12-29
+## 2020-12-29
 - Stuck in a watery demiplane
 - Isari is frozen in time, unable to be revived
 - Found derelict ancient ship
