@@ -1,0 +1,55 @@
+# 13th-level
+
+## 2022-10-22
+- 13th level!!
+  - Chase took Ranger 2 (hit point roll of 5, total 82hp, Fighting Style: Blind Fighting, spells: Goodberry and Hunter's Mark)
+- Went back to kobold village
+- 1 day's travel to naval base
+  - Long rest, Chase gave boots of haste to Relkul
+- Small port
+  - area for quick restocking
+  - Spotted the man-o'-war we know to be Admiral Tower's flagship
+  - Isari left her magical equipment behind
+- Rowing ashore, leaving Hars on the ship
+  - Bad strength checks, rowing takes awhile
+  - Group perception: crew on the ship is making fun of us
+- Relkul had bad deception but Chase saved it with intimidation
+- Isari and Relkul's father is likely on the docked man-o'-war
+  - Went to ask permission to board
+  - Spoke to Admiral Tower
+- Captain Doom was summoned to bring us to Jekesh
+  - Tiefling in chain mail with a barbed tail
+  - Chase insight 15 to see if they can better identify him: he's a feral tiefling
+  - Magical cannons on top level as we descend
+  - Chase convinced Doom to wait outside the door while we speak to Jekesh/Rashid
+    - Told him he smelled like eggs in Infernal
+  - Isari squeezed Ziyathai's hand and consoled her in Primordial
+  - Cornered Jekesh and confronted him with Ziyathai
+  - He'll take Ziyathai and get her work with the navy so she can stay with him
+- Isari stayed behind to chat with Tower
+  - Told him his father is the Pirate Lord Mead
+  - Asked for passage back to her home island to see her mother
+    - He said the SS Cutthroat is heading that way soon
+  - Asked her to provide a location for Loudmouth the Mute in exchange for passage
+    - She and Solandyr both failed to _scry_ on him to locate him
+    - Offered info on Whiteboard
+- Isari left items in the captain's quarters
+  - Boots of Haste
+  - Light Dragonscale Armor (Studded Leather Armor +1)
+  - Ollamh Harp
+  - One half of the pair of "seeing eyes" she purchased in the previous port (allows scrying on the owner of the other seeing eye, could communicate if both halves are activated)
+- Isari left Chase a note explaining she needed to connect with her family and step away for awhile
+  - Chase had Kal set sail
+- Went back at night to steal a magic cannon from the man-o'-war
+  - Kal and Chase rowing, Solandyr and Relkul controlling water to move the boat faster
+  - Group perception: no one on guard tonight
+  - Teleported cannon to our ship
+  - Hars knocked the gangplank over causing a ruckus
+  - Relkul poked a hole in the hull and got sucked inside
+    - Found magic cannon fuel boxes
+    - Tied it to himself with rope to tow it behind him
+  - Lookout spotted us so Solandyr telekinesis-pulled him into the water where he likely drowned (thanks to Silvery Barbs)
+  - Solandyr cast Fireball on the deck for more distractions
+  - Escaped!
+- Skipping the Adamantine Reef and heading for a port 1 week out
+
