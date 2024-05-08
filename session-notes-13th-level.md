@@ -53,7 +53,7 @@
   - Escaped!
 - Skipping the Adamantine Reef and heading for a port 1 week out
 
-# 2022-11-05
+## 2022-11-05
 - 1 week travel to port
   - _teleportation circle_ status: 188/365
   - Chase called BlackEyes
