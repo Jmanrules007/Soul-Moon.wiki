@@ -53,3 +53,120 @@
   - Escaped!
 - Skipping the Adamantine Reef and heading for a port 1 week out
 
+# 2022-11-05
+- 1 week travel to port
+  - _teleportation circle_ status: 188/365
+  - Chase called BlackEyes
+    - Told her Isari is away for the time being and that they are in charge
+    - She said to bring the cannon to her island
+      - It's two weeks away
+      - Told her we'd be three weeks
+- Arrived in port town
+  - Chase, Sol, and Kal going shopping for supplies
+    - Hars asked for alcohol
+    - Went to Magic & Beyond
+      - Drow male shopkeep with black emo hair
+      - Asked for solutions to Hars' overdrinking
+      - Amulet of the drunkard for 50gp, Tankard of sobriety for 150g (bought both)
+      - Ammit walked in!!!
+        - Was about to be overcharged for a component pouch, we stopped them and called out they were being cheated
+          - They paid anyway and told the shopkeep to find a better career
+          - Got three extra component pouches, gave one to Chase on request
+        - Ammit's full name was reduced (as a punishment?)
+        - Will meet us at our ship later
+    - Kal wants bandages for his bloodletting scrapes
+      - Went to the Righ-Taid
+        - Bought healer's kit (5gp)
+        - Chase asked for an ointment that can heal Kal's cut scars
+          - 200 doses for 20gp
+        - Bought out all their potions for 300pp
+          - Was also given instructions for Kal's salve
+    - Getting food supplies
+      - Also want more coffee
+      - 3 weeks, halved since we forage for fish: 21gp
+      - 5lb coffee (5sp apiece): 25sp
+  - Sol visiting family BUT ACTUALLY LEFT US 😭
+  - Another dragonborn met us at the Friend Ship III
+    - Tall female chromatic green
+    - Serpentine in appearance
+    - Serys, Solandyr's sister
+    - retainers:
+      - Greg (elf), Grog (dwarf), Grug (human)
+    - She's traveling in Sol's stead while he's away
+  - Ammit wants to join the crew too
+    - Seems to be one with darkness and hides a shadowy past
+- Gave Hars the tankard of sobriety
+- Sailing toward Arrendi
+  - Bad storm, group perception check with disadvantage for reduced visibility
+    - Chase 19: only one that sees giant tentacles emerging from the ocean
+    - "To arms! Many arms, dead ahead!"
+- OCEAN FIGHT
+  - Ammit
+    - Ran to kraken at front of ship, readied _blight_ for when the enemy is visible and in range
+  - Kal
+    - Rage, readied action for enemy in range
+  - Hars
+    - Cast _haste_ twinned to Kal and Ammit, backed away from kraken
+  - Serys
+    - Cast _blink_, disappeared
+  - Chase (7)
+    - Ran across ship and jumped to kraken, activated arms/visage/body of astral self, hit twice for 27 force damage
+  - Kraken
+    - Lightning storm on ship, moved up to ship
+      - Ammit hit for necrotic damage, Kal hit with javelin for 10 damage
+  - Ammit
+    - Dealt 79 damage with divine smite, regained spell slot
+  - Legendary action: hit Ammit for 18 bludgeoning and grappled, _hellish rebuke_ hit it back for 18 fire damage
+  - Kal
+    - Hit with axe a few times
+  - Legendary action: hit Kal for 9 damage and grappled
+  - Hars
+    - _blight_ for 25 damage
+  - Legendary action: threw Ammit out to sea, they skipped across the water thanks to their ring of water walking, took 26 fall damage
+  - Serys
+    - Reappeared, cast _delayed blast fireball_, didn't disappear
+  - Chase
+    - Cast _hunter's mark_, missed attacks but turned one into a hit, dealt a total of 12 force damage
+  - Kraken
+    - Flung Kal behind it away from ship, hit Chase for 20 damage and grappled them breaking concentration, hit Serys for 26 damage and grappled them breaking concentration, which set off her fireball, Chase took 18 fire damage (after failing on save but taking half damage for evasion, then reducing with Deflect Energy reaction), moved toward Ammit
+  - Ammit
+    - Stood up, dealt damage, it's under 200hp
+  - Legendary action: lightning storm, DC23 dex save, Chase passed with a 28, evaded, Ammit did self-damage and cast Blades of Blood as a reaction, dealt necrotic damage
+  - Kal
+    - Swam and ran back, anointed front ballista (will last 3 rounds in the rain), ballista missed
+  - Hars
+    - Ran across deck facing kraken, _toll the dead_, kraken saved
+  - Serys
+    - _dimension door_ brought Chase back to the ship, _blink_-ed away
+  - Legendary action: hit Ammit for 26 damage and grappled
+  - Chase
+    - Ran 10 ft away from it on the water, soul snap missed twice, claws hit twice, brought under ¼ total hp
+  - Kraken
+    - Lightning storm: Chase got 23 with Ammit's bonus and saved for no damage, moved to front of ship, Chase opportunity attack hit for 12 magic slashing
+  - Ammit
+    - Hit twice plus divine smite for 58 damage (it's under 100hp)
+  - Legendary action: lightning storm, Chase saved for no damage, Hars failed save dropping _haste_
+  - Kal + Friend Ship III
+    - Lethargy for no actions, ballista missed
+  - Hars
+    - _cure wounds_ twinned to Hars and Ammit, healed 33hp
+  - Legendary action: hit Hars and grappled
+  - Serys
+    - Reappeared, polymorphed it into a chicken
+  - Chase
+    - Grabbed it and brought it on the ship, _hunter's mark_ targeting chicken!kraken
+  - Ammit
+    - Regained spell slot, cast _aura of vitality_ (4 heals to Hars, 2 heals to Chase (+19), 1 heal to Kal, 3 heals to Serys)
+  - Kal
+    - Anointed the other ship weapons and readied them
+  - Chase
+    - Readied attack
+  - Serys
+    - cast _arcane gate_ to drop the chicken from 500 feet, chicken took 77 fall damage (1 for chicken), kraken had < 50 and died
+- Do krakens have hoards or lairs? Nature checks
+  - No hoards but the area tends to have sunken ships
+  - But the storm is going to make it hard to do any diving (plus we don't have anyone with water breathing available at the moment)
+- Kal anointed the oars since we can't run the sails
+  - Moving slowly through the storm
+- Two days to get out of the storm
+- Long rest!
