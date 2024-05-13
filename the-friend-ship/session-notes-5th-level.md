@@ -5,7 +5,7 @@
 
 ## 2020-04-16
 
-- Stygian Sea setting
+- [Stygian Sea](https://github.com/mpanighetti/dnd5e-stygian-sea)
   - Avernus with a heaping helping of Saltmarsh
   - One-shot in the Soul Moon campaign
   - Party is trapped in Avernus and needs to get back home
