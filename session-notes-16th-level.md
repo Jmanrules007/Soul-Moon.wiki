@@ -1,6 +1,6 @@
 # 16th-level
 
-## 2024-10-05
+## 2024-05-10
 
 - Isari History 16: mind flayers are in the slave trade (like how they were trying to enslave Hars and the tabaxi) and prefer telepathic speech
 - Long rest in Serys’ magnificent mansion = no elder brain mind control! Get fucked, elder brain!
