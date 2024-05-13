@@ -33,7 +33,7 @@
     - Medicine 25: chicken pox? Chase said to talk to the Steadfast Trees
   - Safe Underdark entrances: one in a religious city that houses religious artifacts (but they cut ties due to rogue agent thefts, aka where we stole Jona), also one on the first island we played in this campaign
 
-# 2024-04-12
+## 2024-04-12
 - Three weeks travel to Nunyabizniss (starting island)
 - Arrived in port town after 1 week
 - _Teleportation circle_ status (as of Sran 14 983): 347/365
