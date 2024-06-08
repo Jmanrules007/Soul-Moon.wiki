@@ -170,3 +170,57 @@
   - Moving slowly through the storm
 - Two days to get out of the storm
 - Long rest!
+
+## 2022-12-09
+- Relkul found footprints on the ship's deck
+  - Chase Survival 33 with Kal's help: goblin tracks (not fiendish), headed toward the inside of the ship
+  - 1 goblin, made in the past minute
+- Headed downstairs
+  - Perception 30: found invisible goblin hiding below-decks
+  - Releases a mouse as a distraction, Kal can't catch it
+  - Waver pins the mouse, Chase stuns the goblin
+- Goblin rogue with rapier
+  - Says they're on a job but not who they're working for
+  - Serys dominated the goblin
+  - They're here to kill Asari
+  - Working for Admiral Tower's mother (whose shop we burned down)
+  - Name is Groth
+- Serys modified his memory to think that the mother is the target
+- Sailed for 4 days to R&D island
+  - Returned the arcane cannon stolen from the Navy
+  - we'll likely be able to get the upgrade in a few weeks
+- Lady BlackEyes spoke with us
+  - Shows us a map with 3 locations marked of other magical items they want taken from the Navy
+    - 1 month away: Belt of Stone Giant Strength
+    - 1.5 months away: Blue Dragon Mask (resistance to lightning damage, other draconic abilities)
+    - 2 weeks away: Bowl of Commanding Water Elementals
+- Went to R&D department asking about new projects
+  - Say they're excited to try developing miniaturization tech using the cannon
+  - Chase got a prototype pistol and a fire canister
+    - Range 200/400 ft, 2d6 fire damage on a hit, uses our cartridges
+    - Only works with fire canisters at the moment
+    - ⅓ chance of exploding, releases all remaining charges on wielder
+  - Suggested R&D idea: pin to trigger a canister to explode intentionally and act as a grenade
+  - Got contact info to follow up with R&D gnome and report back on the pistol
+- Called Lord Mead
+  - Past Pirate Lord needs help
+  - Leads dwarven kingdom at South Pole
+  - Being besieged by “lava people” coming from the Four Former Forges
+  - 3 month journey one way
+  - Dwarven king is Lobrat Darkforged
+- Gave Hars 100pp to cover teleportation expenses and keep the circle drawing while we go on this mission
+  - Got a sigil to provide to the dwarves when it's time to come home
+- Teleported
+- Dwarves have all their memories locked away before some time period long ago
+- Four Former Forges were once used to create great weapons by adventurers who fused their souls (we know about these)
+- Went to magic shop
+  - Dwarf with shaved head
+  - Potion of fire resistance: 50gp
+  - Ring of fire resistance: 300gp
+    - Relkul bought 4
+  - Serys bought 3 magic detection crystals
+    - Glow purple if any magic or magic items are within 15 feet
+- Stayed at Prancing Pony But Gay
+  - 25 gp for 4 rooms
+  - Serys found oil of slipperiness, dwarven sex book, metal cucumber
+- Un-attuned from ice devil spear, attuned to ring of fire resistance
