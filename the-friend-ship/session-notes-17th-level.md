@@ -9,7 +9,6 @@
 
 ## 2024-06-07
 - Isari cast _thunderwave_ to wake up Serys
-- working on a plan to marry Relkul and Kal by staging Kal's disappearance in a magical maze
 - Isari talked to Galnar Thunderfist about his son Jr.
   - doesn't know what happened to him after he went into the dworb
   - He'd be back in the dwarven capital
@@ -31,17 +30,17 @@
   - Isari: "Hey Hars, how are you doing? We are on our way back up. We will see you soon!"
   - Hars: "The circle is done. Serys already knows the runes. You can come back instantly if you so choose."
 - _Teleportation circle_ complete!!!
-- Serys creating a simulacrum of Isari, who will then disguise self as Kal's kidnapper later
+- Serys creating a simulacrum of Isari to help with future _wish_ casting experimentation (we could beta test riskier wishes on snow clones)
 - Isari _sending_s to the captains of the battalion vessels under our command: "are any of you warriors? Can any of you speak Undercommon? We need someone to come clear a bunch of mind flayers from Underdark."
   - One crew responds as able to assist
-  - Isari ordered two ships to Nunyabizniss to start an assault on the mind flayers
+  - Isari ordered two ships to Nunyabizniss to start an assault on the mind flayers, left the other three to protect our families
 - The four drow refugees we rescued are the only people left in the village
 - Refugees would rather stay in their towns than go to the surface, but Isari intimidated them with a 29
 - Current date as we leave the Underdark: 2 Nax 983
 - While we wait for nightfall, Isari suggested Two Truths and a Lie as a team-building exercise
-  - Isari: I learned what the sailing constellations mean while hitchhiking, I originally joined Mead to ask him for help finding her father and protect her mother, and I really like to play the drums and they're my second favorite instrument after the lyre (lie, the lyre is her favorite and she doesn't know how )
+  - Isari: I learned what the sailing constellations mean while hitchhiking; I originally joined Mead to ask him for help finding her father and protect her mother; I really like to play the drums and they're my second favorite instrument after the lyre (lie, the lyre is her favorite and she doesn't know how to play the drums)
   - Veil: not comfortable sharing
-  - Chase: my childhood name was Chases the Butterflies Around the Steadfast Trees; my childhood rival, Poison Quills, Healing in the Shade of the Steadfast Trees, was named for an altercation with a venomous porcupine (lie; Quills had an altercation with a pufferfish); my mother, Reeds in the Shallows, Sheltered by the Steadfast Trees, recently terminated a relationship with a warlock patron after we rescued her from poachers
+  - Chase: my childhood name was Chases the Butterflies Around the Steadfast Trees; my childhood rival, Poison Quills, Healing in the Shade of the Steadfast Trees, was named for an altercation with a venomous porcupine (lie, Quills had an altercation with a pufferfish); my mother, Reeds in the Shallows, Sheltered by the Steadfast Trees, recently terminated a relationship with a warlock patron after we rescued her from poachers
   - Kal: I can speak 3 languages; I like chocolate (lie); I have had a necklace in my shoe for the past 18 years
   - Serys: I have always been a very powerful chronurgist (lie, was once a diviner); despite the length of time it's been, I can remember my original life in perfect detail (lie, don't remember where I came from); my favorite spell is _prestidigitation_
 - Walked back to the ship under cover of night
