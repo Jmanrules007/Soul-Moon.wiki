@@ -47,3 +47,117 @@
 - We let the pirates know that Hars is bringing the refugees to them and that we need assistance dealing with the Illithid invasion
   - Asked them to help restore Elden's youth
 - Said our farewells to Hars and asked her to stay close to the pirates and to keep in touch
+
+## 2024-07-19
+- magnificent mansion lights start flickering, we awaken isolated in our own rooms
+- lights flashing in a morse code pattern: `-- ..- ... .. -.-.   .-. --- --- --`
+  - Relkul translated it to "music room"
+- there's a music room in the hallway so we hopped in
+  - note: "play dead", so Isari played D-E-A-D on the piano
+- library has full-length mirror on wheels, desk, and bookshelves
+  - "put back what is out of place"
+  - books on shelf are in this order: blue, orange, violet, red, indigo, green, yellow, but reflection is in chromatic order, matching mirror opened door
+- kitchen has a pedestal, a sink, a 5-gallon jug, and a 3-gallon jug
+  - Chase is dragging the mirror to each room and checking reflections
+  - "you need to get 4 gallons of water to sit on the pedestal"
+  - solved by moving water between the two jugs
+- parlor: several chairs, table in the center, cryptex with 6 letters or blank
+  - note: "I can make people happy, I can make people cry, I can make people want me, I can drive people crazy. What am I?"
+  - solved with "love"
+- Isari checked in on Kal but got no response
+- dining room
+  - 6 mugs filled with brown liquid, note: "one of these mugs has the key to true love inside, the rest contain poison, you must drink the liquid to empty it."
+    - hand-carved wood stein with ebony handle
+    - silver chalice
+    - large glazed clay mug with stained interior
+    - ceramic tea cup and saucer with handle
+    - wood with rapier handle and "pirates and gin" written on it
+    - broken mug with silver inlay
+  - Kal's mug is unmodified, the others don't match our normal mugs
+  - Relkul drank out of the mug and the door opened
+- garden
+  - Kal standing amidst hedges and a gazebo under a starry sky
+  - Kal modified the nice outfit!!!
+  - presents Relkul's heirloom rings
+  - a beautiful proposal
+- mansion is dispelled and we all appear back on the ship surrounded by enemies
+- MEET CUTE FIGHT
+  - Serys
+    - _steel wind strike_
+  - Veil
+    - _hunter's mark_ Grand Admiral
+    - Sharpshooter shot twice, missed even with a 19
+  - Grand Admiral Levistus
+    - blizzard dealt area damage (force+cold), Chase failed save but Evasion halved, Waver saved and Evasion meant no damage
+  - Isari
+    - _misty step_ behind Levistus, missed with Silent Singer, Action Surge attacked and missed again, Chronal Shift but missed again
+  - Relkul
+    - hit Levistus twice
+  - Gith warriors
+    - hit Relkul and Isari
+  - Dragonborn soldiers
+    - hit Kal and frightened him so he reaction hit back
+    - hit Isari so she cast _hellish rebuke_ back
+    - Chase and Serys saved against breath weapon for half necrotic damage
+  - Kal
+    - rage, hit dragonborn, anointed deck which flung one warrior into the ocean
+  - Chase
+    - Astral Self, three enemies failed save for 5 force damage
+    - drew opportunity attack from dragonborn as I ran to swap places with Isari and shield her from Levistus
+    - hit Levistus twice (one crit)
+  - Warlocks
+    - 1 cast _command_ on Waver, but he has no language and isn't affected
+    - 2 missed Waver three times
+    - 3 hit Veil with magic
+  - Dire lich
+    - flat ass is rocky now???
+    - _magic missile_ hit Serys for 8 force damage
+  - Serys
+    - _steel wind strike_ again
+  - Veil
+    - missed twice with Sharpshooter
+  - Levistus
+    - hit Relkul
+  - Isari
+    - _command_ "kneel" on gith, saved
+    - teleported away with Serys
+  - Relkul
+    - hit Levistus, Second Wind
+  - Gith
+    - 1 hit Chase, Chase used 5 charges from wraps to regain 30hp
+    - 2 cast _plane shift_ and bailed out
+  - Dragonborn
+    - 1, 2, and 3 cast _plane shift_ to bailed out
+  - Kal
+    - Johna crit smote Levistus for 134 damage, he melted away as the sword sliced through a seal that was holding Levistus away, he laughed as he melted saying we did exactly what the real Levistus wanted
+    - javelin crit
+    - Frenzy crit
+  - Chase
+    - Waver killed gith
+    - Chase killed warlock 1, hit and stunned warlock 2, hit warlock 3 who saved stun, Feline Agility ran at lich
+  - Warlocks
+    - 3 cast _plane shift_
+  - Dire lich
+    - cast _blight_ on Chase, Serys cast _counterspell_ at 8th level to negate
+    - Isari trying to convince the lich to flee
+  - Serys
+    - cast _wish_ to make the lich "hail and alive and healthy again, free of your phylactery", casting _reincarnate_
+    - lich reincarnated into an archmage
+  - Veil
+    - moved _hunter's mark_ to archmage and hit with magic bowstring
+  - Isari
+    - cast _misty step_ to teleport behind the mage and held a blade to his neck, told him to work with us instead of against us, Persuasion 35
+  - Relkul deferred to Isari
+  - Kal readied an attack
+  - Chase grappled the stunned warlock and held him up to the mage
+  - Warlock
+    - 3 _plane shift_, Serys cast _counterspell_ and succeeded on roll
+  - Archmage
+    - cast _time stop_
+    - cast _globe of invulnerability_, _mind blank_, _fire shield_, _mage armor_, then upcast _lightning bolt_ on warlock who failed save for lightning damage
+  - party bypassed round to give the mage another shot at the warlock
+  - Archmage cast _cone of cold_ on warlock who saved for 12 cold damage
+  - Serys cast _finger of death_ on warlock, killed and comes back as a zombie
+  - Archmage cast _teleport_ to escape
+  - Serylacrum cast _wish_: "I wish that the teleportation spell that just occurred was reversed with the exception of all the user's clothing and items"
+- tied up the mage
