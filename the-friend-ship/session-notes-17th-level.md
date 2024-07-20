@@ -31,7 +31,7 @@
   - Hars: "The circle is done. Serys already knows the runes. You can come back instantly if you so choose."
 - _Teleportation circle_ complete!!!
 - Serys creating a simulacrum of Isari to help with future _wish_ casting experimentation (we could beta test riskier wishes on snow clones)
-- Isari _sending_s to the captains of the battalion vessels under our command: "are any of you warriors? Can any of you speak Undercommon? We need someone to come clear a bunch of mind flayers from Underdark."
+- Isari cast _sending_ to the captains of the battalion vessels under our command: "are any of you warriors? Can any of you speak Undercommon? We need someone to come clear a bunch of mind flayers from Underdark."
   - One crew responds as able to assist
   - Isari ordered two ships to Nunyabizniss to start an assault on the mind flayers, left the other three to protect our families
 - The four drow refugees we rescued are the only people left in the village
