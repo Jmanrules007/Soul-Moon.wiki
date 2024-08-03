@@ -161,3 +161,7 @@
   - Archmage cast _teleport_ to escape
   - Serylacrum cast _wish_: "I wish that the teleportation spell that just occurred was reversed with the exception of all the user's clothing and items"
 - tied up the mage
+
+## 2024-08-02
+- one-shot to playtest new Isari build (Warlock 13 Bard 4)
+- she practically one-shot an ancient amethyst dragon
