@@ -164,4 +164,12 @@
 
 ## 2024-08-02
 - one-shot to playtest new Isari build (Warlock 13 Bard 4)
-- she practically one-shot an ancient amethyst dragon
+- she practically solo'd an ancient amethyst dragon
+
+## 2024-09-05
+- mid-session, party was allowed to optionally switch classes, subclasses, and spells to PHB2024 versions
+  - Chase
+    - changed monk and ranger classes and Beast Master subclass to PHB2024 versions
+    - updated ranger spells to new versions, additionally prepared _cure wounds_ and _ensnaring strike_
+    - switched Mobile feat to Speedy
+    - Deft Explorer: Infernal and Abyssal languages, Expertise in Survival
