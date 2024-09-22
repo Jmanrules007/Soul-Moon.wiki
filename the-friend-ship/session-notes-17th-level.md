@@ -205,4 +205,9 @@
 - dad's name is Shadow That Hides
 - Isari gave a memory of her, Chase, and Odalis sailing together in their early pirate careers in exchange for a watch that keeps us in sync with the Soul Moon as long as we check it once a day
 - Chase and Kal wondered if Kevin brought us here, which would give us leverage to demand reciprocity when trying to get back home after collecting the relic and gauntlets
+- while resting in the mansion, Isari cast ceremony on Kal and Relkul to marry them 😊
+- Serys granting wishes to the party
+  - Kal wished for the effects of the Wedding rite to be permanent
+  - Isari wished to be a more capable combatant, switched to warlock 13 bard 4
+- we fed Ronald with frustration while trying to pick the lock on his magical chest, he gave Kal the gauntlets of ogre power (KAL STRENGTH 29 LET'S GOOOOO)
 - 
