@@ -173,3 +173,36 @@
     - updated ranger spells to new versions, additionally prepared _cure wounds_ and _ensnaring strike_
     - switched Mobile feat to Speedy
     - Deft Explorer: Infernal and Abyssal languages, Expertise in Survival
+
+## 2024-09-21
+- Levistus simulacrum used our teleportation circle so this is now an ongoing threat
+- Serys had a simulacrum cast wish to cast glyph of warding holding magic circle, set to activate when a hostile creature uses our teleportation circle
+- called R&D: amulet of the planes tech is still imperfect (now bodies are misting but they go where they want at least!), we told them we'll collect the amulet if they don't get it working soon
+- call from dwarf to Isari: I traded my guitar and music sheet for my memories
+  - Isari: can you tell me anything about this party? Where they went? Who they are? And still teleport back to us?
+  - dwarf: I can teleport to you. The party that has the materials now is a magus dragon. He lives on a mountaintop with some wizards.
+  - Isari: then get over here and tell us as much about them as you can. I swear to god, if you—
+- Isari cast sending to dwarf: are you coming or what?
+  - dwarf: working on restoring my people's memories, will be a few days
+- goals:
+  - save Veil's father from the Feywild
+  - retrieve artifact from the Feywild
+  - kill-stab Levistus
+- ship sailed over a fairy ring, hearts feel warm and taste of sugar in the air, and we've teleported elsewhere
+  - amber sea surrounded by swamps
+  - ship ran aground
+- found a fairy named Puck trapped by a tiger lily, set it free and they agreed to take us to someone powerful in exchange, that we might get back home
+- Veil has a guidebook with lessons from the Feywild
+- Chase caught a flydragon (fly-sized dragon) but let the go when they said they needed to go feed their family
+- Puck brought us to Kevin, the Archfey of Vibes who can read our vibes and desires
+  - Relkul's armor relic is owned by a hag coven
+  - gauntlet of ogre strength is in the Feywild too, someone named Ronald has them, he eats frustration
+  - Veil's father's made many deals with Kevin and is studying the wilds currently, his open deals with Kevin keep him from going home
+    - for him, only a month has passed
+- Kevin will teleport Veil's father back to act as a guide in exchange for a happy memory or a favor
+  - Veil giving his memory of when his father first taught him how to use a bow
+  - this will clear one of dad's favors
+- dad's name is Shadow That Hides
+- Isari gave a memory of her, Chase, and Odalis sailing together in their early pirate careers in exchange for a watch that keeps us in sync with the Soul Moon as long as we check it once a day
+- Chase and Kal wondered if Kevin brought us here, which would give us leverage to demand reciprocity when trying to get back home after collecting the relic and gauntlets
+- 
