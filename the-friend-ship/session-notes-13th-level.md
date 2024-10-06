@@ -224,3 +224,128 @@
   - 25 gp for 4 rooms
   - Serys found oil of slipperiness, dwarven sex book, metal cucumber
 - Un-attuned from ice devil spear, attuned to ring of fire resistance
+
+## 2023-01-06
+- Serys gave me one magic detection crystal
+  - pocketed
+- Cast _goodberry_
+- Asked magic shop owner where the Four Former Forges is
+  - Doesn’t know, but military personnel have been gathering in the town’s rear entrance
+- Military took us to the general
+  - None of the dwarves have come back alive
+  - Found a rear route inside the fortress
+  - The four forges
+    - 1st chamber is a platform floating atop a pool of lava
+      - Using lava to power the forge
+    - Uncertain about the others
+    - Built 1000 years ago and locked away around when their memory was lost
+  - He thinks we could be effective with cold damage
+    - Attuned back to ice devil spear
+- Gave Ammit 5 greater potions of healing
+- Found some lava friends
+  - Relkul hears in Ignan that they’re being created in the forge (native to this plane, banishment would only be temporary)
+- LAVA MONSTER FIGHT
+  - Serys
+    - _Mind sliver_ on front lava monster
+      - Failed save
+  - Relkul
+    - Ran toward front monster, dodged
+  - Lava monsters
+    - Front monster closed in on Relkul
+      - Dealt some fire damage and set him on fire
+    - Others moved forward (they’re slow apparently)
+  - Chase
+    - Hit front monster
+      - It saved against stunning strike and slow spell
+      - Cold damage seems to use double
+      - 13 fire damage around it
+    - Ran to marked monster
+      - Turned miss into hit with ki point
+      - Hit for lots of damage
+      - It saved against slow
+  - Kal
+    - Ran to back-right monster
+    - raged
+  - Ammit
+    - Feline agility, ran behind front monster
+      - Hit it real hard
+      - It split into two monsters, each having the hit points remaining of the original monster
+    - Hit again, split again
+    - Cast spirit shroud
+  - Serys
+    - Mind Sliver on center monster, failed save
+  - Relkul
+    - Hit a bunch
+    - Took burning damage
+  - Lava monsters
+    - Hit Relkul a bunch
+    - Hit Ammit a bunch
+    - Hit Chase for 7
+      - Reaction reduced to 0
+      - Still on fire
+    - Missed Chase
+  - Chase
+    - Hit marked with spear for mixed damage
+    - Hit twice with fists
+      - Couldn’t stun
+    - Still on fire, 6 damage
+      - Reaction reduced to 0
+    - Monster reaction did 11 fire damage
+      - Maintained concentration
+  - Kal
+    - Hit one with sword, it split
+    - Hit one with thunder damage hammer (resisted but no split)
+  - Ammit
+    - Hit with axe, it split
+  - Serys
+    - Cast animate dead on some dwarf skeletons with ice swords (1 minute casting time)
+  - Relkul
+    - Switched rapier to cold canister
+    - Hit one a bunch
+  - Lava monsters
+    - The one being attacked by Relkul turned to flee
+      - Opportunity attacks from Ammit and Relkul
+    - Missed Chase twice
+    - Hit Kal a few times
+  - Chase
+    - Hit twice with spear
+    - Missed twice with claws
+    - Reaction reduced on-fire damage to 0
+  - Kal
+    - Dealt some thunder damage
+  - Ammit
+    - Attacked
+  - Serys
+    - Keeps casting
+  - Relkul
+    - Hit a bunch
+  - Lava monsters
+    - One ran from Ammit + Relkul, oppo attacks did a little
+      - Ran into the lava, healed a bit
+    - One ran into the lava toward Chase
+      - Lava healed it a bit
+      - Spit lava at Chase, missed twice
+    - Hit Kal
+    - Hit Ammit
+  - Chase
+    - Hit marked creature 4 times
+    - Reaction reduced on-fire damage from 4 to 0
+  - Kal
+    - Attacked
+  - Ammit
+    - Attacked
+    - Shouted to everyone to retreat
+  - Serys
+    - Disengaged
+    - Grabbed ice swords and ran
+  - Relkul
+    - Attacked a bit but ready to run
+  - Lava monsters
+    - Various attacks on Kal, Relkul, and Chase
+  - Chase
+    - Ran after Ammit and Serys
+    - Put out fire
+  - Kal and Relkul stayed behind until everyone was gone, then both slowly moved away as the lava monsters pursued and attacked them
+- Need to rethink strategy
+  - Get tech weapons from the pirates to arm the soldiers with cold damage
+  - Swarm the base
