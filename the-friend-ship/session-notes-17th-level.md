@@ -227,4 +227,9 @@
   - Kal grabbed a chicken hut, the hags say it's a child of Baba Yaga's hut
   - call them the Nevermore Coven
   - they agreed to let us meet in person if we promise to not aggress against them before they do against us, we also agreed
+- 2Waver dissolved into dust in the night
 - Chase wished for Waver to have legendary resistance
+- discussed the hags' desired deal for the armor
+  - they want us to bring Cadaver Collector ("Cece") to the Hells intact within one week or else the armor is teleported back to them
+  - we don't love this deal so Serys told Puck to attack them to kick things off, he caused one hag to run into the corner in confusion
+- next session will start with HAG FIGHT
