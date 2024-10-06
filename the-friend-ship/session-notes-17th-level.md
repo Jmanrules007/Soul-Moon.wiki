@@ -210,4 +210,21 @@
   - Kal wished for the effects of the Wedding rite to be permanent
   - Isari wished to be a more capable combatant, switched to warlock 13 bard 4
 - we fed Ronald with frustration while trying to pick the lock on his magical chest, he gave Kal the gauntlets of ogre power (KAL STRENGTH 29 LET'S GOOOOO)
-- 
+
+## 2024-10-05
+- walking toward the hags
+- feasted on mushy fruits
+- Waver killed a bulldograt and ate it
+- Waver took Serys' next _wish_ and got a laser pointer Chase can use
+- dwarf tried to teleport to us but couldn't since we're in the Feywild
+  - Isari said we'd contact him when we're back on the Soul Moon
+- Serys' simulacrum tried to get us to wish for her to become a real person, but instead Isari wished for a simulacrum of Waver
+  - Waver simulacrum appeared, has a dead-eyed stare but generally seems friendly and shares the features of Waver
+  - had a good laser pointer session
+- Isari bonded with Kal over their upbringing
+- Chase named the simulacrum Wavering Logic of the Land of Fey (still Waver for short)
+- hags speaking to us through ravens
+  - Kal grabbed a chicken hut, the hags say it's a child of Baba Yaga's hut
+  - call them the Nevermore Coven
+  - they agreed to let us meet in person if we promise to not aggress against them before they do against us, we also agreed
+- Chase wished for Waver to have legendary resistance
