@@ -233,3 +233,66 @@
   - they want us to bring Cadaver Collector ("Cece") to the Hells intact within one week or else the armor is teleported back to them
   - we don't love this deal so Serys told Puck to attack them to kick things off, he caused one hag to run into the corner in confusion
 - next session will start with HAG FIGHT
+
+## 2024-11-02
+- HAG FIGHT
+  - Veil (27)
+    - ran up to center row of enemies and cast piercing arrow at cranium rat, raven, and annis hag (killed raven), misty stepped back to party
+  - Isari (26)
+    - boots of haste, shatter killed another raven, hit annis hag and subtracted 11 from her next saving throw, action surge attack with ice devil spear hit annis hag again and slowed her
+  - Chase + Waver (23)
+    - Waver failed wisdom save and focused fire on blink dogs, killed one and ran toward another
+    - Chase stunned annis hag and hit second hag
+  - Serys (21)
+    - steel wind strike wiped out the blink dogs and killed annis hag
+  - green hag
+    - bestow curse (coven spells intact even with dead coven member) but counterspelled
+  - bheur hag
+    - ice storm on Kal, Chase, and Relkul, all saved for half (none for Chase with Evasion)
+    - ran to back rooms, Waver missed grapple opportunity attack
+  - Relkul (17)
+    - laid into green hag and killed her
+  - Kal
+    - raged and frenzied, ran after the bheur hag, sees a demon Frankenstein in the next room, hammer of thunderbolts knocked hag prone
+  - cadaver collector
+    - walked into Relkul's range, reaction attack hit, paralyzed Waver (Relkul saved)
+  - Puck
+    - cast sleep, cadaver collector auto-saved and cranium rat swarm saved
+  - cranium rats
+    - confusion on Isari, failed save
+    - commanded Veil to flee
+    - commanded Relkul to flee
+  - Veil
+    - feed, got bit in opportunity attack
+  - Isari
+    - confusion burned turn
+  - Chase
+    - wailed on cranium rat swarm to drop concentration on Isari's confusion, Waver still paralyzed
+  - Serys
+    - dominated cadaver collector, checked out demon corpse
+  - bheur hag
+    - wall of ice but counterspelled by Serys
+    - ran into back room, Kal hit with opportunity attack and smacked down again
+  - Relkul
+    - crit and killed cranium rats
+  - Kal
+    - crit hag
+  - cadaver collector wandered about
+  - Puck in hiding
+  - cranium rat swarms
+    - missed Isari (too low to cast)
+    - failed to command Puck
+  - Veil
+    - hit cranium rats a few times
+  - Isari
+    - killed cranium rats, borrowed Serys' steel wind strike
+  - Chase
+    killed last cranium rats
+- Puck released the magic armor from the ceiling
+- hut search, Relkul investigation 42: found broom with note on how to make it fly, varnished eyeball, 10 jewels worth 100 gp each, book of how to make a stitched devil, book of rizz (gave to Isari)
+- hag search, Chase investigation 20: component pouches, bheur hag's graystaff (gave to Serys), 300 gp
+- Chase studied the stitched devil guide and learned that it would obey us if we completed the ritual to awaken it
+  - party was mixed but Isari suggested holding onto the body for now, so Chase put it in the bag of holding
+  - Relkul added "and Holds the Bag of Holding" to Chase's full name
+- Isari discovered through her friendship bond to Serys that she turned into a dragon using her last wish
+- Veil got a fey boon for completing the quest!
