@@ -296,3 +296,4 @@
   - Relkul added "and Holds the Bag of Holding" to Chase's full name
 - Isari discovered through her friendship bond to Serys that she turned into a dragon using her last wish
 - Veil got a fey boon for completing the quest!
+- advanced to 18th level!
