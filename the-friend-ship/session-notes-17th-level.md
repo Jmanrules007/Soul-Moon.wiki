@@ -180,7 +180,7 @@
 - called R&D: amulet of the planes tech is still imperfect (now bodies are misting but they go where they want at least!), we told them we'll collect the amulet if they don't get it working soon
 - call from dwarf to Isari: I traded my guitar and music sheet for my memories
   - Isari: can you tell me anything about this party? Where they went? Who they are? And still teleport back to us?
-  - dwarf: I can teleport to you. The party that has the materials now is a magus dragon. He lives on a mountaintop with some wizards.
+  - dwarf: I can teleport to you. The party that has the materials now is a magus dragon. She lives on a mountaintop with some wizards.
   - Isari: then get over here and tell us as much about them as you can. I swear to god, if you—
 - Isari cast sending to dwarf: are you coming or what?
   - dwarf: working on restoring my people's memories, will be a few days
