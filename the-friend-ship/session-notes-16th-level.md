@@ -33,6 +33,14 @@
     - Medicine 25: chicken pox? Chase said to talk to the Steadfast Trees
   - Safe Underdark entrances: one in a religious city that houses religious artifacts (but they cut ties due to rogue agent thefts, aka where we stole Jona), also one on the first island we played in this campaign
 
+## 2024-03-29 - Roll for Shoes one-shot
+
+- rats
+    - Jon: Gus-Gus
+    - Fawn: Mercutio
+- Became awakened through planar magic
+- ended up joining the devils pretending to be imps
+
 ## 2024-04-12
 - Three weeks travel to Nunyabizniss (starting island)
 - Arrived in port town after 1 week
