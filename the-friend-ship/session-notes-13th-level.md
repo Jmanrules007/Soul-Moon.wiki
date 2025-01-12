@@ -349,3 +349,554 @@
 - Need to rethink strategy
   - Get tech weapons from the pirates to arm the soldiers with cold damage
   - Swarm the base
+
+## 2023-02-03
+- Villager assailed by a monster
+    - Ate its tail
+    - “Taily-po, taily-po, I want my taily-po”
+    - It started killing his dogs
+    - Chase gave the villager 10pp to stay at the Prancing Pony while the party stays at his house to wait for the monster
+- went to King Darkforged
+    - He’s Lord Mead’s old captain
+    - Requested cold hammers from the pirates
+        - Unknown timeframe
+    - Asked the blacksmith to mass-produce war hammers and spears for cold enchantment
+        - Will take a week
+        - Could climb to the top of the mountain to collect mithril for the enchantments
+- Rewards for helping gather the mithril
+    - Relkul asked for a dwarven rapier
+        - Gave Relkul our spool of platinum cord, pearls worth 100gp (x3), and ruby dust worth 50gp to accentuate the rapier
+    - Modifying the dragon scale bracer to incorporate the platinum gauntlet
+    - Ammit’s getting their axe tech-upgraded
+- Gave Ammit my yklwa to arm them while their weapon gets upgraded
+    - Also gave psychic elemental canister (50 charges)
+- Long rest at the cottage to recharge before meeting the monster
+- Made pour-over coffee for our all-nighter
+- Monster’s here!
+- Pair of bright red eyes staring down from a vent in the kitchen wall
+    - Looks like an aye-aye but gigantic
+    - Wants to kill the dwarf and reconstitute its tail
+    - Clocks as fiendish
+    - Ranger favored enemy history check: sounds like stories I’ve heard before
+        - Doesn’t have magical damage but teeth and claws are venomous
+        - Doesn’t speak infernal or abyssal
+        - The stories never end peacefully
+- It said it would follow our scent back to the dwarf and started to crawl back into the vent
+- Kal grappled it by the tail stub
+- TAILY-PO FIGHT
+    - Chase (17)
+        - Activated all astral self stuff
+        - Hit once with ice devil spear for 10 piercing and 10 cold damage, slowed
+    - Ammit (17)
+        - Switched yklwa to psychic damage
+        - Crit for 64 damage, hit again for 19 damage
+    - Relkul (15)
+        - Hit for 14 damage, missed, hit for 15 damage, trip attack for 6 damage, knocked prone
+    - Taily-Po (11)
+        - Broke grapple
+        - Tried to run, oppo attacks from Chase (hit for 10 piercing/10 cold) and Kal ( 21 damage, added 4th level smite foe 33)
+        - Saved against slow
+    - Kal (11)
+        - Hit for 14 damage, missed
+    - Chase
+        - Jumped above and dropped in front of the creature
+        - Hit for 11 piercing + 10 cold ( saved against slow), nat-20 killed it
+- Body was trying to reform
+- we extracted 7 taily-po claws
+- Relkul decapitated it and kept the head to taxidermy it
+- Threw the body in the fire, glowing body stopped
+- Short rest (regained hit points)
+    - Told Ammit the story of my name
+    - Ammit’s story
+        - Name means “devourer of the dead” in their tribe’s language
+        - Tribe saw fit to give it to them
+        - Their power comes from their god who betrayed them
+        - Fought back against their tribe who wanted them to perform a blood sacrifice and siphon their god’s soul into their body
+        - Every drop of blood Ammit spills furthers their god’s return to the world
+        - Warned against “Zaltec”, the core of Ammit’s betrayal
+    - Chase showed that the yklwa has their journey carved into it, including their brief relationship with Isari and their breakup accentuated with the symbol of Zariel
+    - Told Ammit that they seek to take down Zariel
+        - Relkul definitely overheard
+- Set out to the mountains the next morning
+    - Ammit cast gentle repose on the taily-po head to keep it from rotting
+    - Cast goodberry to reset berries
+- Mining!
+    - Chase used astral arms to convert str check to wis: 20
+    - Between all of us, collected 30 lb mithril (1 lb per warhammer)
+- Bought a bundle of deadly poisonous mushrooms for 2cp (paid 2pp)
+
+## 2023-03-03
+- Long rest!
+- Went to pick up rapier and bracers
+    - Wave of hot forge and coffee smells
+    - Rapier has platinum spiral with gems inset in hilt
+        - Cross-guard and pommel have layer of frost
+        - Called the Permafrost
+    - Got bracers
+    - Axe will take another 3 days
+    - Told us the king summoned us
+- King Darkforged
+    - In Hall of Monarchs asking advice of his ancestors
+    - Said BlackEyes blocked weapons requisition so Mead had to provide from his own supplies
+        - Only ~15 cold weapons
+        - Will take 3 days to provide
+    - Told King we’d scout out the fire elementals ahead of our attack
+    - We’re planning on attacking as soon as the weapons arrive
+- Kal and Relkul
+    - Shopping for groceries
+        - Seafood stew ingredients
+        - Earthenware clay pots
+    - Cooks up a meal borrowing the Prancing Pony kitchen
+        - Dex check with tools: 20, very nice fish stew!
+- Ammit and Chase
+    - scouting party
+        - I rolled nat-1 stealth
+        - Creatures got surprise hits on us
+            - Crossbow bolt hit Ammit for 41 damage (!) from a warforged hidden in the back
+                - Rogue
+                - Rusty metal
+            - Tactical retreat!
+        - Cast Goodberry and gave them all to Ammit
+            - They laid on hands for the rest
+    - The dwarves probably worked on the warforged ages ago, plus they’d know about the layout of the forges, but they don’t remember anything
+    - Searched for old records
+        - Investigation 13: took awhile but found a building that predates the memory loss
+        - Asked for books about the history of building constructs and forge floor plans, but their ongoing curse prevents them from retaining any knowledge from their past
+        - Ammit asked about restricted records
+            - Harold resisted but Ammit rolled intimidation nat-20 for 30, he gave us the skeleton key
+        - Harold was too scared, sent Joanna the assistant to help us translate titles since we can’t read Dwarvish
+        - Joanna searching our topics
+            - “Four Forges of Fortitude” about the forges, seems to be the original name
+                - Many small vents (no bigger than 1’ square) throughout the forges
+                - Chamber 1
+                    - 300-foot walkways leading to other rooms
+                - Chamber 2 (left of 1)
+                    - Several times bigger than room 1
+                    - Filled with molten mithril
+                - Chamber 3 (right of 1)
+                    - Filled with molten steel
+                - Chamber 4 (above 1)
+                    - “no name for the substance floating in this room. It’s only known that it has magical properties when turned into weapons and armor.”
+                - Long tunnel coming down from chamber 1 platform
+                    - Addition to the forge long after its construction
+                    - Magical gravity allows upward and downward movement
+                    - Below is a table with Kal’s sword, Solandyr’s orb, and the other special weapons
+                    - “This chamber was added to infuse the weapons of great warriors with their life essence”
+                - Four warforged depicted in the book
+                    - Defenders of the forges in case of invasion of the town
+                    - Skulker (rogue who shot Ammit), Crusher (fighter, great sword and great axe, full plate armor), Jet (monk with quarterstaff, can wield light as a projectile), Protector (barbarian, longsword and shield)
+                    - The warforged are independent thinkers, so they’re either being charmed or have been coerced
+            - Restricted section
+                - Necronomicon is chained shut
+                    - Gave people vampirism with its bite once
+                    - Contains rituals on summoning Vecna who would destroy the world
+                - Journal of a serial killer from around the memory loss
+                    - Mentions that he doesn’t remember his family’s deeds or trade but wants to kill
+                - Magical research papers
+                    - Detailed instructions on transferring souls into weapons, from 3-4 years before the memory loss
+                    - How to change spell damage types (effect of Solandyr’s orb)
+                    - Imbuing weapons with diving smiting magic
+                - Political history books
+                    - 10 years before demon war ended, a party of brave warriors pushed back the fiends, and they transferred their souls to the weapons to protect the world when it happened again
+                    - One was a dwarven mage (from the orb)
+                - How to travel to the Hells
+                    - Planeshift spell requires a tuning fork from that destination
+                        - The local archmage Arkhan could potentially help there
+                        - Lives in a wizard tower some ways from the castle
+                        - Eccentric
+- Kal asked the sword (Cildonn) about the dwarven memory loss
+    - She doesn’t know what caused the memory loss
+    - Galnar Thunderfist performed the rituals and would know the most about it (she’s in Sol’s orb)
+- Ammit thinks we could check the vents for degradation and dig through for a new entrance
+    - Problem: it’s 150 feet of solid rock
+- Checked on Isari with the seeing eye (turned out I could do this the whole time)
+    - She’s chained behind icy iron bars
+    - Decorated military person walks in
+        - The Grand Admiral
+    - Being interrogated for sinking a naval ship
+        - Seems to be hunting our crew down
+    - Knows she is allied with Zariel
+    - Can read Infernal
+    - mentioned the gnome imprisoned by the naval base at the equator
+- Teleportation Circle status (as of 27th of Sesk 982): 208/365
+- Called Hars, asked her to form a pirate crew and sail the Friend Ship III to Mead’s base
+- Called Mead, asked him to help us teleport to his base after we fight the elementals to meet with the Friend Ship III
+- Ammit gave the blacksmith 1000gp to switch the axe project to cap the blades with ice mithril (convert to bludgeoning/cold damage)
+
+## 2023-03-17
+- Serys prep
+    - made a simulacrum
+    - stuffed dwarf corpses in bag of holding
+- Setup at front door of fire elementals
+    - Serys + simulacrum cast Animate Dead on dwarf corpses to make 6 skeletons + 6 zombies
+    - Chase cast Goodberry, gave to Relkul, Serys 1, Serys 2, Kal
+    - Chase, Relkul, and Serys snuck to the door successfully
+        - Relkul spotted warforged
+        - Chase cast Hunter’s Mark on it, was heard by a guard
+        - Serys dropped Arcane Gate outside entrance and at back of room, folks started running through it, undead charged front door
+- ELEMENTAL FIGHT - ROOM ONE
+    - Serys Prime (24)
+        - Mind sliver on nearest elemental, it failed save, 7 psychic, next saving throw has penalty
+    - Seryulacrum (20)
+        - Mage armor
+    - Relkul (16)
+        - Ran through gate to back of room and dashed to Skulker
+        - Hit Skulker 3 times for 52 damage, knocked prone
+    - Kal (16)
+        - Raged and ran up to Skulker
+        - Grapple missed, hit for 19 magical slashing
+            - Reaction halved damage to 10
+    - Zombies (16) (aka zombozos)
+        - Shuffled forward, one missed attack. Others dashed to surround elemental 1
+    - Skulker (13)
+        - Stood up
+        - Missed Relkul
+            - riposte reaction hit for 20 damage
+        - Hit Kal for 9 damage halved to 5
+            - Serylacrum Silvery Barbs, still hit, gave advantage to Chase
+            - Moved away (fucking Mobile feat)
+    - Skeletons (11) (aka skellies)
+        - Moved up, missed all attacks
+    - Chase (9)
+        - Hit elemental for 22 damage (with Silvery Barbs advantage)
+        - Ran at Skulker
+        - Arms+visage+body
+        - Missed Skulker
+    - Lava monsters (8)
+        - Crit Chase for 19 fire damage (resist to 9), hit Chase for 11 fire (resist to 6), set Chase on Fire
+            - Reaction to reduce crit by 6 to 3
+        - Hit a bunch more things, killed a zombie
+    - Ammit (5)
+        - Ran up to Chase’s elemental, hit once, stacked 3rd level Divine Smite, 16 bludgeoning + 4 cold + 20 radiant
+        - Restored 3rd level spell slot
+    - Serys Prime
+        - Mind sliver hit elemental, -1d4 to its next save
+    - Seryulacrum
+        - Telekinesis on Skulker, slammed him into cover shield, 6 bludgeoning
+    - Relkul
+        - Boots of haste
+        - 24 damage on first attack
+        - Maneuvering attack moved Chase flanking with Skulker (my reaction), hit for 48 damage
+        - Hit for 22 damage, killed Skulker, dropped its onyx rapier
+        - Took fire damage
+    - Kal
+        - Loaded ice canister
+        - Hit elemental three times with cold damage
+    - Zombies hit
+    - Skeletons hit and crit
+    - Chase
+        - Hit lava monster with spear for 8 cold + 8 force + 11 piercing
+        - Flurry of blows hit twice for force damage, backed 5 feet away
+        - Burned for 11 halved to 6
+    - Lava monsters
+        - Killed some zombies
+    - Ammit
+        - Hit stuff probs, healed self
+    - Serys Prime
+        - Dropped arcane gate, moved toward Chase, shape water put out their fire
+    - Seryulacrum
+        - Restrained an elemental
+    - Relkul
+        - Used Create or Destroy Water to rain on self, Kal, Ammit, and elemental
+        - Second Wind to heal
+    - Kal
+        - Hit a bunch
+    - Zombies
+        - Hit and crit
+    - Skeletons
+        - Targeted restrained elemental, some hits
+    - Chase
+        - Hit for 8 piercing + 12 cold + 3 force, hit with force fists, saved all stuns
+    - Lava monsters
+        - Set Ammit on fire
+    - Ammit
+        - Hit and smite
+    - Serys Prime
+        - Mind Sliver, elemental fighting Chase + Ammit failed save, 5 psychic and -1d4 to next save
+    - Serylacrum
+        - Maintained telekinesis
+    - Relkul
+        - Ganged up on elemental with Kal, hit a bunch
+    - Kal
+        - Hit ganged-up elemental 3 times
+    - Zombies
+        - Hit a bunch
+    - Skellies
+        - Running toward east room and focusing fire on restrained elemental, some hits
+    - Chase
+        - Spear hit once for 6 piercing+10 cold+2 force, unarmed strike hit once
+    - Lava monsters
+        - Hit a bunch
+    - Ammit
+        - Hit
+    - Serys Prime
+        - Mind Sliver, elemental failed, 9 psychic damage, -1d4 to next save
+    - Seryulacrum
+        - Maintained telekinesis
+    - Relkul
+        - Hit a bunch
+    - Kal
+        - Killed an elemental! Hit restrained one twice for more
+    - Zombies
+        - Missed
+    - Skellies
+        - Hit restrained
+    - Chase
+        - Missed spears, hit twice with arms for 13+11 force
+    - Lava monsters
+        - Hit Kal for 5
+    - Ammit
+        - Hit and smite
+    - Serys Prime
+        - Moved up to draw some fire from Kal’s elemental
+    - Seryulacrum
+        - Telekinesis broken
+    - Relkul
+        - hit
+    - Kal
+        - Three hits
+    - Zombies and skeletons did more attacks
+    - Chase
+        - Hit twice, killed
+        - Ran to another and hit twice for 26 force
+    - Lava monsters attacked zombies and skellies
+    - Ammit
+        - Hits
+    - Serys Prime
+        - Mind sliver on Ammit’s elemental, failed save, 9 psychic and -1d4 to next save
+    - Seryulacrum
+        - Telekinesis restrained Ammit’s elemental
+    - Relkul
+        - Hit, won the fight!
+- Dwarves protected the area to allow a potential rest
+
+## 2023-04-14
+- Went down the thought elevator to the weapon forge
+- Strong magical connection but no objects in the room
+- Serys communed with her relic to learn about the room
+    - Not much new to say
+- Serys animated Skulker
+- Long rest!
+- Chase scouted to the east
+    - Jet (monk warforged), two lava monsters, two blazes
+- Serys opened arcane gate to Jet so we can pull them through and separate them from allies
+- Chase cast hunter’s mark targeting Jet
+- FIGHT
+    - Serys (27)
+        - Arcane gate in Jet’s face
+        - Stayed on other side of gate
+    - Lava monsters (22)
+    - Relkul (21)
+        - Hit Jet multiple times for 43 damage and knocked them prone
+    - Skeletons (21)
+        - Two hit Jet
+    - Kal (18)
+        - Rage
+        - Failed to grapple even with rage and Serys’ silvery barbs
+    - Seryulacrum (17)
+        - Telekinesis + silvery barbs pulled Jet through the portal
+    - Ammit (16)
+        - Hit + smite for 61 damage
+        - Cast wrathful smite
+    - Jet (13+)
+        - Surprised
+    - Chase (13)
+        - Ran through portal and knocked out Jet
+        - Took Jet’s bo staff
+        - Moved hunter’s mark to a lava monster
+    - Zombies
+        - Blocking portal for all but allies
+    - Blazes (4)
+        - Surprised
+    - Serys
+        - Keeping portal open
+    - Lava monsters
+        - Hit Relkul for 14 fire damage (resisted for half)
+        - Hit Kal for 20 fire (resisted for half)
+    - Relkul
+        - Disengaged and jumped through portal
+    - Serys cast modify memory on Jet to think he’s been spying for us and planned to aid us against the elementals, and gave him a goodberry
+    - Chase laid down oil of slipperiness
+    - Serys
+        - Came to aid
+    - Lava monsters 
+        - One slipped in the grease
+        - Other hit me once for 11 fire damage (resist to 5) but then slipped in the grease
+    - Relkul
+        - Did a bunch of damage to lava monsters, moved Chase between lava monsters and blazes
+    - Skeletons
+        - Ran up
+        - Hit a blaze 3 times for 16 damage
+    - Kal
+        - Rage
+        - Hit a bunch
+    - Seryulacrum
+        - Banished blaze 2
+    - Ammit
+        - Feline agility ran up
+        - Hit the dudes
+    - Chase
+        - Hit and slowed lava monster 1
+    - Serys
+        - Banished other blaze
+    - Lava monster
+        - 1 hit Relkul for 7, saved against grease
+        - 2 missed Kal and Ammit, failed against grease
+    - Relkul
+        - Killed lava 1
+    - Skeletons
+        - No clear shot
+    - Seryulacrum
+        - Ice fireball on lava 2 + Chase, lotsa damage
+    - Ammit
+        - Hit lava 2 a bunch
+    - Jet
+        - Failed to break out of ropes
+    - Kal
+        - Hit lava 2
+    - Chase
+        - Hunter’s mark moved to lava 2
+- Vampiric bo staff
+    - +2
+    - +3d6 necrotic
+    - Unless construct/undead target, regain health equal to necrotic, if at full, regain temp hp instead up to ¼ my total health
+    - Infernal weapon
+- Asked Jet why his brothers allied with the elementals
+    - A dwarf who made a deal to become a demon convinced the warforged that the dwarves abandoned them and gave them vampiric weapons
+    - Protecter is behind a door unlocked by the fiendish weapons
+    - Crusher is to the west and is a fighter with size changing power
+- Short rest to heal up before we go after Crusher
+    - Jet made the canister rapier his dedicated weapon dealing monk damage
+- Approached Crusher
+    - Chase brought out body of astral self
+    - Jet tried to persuade Crusher to stand down so we can unite against the common enemy, brought the ice sword as a peace offering from the dwarves
+    - Bad rolls all around but Jet beat Crusher
+    - Elementals unhappy, jumped at the party
+- FIGHT
+    - Serys (31)
+        - Banished both blazes
+    - Crusher
+        - Surprised
+    - Relkul (23)
+        - Surprised
+    - Skellies (22)
+        - Surprised
+    - Blazes (20)
+        - Banished
+    - Simulserys (14)
+        - Turned lava 1 into a chicken
+    - Ammit (14, dex +1)
+        - Surprised
+    - chase (13, dex +4)
+        - Surprised
+    - Jet
+        - Surprised
+    - Lava (13)
+        - Chicken ran toward Crusher
+        - Lava 2 spit at Crusher, hit and set on fire
+    - Kal (5)
+        - Broke surprise with rage
+        - Brutal critical plus cold = 96 damage
+    - Zombies (3)
+        - Surprised
+    - Serys
+        - Fire bolt as cold damage at lava 2 hit for 40 cold
+    - Crusher
+        - Grew big
+        - Hit lava 2, split into 2+3 but both have super low health
+    - Relkul
+        - Buncha damage, killed lava 2
+    - Skellies
+        - All attacks miss
+    - Blazes
+        - Banished
+    - Simulserys
+        - Missed
+    - Ammit
+        - ?
+    - Chase
+        - Stuffed chicken in the bag, it suffocated to death
+        - Stabbed lava 3 to death
+
+## 2023-04-28
+- FINAL FIGHT IN THIS TERRIBLE PLACE
+    - Serys clone (32)
+        - Suggestion on Protector to “go stand in the corner and wait until the end of combat”
+    - Chase (21)
+        - Ran at devil across room with Feline Agility
+        - Activated astral self, devil saved
+        - Ice devil spear hit for 9 piercing + 13 cold (resisted)
+            - devil failed save and is slowed
+        - Unarmed strike hit for 15 force
+    - Crusher (19+)
+        - Shot at something
+    - Ammit (19)
+        - Ran at blaze 1 with Feline Agility
+        - Hit blaze 1 for 29 damage, + divine smite
+    - Lava monsters
+        - 1 hit Chase for 12 fire damage (resist to 6) and on fire, cloak of displacement suppressed
+        - 1 hit Chase for 7 fire damage (resist to 3)
+        - 2 hit Chase for 9 fire damage (resist to 4)
+        - 2 missed Chase
+    - Zombies (16)
+        - Attacked blaze 1
+    - Serys (14)
+        - Banished blaze 2 and lava monster 1 (upcast)
+    - Jet (13+)
+        - Ran at lava monster 2
+        - hit with rapier (ice canister) for 16 cold (vulnerable for 32)
+    - Kal (13)
+        - Rage
+        - Dashed toward devil lady
+    - Skellies
+        - Killed blaze 1, it dropped a blaze rod
+        - Ran at lava monster 2
+    - Relkul (9)
+        - Double dashed to devil lady
+    - Protector
+        - Walked off to the corner
+    - Blazes
+        - banished
+    - Devil
+        - Hit Chase for 9 slashing and a grapple (ongoing piercing at start of turn)
+        - Saved against slowed
+            - Serys Silvery Barbs forced reroll, now failed, gave advantage to Chase
+    - Serys 2
+        - Flipped off devil
+    - Chase
+        - Start of turn: 12 fire damage (resist to 6) + 8 piercing
+        - Broke grapple
+        - Cast Hunter’s Mark on devil lady
+    - Crusher
+        - Ran up
+    - Ammit
+        - Took blaze rod
+        - Restored spell slot
+        - Cast Crown of Madness, devil failed saving throw
+    - Lava monsters
+        - 1 banished
+        - 2 hit Chase twice for 14 fire (resist to 7) and 10 fire (resist to 5), cloak suppressed
+    - Zombies
+        - Dashed up to lava monster
+    - Serys
+        - Fire bolt (transmuted to lightning) at devil, hit
+    - Jet
+        - Hit once
+    - Kal
+        - Ran past lava monster and hit devil three times, killed her, she disappeared in a cloud of blue mist, lava monster lost form and spilled into lava
+- Told king his dead sister became a devil
+    - Not great
+    - 1000pp
+    - Got teleported to Mead to wait for our ship, boarded and headed for the equator
+- Long rest
+    - Advanced to 14th level!
+- 3 weeks travel to Isari, downtime
+    - Serys scryed on Isari
+        - She’s clearly been tortured
+    - Serys cast Dream with Isari
+        - Grand admiral tortures her every day
+    - Relkul removed the ice block from Ammit’s axe
+        - Relkul’s punchy about Serys’ evil acts (animating the dead, creating an ice clone and then killing it)
+        - Said Ammit had to smack Serys in the back of the head
+    - Chase training with Kal for Athletics proficiency
+    - 3 weeks of Teleportation Circle advancement
