@@ -2,6 +2,7 @@
 
 ## 2025-01-11
 
+- one week's travel to Wizard Town
 - group of robe-wearing folk
   - Chase borrowed one of Serys' robes to fit in
 - said they were expecting us, the dwarf called ahead
