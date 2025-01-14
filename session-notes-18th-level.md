@@ -38,7 +38,7 @@
   - navy amassing fleets in three locations: one not far from Skull Island, one by Mead's base, smallest is in an area with no known island (1 week's journey away)
   - pirates are sending large fleets to Skull Island and Mead's base, I said we'd check out the smaller fleet
 - call R&D
-  - tech is ready, it's a portal ring that causes scabby pain but otherwise works as expected
+  - tech is ready, it's a portal ring that causes stabby pain but otherwise works as expected
   - they sent the ring to us
 - Chase summoned the party back to the ship for next steps
 - Kal helped rig up the portal ring
