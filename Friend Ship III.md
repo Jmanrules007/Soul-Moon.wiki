@@ -1,0 +1,4032 @@
+# Friend Ship III
+
+## 3rd-level
+
+### 2020-01-20 -  (PBP - Nunyabithnus Island Surface)
+
+> [!NOTE]
+> This is a recounting of the early days when we were running play-by-post and weren't taking notes!
+
+- First session
+ - We arrive on the beach of the starting island, unnamed at the time (note: now known as "Nunyabithnus" | note: LINK). We recall our invitation to meet the Pirate Lord Mead (note: LINK).
+   - We met each other and Mead at a banquet of which we and one of his retainers were the only guests. He acknowledged the small names we'd made for ourselves and hired us to retrieve a magical item (note: LINK) from the within the ruins of temple on a completely untouched island.
+     - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
+- The party is accosted by Goblins set up on an extremely rickety 7ft tall watchtower.
+  - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
+    - We quickly dispatch of the goblins with no issues, Odalis decapitates the final one. Chase loots a ram alarm horn from them, and Odalis finds a map of the island with several x's on it under a hatch in the tower
+    - Chase passes the horn to Isari and says "“I figured if anyone could make a tune come out of that thing, it’d be our troubadour”, and so starts the Chasari back-and-forth
+- We're going to follow the X's to see if there's more treasure!
+  - Chase is excited! "On The Trail We Blaze" is inexplicably playing in the background
+- We found smoke and murmuring voices at the first X. The party, sans Isari, decide to start being stealthy. Isari supposedly didn't hear this decision and started playing her lute, like a dumbass (note written by Tea)
+  - We're detected! Oh no! Who could've seen this coming! (I'm sorry - Tea)
+    - Chase succeeds the stealth check (only Chase understands Goblin), Odalis and Isari are spotted! Isari loudly gives Chase shit for hiding, she and Odalis snark the Goblins+their Bugbear commander. Combat ensues
+    - This encounter is where "Kitty" and "Cheshire" originated from! Chase doesn't land most attacks and gets downed, but not much else happened
+    - Bugbear said ""The chiefs and their boss will make you pay." when Isari landed the final blow
+
+### 2020-03-25
+
+- Ships Haven
+  - Island port village
+- Inn
+  - Grammy meal: CON saving throw, success provides random combat benefit, failure causes nausea
+- Magic district
+  - Griffons and Gargoyles
+    - run by “Bubble of a Cauldron” (tabaxi old woman)
+      - Helped map the region around Ships Haven
+      - As Chase kisses her hand her entire body tenses for a moment. "I see a storm. And human birds. And some one in plate armor with a large blade as tall as them. And ice. Be aware of your travels." She pushes back her hood and they see milk white unseeing eyes. The fur around her mouth and nose is extremely gray. They notice an old looking rat sitting on her shoulder. "Beware Chases the Stars Across the Tumultuous Seas. You travel is frought with peril."
+    - Wares
+      - Potion of healing
+      - Potion of greater healing
+      - Potion of lesser restoration
+      - Wand of healing
+        - She pulls out a 2ft light blue wand with 6 red rings around it. "The rings indicate number of charges available. Each one equals a single casting of the cure wounds spell. Each dawn it regains charges. If you ever empty its charges there is a small chance of the wand breaking. It is a bit pricey though at 100pp."
+
+## 4th-level
+
+## 5th-level
+
+> [!NOTE]
+> The Stygian Sea arc was run by Mario who usually takes session notes, so the below are more broad events and session planning notes.
+
+### 2020-04-16
+
+- [Stygian Sea](https://github.com/mpanighetti/dnd5e-stygian-sea)
+  - Avernus with a heaping helping of Saltmarsh
+  - One-shot in the Soul Moon campaign
+  - Party is trapped in Avernus and needs to get back home
+  - Hell flooded over
+- Background
+  - In one effort to start an invasion of the Material Plane, some enterprising devils opened a series of large interplanar portals simultaneously, so that their war machines and armies could pass through and overwhelm the naval and pirate forces protecting the realm. The portals were opened successfully but they accidentally did so at the bottom of the seas of the Soul Moon, resulting in a gigantic tsunami bursting into Avernus. The army was wiped out by the wave and their forces were scattered, preventing them from sealing the portals before more damage could be done.
+  - Over a matter of days, the battle-scarred landscape was flooded. Once-great mountain peaks have become port islands. The River Styx was soon expanded into a great ocean the locals now call the Stygian Sea. One saving grace was that the river was sufficiently diluted that people don’t typically have to worry about losing their memories, though certain regions of the sea retain the water’s memory-affecting potency.
+  - The skirmishes between devils and demons transitioned quickly to a seafaring campaign, and the fiends modified their infernal war machines to be seafaring.
+  - Amidst the chaos, The Great Undying built a war machine into a large sailing ship, and started patrolling and pillaging, using her expertise at running a ship to make a name for herself and secure a position of power in the new seas.
+- Story beats
+  - Party enters Avernus and find the entire plane seemingly flooded into a vast ocean
+  - Keelboat is commandeered and party is conscripted into the fleet and service of The Great Undying, a shark person patrolling the waters of the Stygian Sea
+- Skeleton Crew
+  - Iris
+    - She/her
+    - Human
+    - Died 600 years ago
+    - From the south seas
+    - Gentle
+    - Genteel
+    - Southern belle
+    - Lost someone dear to her
+    - Friend to Isari
+  - Mick
+    - He/him
+    - Halfling
+    - Brusque
+    - Curt
+    - Chill
+    - Lazy
+    - Runs the Bathys furnace
+  - Brutus
+    - He/him
+    - Minotaur
+    - Soulless
+  - Esther
+    - They/them/she/her
+    - Half-elf
+    - Friend to Odalis
+
+### 2020-05-15
+
+- Xaltrax Castle
+  - Arrival
+    - As you all start to rouse from your brief respites, you hear one of the skeletons shout from the deck of the Bathýs: “Land ho!”
+    - The infernal ship plunges through a cloud of mist and pulls up to the tip of a long dock. Your keelboat follows behind and gently nudges against the hull of the Bathýs as it comes to a stop. (Perception 10: The dock seems to disappear into the mist; Perception 15: The dock winds a crooked path, stretching out of view before it presumably connects with the land.)
+    - You see the skeleton crew drop a gangplank down to the dock. The Great Undying strides down and makes her way forward to head toward the mainland. Two skeletons follow closely behind, presumably acting as a small security presence.
+    - The captain looks back to your crew and gestures to you all to follow along. “Well? Let’s go sweet-talk Xaltrax and see how much we can pimp your ride!” And she continues walking, expecting you to keep up.
+  - Approach
+    - The dock winds and twists through the water, making a much more circuitous path than you’d normally expect. At times it bends back even farther out toward the open sea than your entry point. It seems as though the intent was to draw out one’s approach, possibly giving your host time to prepare for your arrival. Like the ships you’ve seen in Avernus, the dock is made of a dark metal, and you can see a slight patina of rust starting to form in its posts.
+    - Over time, a vague coastline starts to form in the mist. As you walk, including long stretches of progressing parallel to the shore, you see that the beachfront looks unlike anything you’ve seen on the open seas of the Soul Moon. No sand is visible in this body of water, so the water line is caked with a dark, reddish muddy silt. (Nature DC 10: You suspect that clay is a rarity in Avernus, and it doesn’t seem to be a natural fit for this environment. It piles up and buckles as the water pushes against it, forming short barriers on the beach. Proper sand will take many millennia to form in any noticeable quantities, assuming the Stygian Sea becomes a permanent feature.)
+    - After several minutes consisting of many confusing left and right turns, you finally reach a section of dock that connects to the island. In sharp contrast to the boardwalk, the path in the ground is straight and leads directly to a large, foreboding castle in the distance. (Perception DC 10: Alongside the path, the ground has several long gouges scraped out leading directly to the water’s edge. Insight DC 10: You think the gouges are trails left behind from ships. This path might be where infernal ships are dragged across the terrain and sent out to sea after they’re done being built or converted. The Great Undying will confirm this if asked.)
+    - The Great Undying turns toward your crew and walks backward as you progress toward the castle. “So, uh, about Lady Xaltrax... just a heads-up, she can be a bit... extra sometimes. Just let me do the talking and we should be okay.”
+        - The doors of the main entrance swing open as you all start to approach. There’s a small creature standing in the doorway. Its barbed tail snakes back and forth behind it as it stands to its full 2-foot height, and it tilts its head upward to meet all your eyes. It speaks in perfect Common, in a manner you might hear from a servant of Soul Moon nobility: “Captain Great Undying. Captain Odalis. Mistress Dread. Master Pilshimac. Mistress Plainleaf. Master Noël. Mistress Dustmaul. Sovereign Xaltrax has been awaiting your arrival. Please follow me.”
+- Xaltrax pronouns
+  - Xaltrax will physically change forms, sometimes in the middle of conversation. I’ll preface any change with a symbol in dialog:
+    - ☿ vicubus (zie/zir)
+    - ♀ succubus (she/her)
+    - ♂ incubus (he/him)
+- Xaltrax’s Courtier rolls
+  - Groupie couatl in human form (lawful good)
+  - cave bear nicknamed "Snookum"
+  - Power-hungry bearded devil (allergic to lawful good creatures)
+  - Spy animated pile of robes
+
+### 2020-05-20
+
+- Escaped the Stygian Sea
+- Advanced to 6th level!
+
+## 6th-level
+
+## 7th-level
+
+### 2020-09-16
+- Shop thievery
+  - 2 wands, 3 rings, multiple potions, a book of spell scrolls, and 300gp plus the soul coin we spent there
+
+### 2020-10-20
+- Defeated clockwork kraken
+  - It bears the mark of Lady BlackEyes
+
+### 2020-11-17
+- Tavern options
+  - Shaking Clams
+    - Fortune-teller
+  - Ghostly Oyster
+    - Bar with fighting pit (no-weapons fighting)
+  - Wretched Crossbow
+    - Open-mic night
+  - Thankful Seagull
+    - BlackEyes thinks it’s a front for a black-market animal trade
+    - Possible reward for bringing proof of animal mistreatment
+    - Somasi - owner
+    - We’re going to expose the animal trade!
+    - We bought all the animals! Somasi was hanged for crimes!
+- Ghostly Oyster
+  - Folx (goblin monk)
+  - Kal beat Folx!
+  - Kal kicked Chase’s butt
+- Chase returned to Thankful Seagull in the cover of night to look for Isari’s soul coins
+  - Broke into safe in Somasi’s quarters and found:
+    - 15 soul coins (Isari’s collection)
+    - 100 platinum pieces
+    - Book (ledger of purchases from animal trade)
+    - 2 spell scrolls (unknown specifics)
+
+### 2020-12-29
+- Stuck in a watery demiplane
+- Isari is frozen in time, unable to be revived
+- Found derelict ancient ship
+- Captain’s quarters
+  - Clean but decrepit, no sign of blood
+  - Dead body at a desk with an open journal
+  - Journal has inky blackness across the pages, but just underneath on the right page are the words “he escaped”
+- Journal entries
+  - While reading through it, you find that most of the earlier entries are mostly just recordings of that days tasks and the writer expressing their (usually negative) thoughts on the other members of the Society's crew, the entries varying from one to two pages in length each. Each entry is dated with what you assume was the owner's estimation of the date at the time of writing the entry, and there's an entry every day, going back at least 178 days, you get the feeling that this is a continuation of a series of journals written by the owner. Rather...organized for a cannibal, you guess.
+  - You start to get bored of reading it, it's mostly just the same shit over and over again in the same format and in the same...moderately decent writing, and as you flick through the pages, starting to skim them less and less, you begin to feel like closing it and calling it a day-- ...until you reach entry 172, unlike the previous, scrawling records of their day, there's just a few, small lines of writing.
+    - "It's been 26645 days. I miss my parents. I miss my wife. I miss my son."
+  - Entries 173 and 174 are the same as the previous ones
+  - entry 175 differentiates itself, again.
+    - "I know I should only be using this as a log book, I know I know, but...no one will listen. They won't listen to me. They won't listen to her. They hear her too, I can tell, I know, the way they act, the way they talk, the way they look to the east, the way they look to the south. Jammerson took off with one of the skiffs, rowed himself right into the water spikes, just to get her to stop talking to him in his dreams. I pity them, the frozen ones. They don't have to hear her. Don't have to hear her crying."
+  - Entry 176.
+    - "Last night she spoke to me. Asked me if I knew where he was. I didn't know who she meant. She said her brother. I sat with her on the wreckage while she cried. Maybe her brother died when the boat went down. Poor girl."
+  - Entry 177
+    - "She gave me his name. Jekesh."
+  - Entry 178.
+    - "Jekesh is here."
+
+## 8th-level
+
+### 2021-01-12
+- Found a sunken frigate
+  - Relkul dove down to check it out
+- Isari’s infernal script is glowing
+  - Trying to wake the host back up
+- Found a survivor crew
+- Mentioned “blue she-demon” who claimed she could dispel the magic trapping Isari
+  - “She roams”
+  - Last seen a month or two ago headed south or east
+- Pirates tried to feed us to zombies
+  - We killed the zombies, Kal killed the pirates
+- Flotilla loot
+  - Hars: 100 gp and a cloak
+  - Kal: 500 gp and boots
+  - Bastard: 75 gp and a ring
+- Some notes referring to songs and visions of a blue woman standing on a shipwreck calling out: “Jakesh”
+
+### 2021-01-26
+- The Gypsy Vixen
+  - We found a boat!
+  - All the history checks are bad, but: frigate
+  - Frozen crew, except someone heard a voice singing but we haven’t seen anyone
+  - Blue tiefling captain Isabela
+    - Speaks of blue woman with watery hair to the south, west of the Stone Falls
+- Shipwreck
+  - We found the blue woman!
+    - Ziyithaih (zee-ih-thy)
+    - Looks just like Isari but with more watery elements
+    - Darker skin
+    - Body shimmers like water
+    - Starry shine within her body
+  - FIGHT
+    - Relkul was immediately whammied into a memory of his father Jekesh depicting his separation from his sister Ziyithaih
+      - The twins seemed to be human originally
+      - Died at the hands of their crew
+      - Revived by a maelstrom of elemental magic and turned into water elementals
+    - Relkul offered to stay with Ziyithaih if she helped the others get home
+- Ziyithaih unlocked Chase’s Astral Self
+- Advanced to 9th level!
+
+## 9th-level
+
+### 2021-02-09
+- At sea
+  - Chase kept watch overnight
+    - 4-5 days away from Bigwitch Landing
+    - Found person overboard on broken pieces of wood
+      - Alec's new character Kree’madyl
+      - Aarakocra knight
+    - Call from Lady BlackEyes
+      - APB for a gnome named Toser Fonginair
+      - a boot for a hat on his head
+      - Responsible for the death of a child
+      - Call literally for his head
+      - 100 pp reward per crew member
+- Bigwitch Landing
+  - Gigantic port city
+  - “Meet the one with the silver pall at the Bar Upon the Shore”
+    - Docking our ship at the east-most beaches past the ruined bridge
+    - Asked dockhand about the bar location: past the ruins at the parallel west-facing docks
+  - SS Cinder docked in our spot
+  - Neutral territory not affiliated with the pirates or the navy
+  - Snow’s Shops of Curiosities and Disappointments
+    - Magic item shop
+    - Associated with the Silver Paws
+    - Items
+      - Bowl of Forgetfulness: those who hold it forget the events of the last minute
+      - Sword of Mercy
+        - Cursed magic item, targets can’t go below 1 hp
+      - Circlet of Magic Item Detection
+        - Always aware of closest magical item, which is itself, and constantly alerts the wearer of this fact
+      - Gloves (?)
+        - +1 to attack and hit with unarmed strikes
+        - 1 gp
+        - Appears to make the enchanted items weaker and prone to breaking
+      - Stone of Voice Amplification
+        - Thaumaturgy-style voice amplification
+        - 2 sp
+        - bought for Isari
+      - Mariner’s Armor
+        - 100 gp
+      - Ring of Feather Falling
+        - 200 gp
+      - Ring of Protection
+        - 200 gp
+      - Bracers of Defense
+        - 250 gp
+        - Paid half up-front
+        - 1 month to make
+      - Traded my Ring of Spell Storing for the Ring of Feather Falling and Ring of Protection
+      - Bought potions for Kal
+  - Bar Upon the Shore
+    - Coal
+      - Black tabaxi
+      - Lost father and nephew
+      - Silver Paw pin on hat
+      - Leader of this chapter of the Silver Paws
+      - A ship crew was captured and is being sold to slavery
+      - Members of the Steadfast Trees were taken from their home and also are being sold into slavery
+      - Asking our party to make a deal to buy back enslaved people for 4000 pp as a first operation to form a pact between the pirates and the Silver Paws
+      - Some organization is trading in nonhuman races as slaves
+      - Slaves are broken and it’s unclear whether they can be restored
+      - Auction house is hidden in a ruined temple
+
+### 2021-02-23
+- Tavern
+  - Looking for 4 Silver Paw tabaxi at the auction
+    - Gale of the Storm (“Gale”)
+      - Grey fur tiger markings
+    - Art of the Shadows (“Shadow”)
+      - Black female
+    - Call of the Owl (“Owl”)
+      - White with grey speckles
+    - Prime Canvas (“Canvas”)
+      - Tan fur
+  - Relkul bought a barrel of vodka with party gold
+  - Isari was poisoned!
+  - Chase attacked someone suspicious!
+    - Chase and Isari killed him!
+    - Shortsword with poison-coated scabbard
+    - Light crossbow with 10 bolts (poison-coated)
+    - 10 gp (pocketed)
+    - Note: “I cannot speak from a fire, do you have ale”
+    - Hip has uncorked bottle to coat the crossbow bolts (enough to apply poison to 10 more bolts)
+    - Isari found 3 assassin’s blood doses
+      - DC 10 con saving throw, failed save, take 1d12 poison damage and poisoned for 24 hours (half on success and not poisoned)
+      - Worth 150gp apiece
+- Next day town prep
+  - Chase sold full plate and tridents
+    - 4 plate armor: sells for 1500gp apiece, offering to buy for 1000gp apiece
+    - 3 +1 tridents: 300gp apiece
+    - +5500gp and a +1 greataxe for Kal
+  - 95gp to have fine clothing altered to specifications
+    - Chase gave 200gp for this: ![chase-fancy-outfit](https://github.com/Jmanrules007/Soul-Moon/assets/10900984/f0f61c3f-b28a-4cc5-b413-c8b7901ebf7d)
+    - Chase gave Isari another 200gp and she ordered a revamped outfit for Kal
+- Auction House
+  - Auction room
+    - 5 nobles with bodyguards
+    - Auctioneer (black beard)
+    - 3 guards in armor
+    - Chase’s mother Reedsin is on display
+      - Clad in infernal iron collar with blue infernal writing
+        - Granting magical abilities and controlling her mind
+      - Eyes look wrong
+    - Walks, Gnarled Root, Quills behind her
+    - Multiple unfamiliar tabaxi up front
+    - One cage covered with cloth
+      - It’s Hars! They’re a changeling!
+    - auctions:
+      - Reedsin: won for 375gp
+      - Chase intimidated two other nobles out of bidding on the tabaxi
+      - Isari won three aarakocra (450gp total)
+      - Tabaxi x8
+        - Isari immediately upped the bid from 100gp starting to 500gp apiece
+        - Isari won for 1500gp apiece (12000gp total)
+      - Hars
+        - Isari won for 1500gp
+    - Chase was knocked unconscious, revived after fight
+
+### 2021-04-10
+- Auction house
+  - Chase took some potions and went outside to look for tabaxi
+  - Everyone was rounded up outside by Coal of the Silver Paws
+  - Isari rolled a nat 20 on Dispel Magic to remove the collar from Reedsin and without breaking it past being able to research it
+  - Hars freed by Coal
+  - Picked up all the money we spent plus the money from the other auctioneers
+    - +250pp
+    - Gave the borrowed funds to Coal
+  - Left the final prisoner with Coal (they won’t last the night)
+  - On the way back, ran into an elven child crying for help
+    - Father went missing
+    - Mysterious storm cloud persisting on the mountaintop
+    - Chase gave money to help him for the evening
+      - -10gp
+- Boon
+  - Chase’s unarmed strikes are +1 weapons
+- Ship
+  - Isari reaches out to Zariel
+  - Long rest
+- Kid’s apartment complex
+  - Kid is Daryl
+  - With mother Clara
+  - Father Zindan is missing
+  - We were given the route that Zindan would have traveled on
+  - Occasional snowstorms
+  - Recommend renting horses for travel
+    - Mr Chevy: run of the mill horses (DMG prices and features)
+    - Mr Ford: specializes in mustangs (faster) and broncos (carry more weight)
+  - Coffee is new to us
+    - Chase took .25 pounds of whole coffee beans
+- Town
+  - Hars bought an arcane focus
+  - Gave money to Hars for materials required for teleportation circle spell
+    - -50gp
+  - Paid for use of Snow’s teleportation circle
+    - -2pp
+  - Kal bought hot chocolate supplies
+  - Went back to seamstress for warm clothing
+    - Weather-proofed ponchos
+      - -3gp apiece
+  - Rented two draft horses and a cart
+    - -11gp
+    - names: Silverado and Tahoe
+- Trek up the mountain
+  - Nothing on first two nights’ watch
+  - Third night, SNOWGOLEM FIGHT
+    - Chase got 8 temp hp and bless (d4 attack/saving throw bonus)
+
+### 2021-04-24
+- Found wrecked wagons and dead bodies
+- Found Zindan!
+- Dragons and snow people found us!
+- DRAGON FIGHT
+  - White Dragon ridden by an Ice Devil
+    - Dragon was collared by the same type of collar used on Reedsin - Infernal Metal
+    - After killing the Devil, Isari cast "Dispel Magic" to break the collar off - the dragon is hungee
+  - WE KILLED DAGRON
+- Zindan was killed in one hit by evil snowmen
+  - Fuck
+    - Hoping we can get him revived in town with enough coin
+- Chase went mountain climbing to find the hoard
+  - Exhausted, but found it!
+  - More gold than will fit in the bag of holding
+    - 100 platinum pieces and a shit ton of gold
+      - Bag can hold another 15550 gold pieces
+      - Chase pocketed the platinum and put the gold in the party ledger
+  - Also found an almost assuredly cursed spear (note: LINK)
+    - It gave Chase nasty frostbite when they grabbed it
+    - Then it tried to float and stab Chase
+    - Had to stuff it in the bag of holding
+- Dragon harvest
+  - Gallstones: Ioun stones of fortitude, reserve, and self-preservation (Obtained by: )
+  - Dragon Tongue: +2 bonus to verbal charisma checks (Obtained by: Isari)
+  - Dragon Scale (enough for armour sets): +2 AC bonus, advantage on magical saving throws
+    - Everyone except for Isari got Dragon Scale Armour, Isari got accessories which only gave the second trait
+- Advanced to 10th level!
+
+## 10th-level
+
+### 2021-05-08
+- 10th level!
+- Isari and Kree decided to check the dragon’s hoard for components for Raise Dead spell (500gp diamond)
+  - Found diamonds stuck in the ice wall
+  - Isari melted the ice and pried the diamond out
+- Hars revived Zindan
+- Chase’s time at the reins has given them proficiency with land vehicles
+- Determined teleportation circle would be tricky since the horses and cart wouldn’t be able to get out of the magic shop
+- Harpies took a horse, it died
+  - Paid 50gp for the horse
+- Returned Zindan to his family
+- Chase gave the ring of evasion to Kal
+- Chase errands
+  - converted 20000gp to 2000pp
+  - Snow’s shop
+    - Sold spare Ioun stones for 1500gp apiece and ring of feather falling for 500gp
+    - Cool spear: Ice devil spear
+      - RETCON: The spear isn’t sentient
+- Met up with Solandyr (Alex’s new character)
+  - Kree left the party
+- Reminder that we’re looking for Toser Fonginair (gnome murderer), no leads yet
+- Bought chalks and inks infused with gems for 45 days of Hars’ teleportation circle spell casting (-1250gp from Chase, -1000gp from Solandyr)
+  - Hars now has 46 days worth of chalk
+- Hars set up the teleportation circle in the frontmost part of the ship at the lowest level
+  - 1/365
+- Got dragon scale armor commissioned (1.5 days to make)
+- Chase bought 3 weeks of meals for the travel at comfortable level (5sp * 6 people * 21 days = 63gp)
+- Hars cast teleportation circle twice more while we waited for the armor
+  - 3/365
+  - 43 days of chalk left
+- Bought the armor for some amount of gold (unclear)
+- Canceled bracers of defense order (got refunded 125gp deposit)
+- Isari checked in regarding info on Toser
+  - Got an image portraying the gnome
+  - Scraggly white beard, gaps in teeth, cross-eyed, boot for a hat
+  - Solandyr sketched a likeness for their spell
+  - Need to depart Bigwitch Landing ASAP
+  - Will be introduced to the pirate lords
+  - Will be brought in and given privileged information on the war, “practically everything the lords know”
+  - Will be tasked with a special mission
+    - details to come
+    - will be tasked as security for the meeting
+  - Pirate Lord breakdown
+    - Lord Loudmouth the Mute
+      - we crossed him previously
+      - Stay away from him
+    - Lord Kroz
+      - lizardfolk
+      - testing new weapons developed by pirate R&D
+      - Interested in meeting us
+    - Lordess Belltrix
+      - Halfling
+      - Keeps to herself
+      - Martial artist with elemental magic
+      - Monk
+    - Lord Kirgin
+      - Fighter
+    - Lordess Aso
+      - Divine heritage
+      - Can shapeshift
+      - Druid
+    - Lord Agoda
+      - High elf
+      - Magically inclined
+      - Wizard
+- Isari checked in with Ziyithaih
+- Solandyr attempted to scry
+
+### 2021-05-22
+- Dragon scale armor was an even trade with the spare leather
+- Chase attuned to ice devil spear (homebrew item)
+- Leaving for Skull Island
+- Solandyr scrying on Toser
+  - Toser failed save
+  - Held by the navy
+  - Developing a combustion engine to power ships
+- Chase has heard of a possible target
+  - a place the navy takes its high value prisoners
+  - Rumored as a permanent prison no one leaves
+  - Along the equator
+  - The Ice Tower
+- Isari reaching out to Lady BlackEyes to report in and ask how to proceed
+  - Stay the course while she discusses this with the other lords
+- Travel
+  - day 1
+    - Successfully fought the storm
+    - Relkul/Chase interaction
+      - Relkul explained his heightened mental acuity from consuming the dragon
+      - Chase revealed Astral Self’s name of “Kitty”
+      - Told Relkul “You’re all mad”
+  - Day 2
+    - scry: Toser alive
+  - Day 3
+    - Whales on the horizon
+    - Relkul and Chase went out to check ‘em out
+    - Relkul got flung off a whale’s tail and slammed hard into the water’s surface
+    - Chase took it as a game and intentionally got flung 30 feet up, stuck the landing
+  - Day 4
+    - Blue whales
+    - Isari tried to convince Kal to support her captaincy
+  - Day 5
+    - scry: Toser alive
+    - SORTA KRAKEN FIGHT
+      - No real thang, murdered it
+      - Collected tentacles for dinner
+  - Day 6
+    - Scry: Toser being tortured for pirate lord location
+      - Gave coordinates near our first mission retrieving the Alchemist’s Blade
+      - Tortured by Beltias
+        - Grand admiral of the navy
+    - Scry on Beltias failed
+    - Reached out to BlackEyes to report
+      - She has a stealth crew headed toward Toser but will redirect them to the Ice Tower
+      - Party became chaotic
+      - Chase hung up the call while we sort it out as a crew
+      - Chase and Isari are now co-captains
+    - Kal realized he missed his birthday!
+- 6 castings of teleportation circle
+
+### 2021-06-05
+- Travel to Skull Island finished (time skip)
+  - 15 castings of teleportation circle
+- Teleportation circle status
+  - 24/365
+  - 22 days of chalk left
+- Pirate staff dropped off a months’ worth of provisions
+- Asked to reach out to an orc clan to join the cause
+  - Given a map from Skull Island to where the clan is located
+- Magic is weakening the barriers between planes, furthered by Levistus in the Hells
+- Dread updates
+  - Traversed from 9th to 6th level of Hells
+  - Found allies to assist her
+  - Haven’t heard from her since she went to the 5th level
+- Grand Admiral Veltiuss working with the pirates
+- Out on patrol
+  - 1st pass
+    - Solandyr: perception 20
+    - Mechanical kraken are swimming in the seas
+  - 2nd pass
+    - Kal: perception 12
+    - Noticed nothing
+  - 3rd pass
+    - Chase: perception 23
+    - Ship approaching
+- SHIP FIGHT
+  - Chase activated boots of haste, arms and visage of the astral self
+  - Ship approached and fired at our hull, 45 damage
+  - Solandyr cast _control water_ and dropped the enemy ship 100 ft. downward, 34 falling damage
+  - Water elemental left the ship and sped forward
+  - Hars blessed the party
+  - Fire elemental didn’t do shit
+  - Relkul hit water elemental with light crossbow for 12 damage, helped Chase move 60 feet across the water toward the enemy
+  - Friend Ship II moved forward 60 feet and fired weapons at the enemy ship’s mast/sails, mangonel missed, ballista hit for 15 damage
+  - Kal raged
+  - Isari inspired Relkul, swam 10 feet forward, eldritch blasted water elemental twice for 14 damage, grabbed the ship to be dragged along
+  - Air elemental flew toward us
+  - Chase wailed on the water elemental for 69 damage, slowed it, and ran to the air elemental
+  - Captain can’t do shit
+  - Solandyr blinked and disappeared
+  - Water elemental moved 40 feet, slow effect ended
+  - Hars cast mage armor and fire bolted the water elemental for 11 damage
+  - Fire elemental can’t do shit
+  - Relkul shot crossbow at water elemental, 9 damage after resistance
+  - Friend Ship II hit sails for 75 damage (crit!) and 9 damage
+  - Kal threw javelin at water elemental but missed, threw again and hit for 10 piercing reduced to 5
+  - Isari cast vicious mockery on water elemental but missed, also missed with command
+  - Air elemental missed with lightning strike
+  - Chase: miss, 22 damage, slowed, 18 damage, missed with arms, ran to water elemental
+  - Evil captain can’t do shit
+  - Solandyr blinked back 10 ft forward, dash-flew and misty stepped toward the ship, total 100 feet, didn’t blink
+  - Water elemental attacked Chase with freezing strikes, 5 piercing, 1 cold (resisted to 0), 6 piercing, 9 cold (resist to 4), 10 piercing, 7 cold (reduced to 3)
+  - Hars fire bolted water elemental and KO’d it
+  - Fire elemental can’t do shit
+  - Relkul shot the air elemental for some damage
+  - Friend Ship II ballista’d the sails to death, mangonel missed
+  - Kal missed one javelin but hit with the other for 10 damage (resist to 5)
+  - Isari activated boots of haste, dashed and grabbed two of the lost javelins, shocking grasped the air elemental for some damage
+  - Air elemental missed Isari, slowing kept it from doing more things
+  - Chase killed the air elemental, leapt to the enemy ship, attacked captain for 19 damage, slowed captain, 15 force damage, second arm attack missed
+  - Captain did lightning breath but Chase evaded
+  - Enemy ship fired at Solandyr but all shots missed, one fell down and damaged their own hull for 23 damage
+  - Solandyr dropped wall of force and the ship moved up around it, punching a hole in the hull and taking 29 reverse fall damage, and water severely damaged the fire elemental
+  - Fire elemental missed Chase a bunch
+  - Relkul held attack action at captain when in short range
+  - Friend Ship II moved forward 30 feet, Relkul’s ready action triggered and shot the captain for damage (¼ hp) and prone, damaged enemy ship hull
+  - Kal maintains rage
+  - Isari commands captain to nap for a round, eldritch blasted the fire elemental
+  - Chase hit fire elemental twice, slowed, more force damage, stunned
+  - Ship stands still without captain instructions
+  - Hars lightnings the ship hull
+  - Fire elemental turn skipped for stun
+  - Relkul crossbow’d the fire elemental to death
+  - WE WON
+  - Captured ship and brought to Skull Island, elemental crew surrendered
+- Captain of the enemy ship is a half-blue dragon named Lightningwing
+- Short rest
+  - Chase used 4 hit dice
+
+### 2021-06-19
+- loot from Lightningwing’s ship
+  - 22,000gp
+  - 1600pp
+  - Two pieces of Alexanderite
+  - Two pieces of aquamarine
+  - Two black pearls (500gp each)
+  - Two pieces of peridot (500gp each)
+  - 2 +2 crossbow bolts (Relkul)
+  - Bag of beans (Chase)
+    - 10 beans
+  - Decanter of endless water
+  - Spell scroll for reincarnate
+  - Potion of heroism
+  - Potion of stone giant strength
+- Lightningwing
+  - Wearing full plate armor
+  - Longsword
+  - Shortsword
+  - Heavy crossbow and 16 bolts
+- Let’s upgrade to this warship!
+  - Moving teleportation circle
+    - Chase uses astral arms to help guide the floorboards to the new ship
+      - SUCCESS
+  - Move figurehead
+    - -600gp
+    - A few hours work
+  - The Friend Ship III!
+- Chase collects sand from Skull Island
+  - Ample amounts of sand
+- Gave one bean to Relkul
+  - Pranked BlackEyes by planting in her chamberpot
+  - Eggs that can increase stats or explode a stomach
+- Planting another one on the aft of the ship
+  - 8 shriekers
+  - Threw them out
+- Planted another one
+  - 10 pink toads
+  - Touched one and a pit fiend appeared
+  - Isari immediately shot at it
+- PIT FIEND FIGHT I GUESS
+  - Killed with the help of an angel friend
+- Sent away by pirate lords
+
+### 2021-07-03
+- Relkul went back to BlackEyes’ ship to see if there were magic pink frogs in the chamberpot
+  - Found the eggs
+  - Broke one, it’s yolky
+  - Doesn’t trust them
+  - Took the chamberpot with the remaining eggs, left a note
+  - Gave them to Solandyr for safekeeping and identification
+    - Solandyr just knows they aren’t the same magic as the toads and probably won’t transform
+  - Collapsed on the deck asleep
+- Chase starts charting a course for provisions, need magic components
+  - Survival 17
+  - Summer Isle Wharf is 3 days away
+  - Snakewallow is 2 weeks away
+  - Stagview is almost a month away (just short of our destination)
+- Isari opened the captain’s quarters, saw Chase, and closed the door to head for the crew quarters
+- Chase told Kal to set course for Summer Isle Wharf, then took a lookout position in the crow’s nest
+- Long rest
+- Solandyr got a very good arcana check on the eggs, learned their mechanics
+  - Told Relkul
+- Relkul approached Isari
+  - She laid into him but also made it clear that she’s most upset at Chase
+- Isari and Chase confrontation
+  - Chase doesn’t remember what Kitty said about her but apologized and said they wouldn’t do it again
+  - She said she despises Kitty
+  - Isari broke up with Chase 💔
+  - Kitty revealed he knows about Isari’s alignment change
+- Isari confided in Relkul to explain what all she did in Avernus
+- Solandyr scried on Jakesh
+  - Successful scry
+  - He’s swabbing the deck in a colder climate by the equator
+- Isari confided in Solandyr about her fiendish deal
+- 3 days travel
+  - Teleportation Circle status: 27/365
+  - 19 days of chalk left
+- Bought all the chalk we need
+- Solandyr gave a successful save to Isari for magic egg, wisdom +1
+- Kal successfully saved for egg, charisma +1
+- Relkul failed egg, took 39 damage
+- Shopping for magic items
+  - Identify and Guards and Wards for Solandyr
+  - Ollamh Harp (Instrument of the Bards) for Isari
+  - Javelin of Lightning for Kal
+  - Robe of Useful Items for Relkul
+  - Immovable Rod and Gloves of Thievery for Chase
+- Chase bought thieves’ tools for 25gp (personal funds)
+- Solandyr ate an egg, stat +1
+- Chase ate an egg with Solandyr’s portent, strength +1
+- Orc island
+  - Lowered weapons when they saw Kal
+  - Taken to a village with prisoners tied to poles and exposed to the elements
+    - One prisoner looks a little like Kal, dad I guess
+  - Kal’s going to fight the orc chief next session
+
+### 2021-07-17
+- BADBOG FIGHT
+  - Badbog
+    - Casts Magnify Gravity, Kal failed save
+  - Chase
+    - Activated arms/visage/body of astral self
+  - Relkul
+    - Playful nudge on Isari’s shoulder to deal damage and stacked superiority dice to help Kal
+  - Solandyr
+    - Tried to find Badbog’s arcane focus but couldn’t
+  - Kal
+    - Rage and ran forward, hit but Badbog cast Temporal Shunt, Kal failed, teleported to the start of his next turn
+  - Isari
+    - Tried to mock Badbog but failed, closed in
+  - Badbog
+    - Repositioned and started readying a spell
+  - Chase
+    - Circled the fight area to get closer to Badbog (behind Kal’s dad), readied a dart when Badbog casts her readied spell
+  - Relkul
+    - Readied a crossbow bolt “in case things escalate”
+  - Solandyr
+    - Moved 30 feet forward, readied telekinesis in case combat kicks off
+  - Kal
+    - Reappears in place, triggers Badbog’s spell which triggers Chase’s dart which hit for 12 damage (Badbog succeeded in concentration), cast pulse wave, Kal saved for half, hit for 10 lightning damage and 12 lightning damage, cut away component pouch
+  - Isari
+    - Bardic inspiration to Kal, _dispel magic_ on Badbog’s mage armor
+  - Badbog
+    - Used a Chronurgy wizard feature on Kal, con save, Kal saved, _misty step_ 30 feet away
+  - Chase
+    - Took component pouch, tried to rally the crowds against their leader but they didn’t take action
+  - Relkul
+    - Sat down
+  - Kal
+    - Hit Badbog, Temporal Shunt, Counterspelled by Solandyr, hit a bunch
+  - Isari
+    - Vicious Mockery succeeded, Mantle of Inspiration gave us temp hit points
+  - Badbog
+    - Finger of Death on Kal, saved for half damage
+  - Kal’s dad
+    - Woke up, got swole, fell unconscious
+  - Relkul
+    - Told Isari to help papa
+  - Solandyr
+    - Sees books and a dagger on Badbog’s person
+  - Kal
+    - Attacked, Temporal Shunt was Counterspelled, 12 damage, DEAD
+- Relkul kissed Kal on the cheek!
+- Isari revived Kal’s father
+- Solandyr found Badbog’s spell book with lots of fancy spells including dunamancy
+- Kal dad talked to Kal
+  - Was appointed tribe leader shortly after Kal was born, couldn’t leave the island
+  - Kal gives him the throne and says he needs to visit his mother’s grave
+  - Convinced the orcs to help the pirates
+- Long rest!
+- Isari visited Solandyr in the night
+  - Asked Solandyr to scry on Kalda Plainleaf
+    - Said she had a bad dream about Kalda
+    - Kalda succeeded on save
+- Checked in with BlackEyes
+  - Isari asked the pirates to track her father
+  - Looking to steal magic items from the navy
+    - arcane cannon
+    - Identify spell goggles
+- Teleportation circle status after traveling to and hanging out at orc island: 60/365
+- Setting out for a port with magic items
+  - Solandyr history 20: Stagview is closest and biggest and would be a safe bet
+- Looking for magic shop
+  - Solandyr investigation 20: found easily
+  - Magic items available
+    - Amulet of the Drunkard
+    - Elemental Essence Shard of Fire - 350gp
+      - bought
+    - Enduring Spellbook
+    - Hat of Wizardry - 100gp
+      - bought
+    - Heward’s Handy Spice Pouch - 100gp
+      - bought
+    - Orb of Time
+    - Tankard of Sobriety
+    - Walloping Ammunition (all)
+  - Bought 600gp of magic inks
+- Isari bought ingredients for halfling dishes
+
+### 2021-08-28
+- Watermelon festival / beauty contest
+- Everyone signed up
+- Isari won!
+- Hars got drunk
+- Hauled off 3 kegs of watermelon wine
+- Picking up a commission of earrings of walkie-talkie and meeting with a Blackeyes contact
+
+### 2021-09-25
+- Water is cloudy
+  - Solandyr: it’s mucus
+- Chase looking for the perimeter to sail around the mucus barrier
+  - It’d add days to the trip
+- Solandyr wants to run some tests on the mucus for the next day
+- Chase went downstairs to check rations
+- Relkul saw something out in the water approaching
+- Isari told Kal to get out of here
+  - Chase ran up when the ship reversed
+- Kal wisdom save succeeded, wasn’t controlled
+  - Called out to everyone
+- BAD THING FIGHT (it’s probably an aboleth)
+  - Relkul (Gray)
+    - Runs to Kal to check on him
+  - Kal (Red)
+    - Rage
+    - Readied attack when something gets in range
+  - Isari (Blue)
+    - Drew rapier and readied attack
+    - Told Sol to move water to push the ship away from the creature
+  - Chase (Green)
+    - Ran to side of ship
+    - Astral Self activation
+    - Readied attack action for when something gets in range
+  - Hars (Yellow)
+    - Cast water breathing on everyone who needs it
+  - Solandyr (Dark Blue)
+    - Flew up in the air
+    - Readied telekinesis for when something moves in range above the water
+  - Baddie
+    - Aboleth surfaced
+      - Chase reaction attack missed
+      - Solandyr reaction telekinesis, aboleth failed roll
+        - Aboleth lifted straight up out of the water, restrained
+      - Isari reaction went off but missed
+    - Probed Sol’s mind but he made the save
+  - Minions
+    - Climbed onboard
+  - Aboleth legendary action tail swipe hit Isari
+  - Relkul
+    - Haste boots
+    - Lots of attacks, most hit
+  - Kal
+    - Hit
+  - Isari
+    - Thunder wave minion, thunder damage and pushed off ship
+    - Mantle of majesty to cast command on the other minion
+  - Chase
+    - Hit aboleth with ice devil spear and astral arms, dead
+- Minions want to worship us as gods
+- They say the aboleth had gold and an open portal to the Elemental Plane of Water
+  - Everyone but Kal swam down to the lair
+  - Cave with air pocket
+  - investigation
+    - Lots of riches, driftglobe, magic hide armor and dagger (Isari took)
+- Led to the portal
+  - Relkul poked head through and saw a leviathan
+  - Yeah we need to close this quick
+  - Isari succeeded in dispelling the magic and the portal closed
+- Kal sees a ship coming
+  - Flag has claw with iridescent gem
+  - Sol’s mom?
+- Lead merrow’s name is Guppy
+- Isari confessed we aren’t gods but gave them a choice between running their own affairs or joining the pirates
+- They’re pretty hopeless and insist we’re their gods
+- Isari asked the merrow to search the equator for a man-o-war ship (her dad is likely stationed there)
+- We all resurfaced and saw another ship (Sol’s mom)
+
+### 2021-11-20
+- Arrived at destination island
+- Almost completely covered with a red fog
+- Town is surrounded by giant stone wall with statues that appear to repel the mist
+  - One statue is crumbled and the mist is seeping in
+- Lady BlackEyes omitted details out of spite against Relkul but said we can find our contact at Tavern on the Dock
+- Tavern on the Dock
+  - Picked up package from an orc contact of BlackEyes
+    - Now we have ear pieces!
+  - Kal got the letter from his father translated into Common for the benefit of his crew to read back
+  - Solandyr bought blue suude
+- Asked around about the mist and the broken statue
+  - Ice shattered the statue a week ago
+  - The mist causes non-divine magic to potentially trigger wild magic
+  - Asking for help researching in the libraries on how to recreate the statue
+- More ice on another statue!
+- Chase ran real fast to see what’s happening
+- Statue collapsed as Chase was getting a clear view
+- Chase can’t see anyone out there but they can trace the path of the ice magic
+- Survival 26: staying on the path of the ice magic
+- 500 feet out, found an area someone had been walking around in
+- Good group survival: got another 1000 ft, found a cave
+- Ventured into the cave
+- Isari lit Chase’s torch with prestidigitation
+  - Passed concentration check, no wild magic
+- Kal shared letter from Gull Storm Sword
+  - Chase history 23 on “a place where they protected religious artifacts”
+  - Maybe this red mist town!
+- It’s the Underdark!
+- Chase and Relkul are sneaking along while Isari and Kal attempt to ask around for information on who’s targeting the statues
+- Town name is Enyfa Thalas
+- Red mist comes from a rock that cracked open which the people of the town have been unable to close
+- Creature emerged from the crack and has been residing peacefully in the town, passing coins around
+  - Looks like a nice frog person
+  - Casts ice magic
+  - Zariel: it’s a hezrau
+- Isari and Kal approached the crack
+- Isari cast Dispel Magic
+  - Succeeded on concentration check
+  - Rolled 20 on dispel magic
+- Seem to have stopped the influx of red mist but there’s still a lot of it in the air
+- Hezrau and the soul coins are open threads we need to address
+- Chase talking to a kobold named Gaff
+  - Hezrau stayed at the Rusty Leopard but moves every night
+  - Hezrau is Beelzebufo
+- Other tavern possibilities
+  - The Rusty Nail
+  - The Hellhound
+  - Rosie’s Pub
+  - The Displacer Kitten
+  - The Iron Bull
+- Decided instead to reconvene in the surface town so we can all meet up
+  - Plan is for Isari to cast Control Weather and dissipate the surface red mist, which would make it easier for us to confront Beelzebufo
+
+### 2021-12-18
+- Isari dispersed mist at dawn with Control Weather
+- As the red mist disappears, a familiar fog drops over the city
+- Everyone in the city freezes in place except children (and us)
+- Golden letters in the sky: “KRAMPUS COMES FOR THE WICKED IN THIS CITY”
+- Perception checks:
+  - Sounds of children screaming in town
+- Solandyr opts to read his book
+  - Relkul tried to knock the book out of his hands with a crossbow bolt but it ricocheted off the book from a magical shield and thudded into Solandyr’s chest
+  - Solandyr banished Relkul for a minute
+- Kal found a traumatized child
+  - Started gathering more kids
+- Chase found and killed an imp
+  - It burst into snow instead of fire
+- Kal hears jingle bell steps from north in the city
+- Kal drops the kids off with Isari then sneaks up to check out the noise
+- Krampus!
+  - points: “KAL, YOU HAVE BEEN NAUGHTY AND MUST BE PUNISHED”
+- KRAMPUS FIGHT
+  - Kal
+    - Tossed hand axe, did partial damage
+  - Relkul
+  - Imp
+    - Moved and turned invisible
+  - Cloaker
+    - Moved up
+  - Kal
+  - Chase
+    - Boots of haste
+    - Ran up to Krampus
+  - Legendary action: claw attack on Chase missed
+  - Krampus
+    - Better Not Cry to cast Cause Fear on Chase
+    - Chase failed, frightened
+  - Isari
+    - Skip
+  - Relkul
+    - Boots of haste
+    - Ran up alongside Chase against Krampus
+    - Bunch of hits
+  - Legendary action spell cast on Relkul
+    - Relkul saved!
+    - No curse
+  - Imp
+    - Stung Kal
+  - Cloaker
+    - Kal failed save, now frightened
+  - Kal
+    - Rage, ended fright
+    - Hit imp
+  - Chase
+    - Ended fright
+    - Hit with ice devil spear, full 6 piercing, half cold to 6, Krampus is under slow spell
+  - Krampus
+    - Stood up out of Chase’s range
+    - Hit Relkul with piercing whip
+    - Slow ends
+  - Isari
+    - Dropped hut, sent children to shelter
+    - Flew to the combat alley
+    - Bardic inspiration to Kal
+  - Legendary action claws hit Relkul
+  - Solandyr
+    - Spread wings and started flying toward us
+  - Relkul
+    - Took chain piercing damage
+    - Second wind healed
+    - Broke chain grapple
+  - Legendary action chain attack missed Relkul
+  - More imps!
+  - Cloaker
+    - Bite missed Kal
+  - Kal
+    - Hit cloaker
+  - Chase
+    - Arms of astral self
+    - Stabbed Krampus and slowed
+  - Krampus
+    - Did something, probably hit Relkul
+  - Isari
+    - Ollamh harp cast fire storm
+    - Chase saved, no damage
+    - Several demons died, none appear to have fire resistance
+    - Landed on ground
+    - Mantle of inspiration, group clustered around Krampus
+  - Legendary action chain attack hit Relkul
+  - Solandyr
+    - Flew over the buildings to see Krampus
+    - Fireball on Krampus’ head, failed save, died
+  - Imp turned to snow and fog cleared away
+  - Fires extinguished
+- We found 5 tuning forks!
+- Isari has a vision during a long rest
+  - Connection to Zariel
+  - She says stop fucking around or they’ll take the world
+  - Zariel: “MAKE. HIM. PAY.”
+    - “Him” is probably Levistus
+- Chase got thieves tools proficiency for practicing so good!
+- advanced to 12th level!
+
+## 11th-level
+
+## 12th-level
+
+### 2022-01-01
+- 12th level!
+  - Chase took a level in ranger
+- Gave tuning forks to Solandyr to _identify_
+- Group voted to hunt down Beelzebufo after mists were dissipated and before it could regroup
+- Kal found his ancestral sword and wrapped it in magical cloths to prevent telepathic speech
+  - But then drew the sword when the guards tried to stop him from taking it
+  - Sword now talkin’ in his head
+- Kal knocked the guards out to take the sword
+- Tracking the beelzebufo
+  - Chase survival 29: heading toward the cave, red fog is spilling out
+  - Relkul and Chase snuck ahead to scout for the beelzebufo in the tunnels
+- devil ambush
+  - stealth 20, investigation 22: three spiky winged devils wielding spears
+  - Chase climbed the building, sees another spined devil
+  - Ranger senses: 6 small fiends (spined devils), 1 medium, 1 large
+  - Hezrou with a black metal band spiraled around its arm
+- DEVIL FIGHT
+  - Chase activated astral self while jumping down toward one barbed devil, hit with ice devil spear, it died after piercing plus cold damage (doesn’t appear to resist/immune cold), ran within 10 feet of Hezrou
+  - Kal raged and dashed to catch up
+  - Hezrou, medium devil, spined devils all surprised at start of combat
+  - Hars cast _spiritual weapon_ at 4th level and hit one of the devils in flight
+  - Relkul flanked barbed devil with Kal and hit plus piercer plus sneak attack, insta-killed
+  - Isari dashed and gave a Bardic Inspiration to Kal
+  - Solandyr jumped out of apparatus and ran up
+  - Chase failed stench save but is immune to poison, stunned hezrou, hit 4 times
+  - Kal threw hand axes and killed a flying devil
+  - Medium devil made of shadows, missed attack on Chase
+  - Spined devils missed attacks
+  - Hars moved spiritual weapon, ran forward, cast lightning bolt through Kal at enemy
+  - Relkul ran up to spined devil, fired crossbow as maneuvering attack, Solandyr moved 15 ft up as reaction
+  - Isari cast _eldritch blast_, three beams hit and killed spined devil, Mantle of Inspiration to Solandyr, Relkul, and Kal, ran down side alley toward the hezrou
+  - Solandyr ran up beside Asari, tried to cast sunbeam, failed save against wild magic, removed 9 years of age
+  - Chase hit shadow devil with ice devil spear, failed save and is slowed, hit and stunned hezrou
+  - Kal's cool sword did lots of damage and killed the hezrou! Metal spiral falls to the ground, hit shadow devil twice
+  - Shadow devil attempted to phase through the wall, attacks of opportunity from Chase (crit) and Kal killed it
+- Solandyr is now 15 years old??
+- Isari dispelled the new portal
+- Solandyr shopping for augury and divination supplies
+  - Investigation 25: success!
+  - Bought the things
+- Tuning forks attuned to different planes of reality
+  - Nine Hells
+  - Pandemonium
+  - Limbo
+  - Beastlands
+  - Arcadia
+  - Chase left the tuning forks with Solandyr
+
+### 2022-01-15
+- Isari offered to take Ziyathai shopping
+  - Gave Isari 100pp
+- Drinking at the pub
+  - Chase Perception 27: saw drug-dealer in the corner
+    - Told Solandyr, he ignored it
+  - Relkul asked for a barrel of their finest brew
+    - Insight: they’re trying to sell him swill
+    - He called them out
+    - They said go somewhere else
+    - Chase asked where
+      - Persuasion 22: Golden Pony pub
+      - Gave the bartender 1pp tip
+- Golden Pony pub
+  - People are drunk and disorderly
+  - Relkul questions
+    - what they have
+      - Grog
+        - Chase asked for a barrel: 2sp
+          - Gave 1pp and said to keep the change
+    - where to get supplies
+      - The Storehouse
+    - Golden Bahamut statue
+      - Everywhere
+- Picked up provisions
+  - Minus meats since we can now catch more fish than we’ll ever need
+- Isari shopping for trinkets and clothing (buying gifts for the crew)
+  - Investigation 20+: found a hole-in-the-wall shop hidden away
+    - Rust bag of tricks
+    - Broom of flying
+      - Command word is the draconic word for “fly”
+    - Crown of the forest
+      - Makes the wearer believe illusions are real, harder to save against
+    - Deck of illusions
+    - Dust of deliciousness
+    - Emerald pen
+      - Widow used it to write her husband’s books
+        - Can display words in the air
+    - Insignia of claws
+      - Symbol of the Cult of the Dragon
+        - Used by their operatives to improve their ability to combat without weapons
+    - Spellwrought tattoo, 3rd level (summon lesser demons)
+  - Isari bought everything for 800gp (80pp)
+  - Put everything in a burlap sack previously used to store corn
+  - Ziyathai looked around too
+    - Something with icy magic
+      - A visual effect when held, with some combative uses
+        - 200gp
+        - Sold!
+        - White chromatic rose
+- Isari’s gifts
+  - Kal: spellwrought tattoo 3rd level
+  - Relkul: rust bag of tricks
+    - Solandyr cast identify: it’s legit
+      - Relkul immediately used it and summoned a giant boar
+  - Chase: Insignia of Claws
+  - Solandyr: broom of flying
+  - Hars: deck of illusions
+- Setting out for the next port town
+  - Teleportation Circle status: 158/365
+- Approaching Port Pablo
+  - Plateau above the water
+  - Houses built alongside the cliff sides
+  - Perception 17: wind blows and catches the flag of a ship in port
+    - Opalescent claw clutching a gem of Solandyr’s color
+    - We let Solandyr know
+- Isari was approaching Solandyr on another topic but pivoted to a summons regarding the earpiece missive
+- Captain not onboard, in storehouse
+- To the storehouse!
+  - Solandyr’s mom!
+    - She’s iridescent! Same as Solandyr apparently!
+    - She saw Solandyr, presumably recognized he’d lost years
+- Back to her ship!
+  - Went in captain’s quarters
+  - Ship name is Gwawr
+  - She revealed it’s his birthday
+  - He revealed he’s been de-aged 9 years (28 to 19)
+  - Solandyr apparently was going to be sacrificed to a demon
+  - Flag was changed in honor of her son when he was kidnapped
+  - She doesn’t like BlackEyes
+  - Acts as an independent pirate ship
+  - We all have some wine together and toast to Solandyr’s birth
+  - Gave a book of “Possible Locations of Holy Artifacts” to Solandyr
+    - Sentient weapons formed from ancient heroes
+    - Voluntarily transformed themselves to act as guides for future heroes fighting fiendish incursions
+    - Kal has one!
+    - There’s also a crystal orb
+  - Gave Solandyr a sending stone to stay in touch
+  - Suggested not working with BlackEyes
+    - She made a deal with a being from another realm (great old one warlock)
+    - Try Lordess Bellatrix (halfling monk) instead
+- Port Pablo activities
+  - Chase took displacer kitten hunting for rats, 2sp apiece
+    - D100: killed 16 rats for 32sp
+  - Relkul went looking for rumors about his commanding officer (an admiral in the navy, Relkul was his lieutenant)
+  - Isari went shopping for supplies to make Solandyr a proper birthday meal
+
+### 2022-02-26
+- Travel downtime
+  - Isari learning how to divine with tarot cards, with Solandyr’s help
+  - Chase training displacer kitten with live rats
+    - Isari raised an eyebrow, Relkul on standby to kill anything that gets away
+  - Isari read Kal’s fortune
+  - Solandyr reading book on magic relics
+    - All the weapons were adventurers that traveled together, so talking to Kal’s sword might shed more insight
+      - He knows where one of the weapons is
+      - Double-bladed sword always mentioned as being kept amongst an order of monks (don’t know which)
+      - Rapier held by a thieves’ guild
+        - No guns
+        - Katana was held by someone with claws
+  - Relkul crafting gifts for the crew
+    - Forge plus smith’s tools
+  - +7 days of teleportation circle (165/365)
+- Arrived at Port Randomname
+  - Medium-sized
+  - Solandyr found a hole-in-the-wall magic shop (nat-20 portent roll used for investigation)
+    - Terry and Rory’s Delve Into Shopkeeping
+      - Ridiculous magic items
+      - Komodo dragon shopkeep is Terry, Rory is literally Rory the Centurion from Doctor Who
+      - Bought belt of fire giant strength for Kal (-1000pp)
+      - Bought magic map that displays the layout of the town you’re in (-100pp)
+        - Had it upgraded to allow us to specify a location without being there (-100pp)
+          - They’ll teleport it to us when it’s done in a week
+  - Chase and Kal bought a week of food supplies
+  - Solandyr looking for drug deals
+    - Picked up drugs and spices
+  - Isari picked up a kraken and Aboleth gold statue, and a ship in a bottle
+    - Took 100pp spending money from party ledger
+  - Relkul went shopping at the smithy with Kal
+    - Took 1000pp spending money from party ledger
+    - Kal wanted to make sure Relkul wasn’t uncomfortable around him since he made a demon deal
+      - Relkul: “I’m always comfortable around you”
+      - THEY KISSED
+  - Chase picked up ballista bolts and mangonel stones
+    - 40gp for 20 of each
+    - Took job to kill foxes terrorizing a local hen house (training Waver)
+      - Waver killed 2 foxes
+      - Farmer paid 20sp
+- Solandyr cooking dinner for the party using the “spices” (definitely drugs)
+  - Con saves from everyone
+  - Chase saved (and is immune to poison and disease anyway)
+  - Relkul failed save with a 9, got an upset stomach
+  - Hars super failed with a 6 (nat-1), having a terrible acid trip
+    - can’t hold a cohesive shape
+    - Thinks we’re monsters and is attempting to cast spells at us
+- HARS BAD TRIP FIGHT
+  - Chase
+    - Three unarmed strikes (holding back for normal damage), two hits, stunned
+  - Hars: stunned
+  - Kal
+    - Grappled Hars
+  - Isari
+    - Lesser Restoration removed poison, combat ended
+- Chase passive perception 17: Isari is smiling but it seems hollow as she leaves to help Relkul
+- Isari to Relkul: she’s “thinking of things to come”, is a little worried, isn’t going into details
+- As the ship leaves the island, it enters a green fog
+  - Otherworldly voices coming through singing a song
+    - “Three times around / Went our valiant ship / And 3 times around / When we went twee”
+  - As the song ends, a transparent green ship appears beside us
+  - 6 ghosts appear on the deck
+    - No weapons drawn
+  - The largest of them speaks to us
+  - Chase introduced themself as captain
+  - The big guy is the ghost captain and says he’ll possess Chase
+- PIRATE GHOST FIGHT
+  - Isari (24)
+    - Cast Fly on self with Ollamh Harp, flew from privy to 10 feet above the deck, Mantle of Inspiration for Chase, Kal, Hars, Solandyr, self, Chase and Kal stepped in-between the ghosts and the rest of the party
+  - Legendary action: forced obedience, Kal failed save, is forced to bow until end of his next turn, speed 0, no actions/reactions
+  - Ghost captain
+    - Possession on Chase, Chase succeeded on save and is immune for 24 hours
+  - Solandyr (18)
+    - Cast Sunbeam on 4 ghosts + Chase: Captain, ghost 1, ghost 2, ghost 3, Chase all failed, lots of damage and blinded
+  - Ghosts
+    - One blind ghost used horrifying visage targets anyone in 60 feet that can see the ghost (Relkul isn’t here yet and Chase can’t see), Hars and Kal failed and are frightened, other two blind ghosts skipping turns, one used withering touch on Kal, hit for 19 necrotic damage (144/155), one hit Solandyr with withering touch
+  - Kal skipped turn, now immune to horrifying visage
+  - Hars (10)
+    - Cast Sunbeam on two ghosts killing one, saved against Horrifying Visage
+  - Relkul (8)
+    - Boots of Haste, ran from privy onto the deck, ran past a ghost to run alongside Kal, opportunity attack missed, Relkul used Riposte reaction to attack back, did some damage, hit a blinded ghost for some more damage
+  - Chase (6)
+    - Arms of astral self, hit ghost captain twice (both are blinded so disadvantage is canceled) for 15 damage, stunned
+  - Isari
+    - Plays a discordant 4-note ascending tune on the Ollamh Harp, flames sprung up across the deck as she cast Fire Storm for 52 damage, lots of failed saves (Chase auto-failed for blindness but evasion halved damage), ship is now on fire, hull, sails, and front mangonel took the damage, Mantle of Inspiration
+  - Ghost captain: stunned
+  - Solandyr
+    - Fireball on just ghost captain, auto-failed but resisted
+  - Ghosts
+    - Crit withering touch on Solandyr, knocked unconscious
+  - Kal
+    - Rage, 15 magical slashing damage, killed ghost captain with a crit, he exploded in a cloud of necrotic damage, Kal saved, Chase failed
+  - Hars
+    - Twinned Cure Wounds self and Solandyr 18 hit points
+  - Relkul
+    - Ran up to last ghost, hit for 16 damage with sneak attack (resisted), feinting attack bonus action for advantage hit for 23 damage (resisted), third attack hit for 17 damage (resisted), killed last ghost!
+- Isari used Mantle of Inspiration to reset everyone’s temp HP
+- Isari cast Create Water to put out the fire
+- Chase used Quickened Healing to regain 5 hit points
+  - Again to regain 6 hit points
+- Hars healed Chase and Solandyr for 24 hit points
+- Kal used dragon blood to reset the sails
+- Chase told Isari she could always talk to him if something went wrong
+  - She’s going through some shit
+- Chase looked for evidence of fiends
+  - Survival 22: no sign of fiends at all
+- Chase whispered once Isari was out of earshot: “I’m getting stronger”
+
+### 2022-03-12
+- Next week of travel
+  - We press forward to get repairs
+  - Relkul made metal trinkets for the party
+    - Made Waver a name tag!
+  - Isari added items to bag of holding
+    - 5000gp diamond
+    - Leather and studded leather armor
+  - Teleportation Circle status: 172/365
+- Naval port town
+  - Naval captain sent us to dock 5 to speak to the shipyard about repairs
+  - Naval sergeant checked us in
+    - Directed us to shipyard
+    - warehouse beyond that for supplies
+    - Tailor down the road
+      - Peculiar drow but can make normal clothes and naval uniforms
+  - Isari and Solandyr looking for magic shops
+    - Isari wants something in particular, gets spending money from Chase
+      - Isari asked for 200gp, Chase gave her 200pp
+    - Solandyr Investigation 29 with bardic inspiration: found Cord’s Communication Cavalcade
+      - “Fist-sized crystal” 100gp
+        - Personal communication devices
+        - based on what the navy uses for ship-to-ship comms but more portable
+  - Chase, Relkul, and Kal headed for the tailor
+    - Looking for something like naval uniforms
+      - Investigation 9: no whites, more browns and purples
+      - Relkul dissuades them
+      - Chase “gets the hint” but will definitely steal things
+      - Relkul bought a lieutenant uniform for Chase to keep him from stealing one later
+        - Used his naval rank to charge the cost to his old admiral
+      - Kal bought a shirt
+- Shipyard
+  - 3 crews can fix the ship in a day for 30pp
+    - Sold!
+    - Got voucher
+    - Kal working with the repair crews to learn carpentry
+    - Friend Ship III: Kal gave Chase the naval uniform
+
+### 2022-05-07
+- The group learned that a relic is in town
+- One of the relics is owned by a tutor
+- Sol’s father’s ship pulled into port
+  - Captain Llewelyn
+- Chase and Hars going over in naval uniforms to check out the other ship and see if it has the relic
+  - Solandyr recalls a crystal orb
+  - Sol’s mom’s book says it’s imbued with a spirit of a wizard
+- Pretending to be making a surprise naval inspection
+- Picked the lock and got into the captain’s quarters
+  - Crew member noticed Chase
+  - Chase convinced them the captain left their cabin open and they need to take a look
+  - Maps of naval ports, drew a quick rendition
+  - Portrait of captain, a woman dragonborn, and Solandyr
+  - Perception 22: Dusty safe in the corner, room is clean, picture of Solandyr has scrapes around it on the end table, seems to be handled regularly, two windows with no latches
+    - Relayed info over earpiece
+  - Hars earpiece: ornate door one deck below
+    - Belonged to advisor to the captain
+  - Kinross is magical advisor to Llewelyn
+  - Insight on Jenkins: doesn’t seem to be withholding anything
+- Chase and Isari sneaking back onto Llewelyn’s ship, starting with the safe
+  - Isari flew up from the water, Chase climbed the side of the ship
+  - Chase picked the lock on the safe (Dex 23)
+    - Paperwork
+    - 300pp 400gp
+    - Took it all and closed the safe
+- Relkul, Solandyr, and Hars tracking Kinross
+  - Headed for the barracks
+  - Found Llewelyn and Kinross
+    - Kinross has the orb on a staff
+  - Llewelyn thought Sol was dead and wants to take him back but he refuses
+  - Says Llewelyn’s a bad dad
+  - Sol cast Fireball on the room, forced a bad save for Kinross
+    - Llewelyn saves
+    - Murdered four naval officers
+    - Kinross revealed his arcanaloth form when losing concentration
+- FIEND FIGHT
+  - Relkul learned Kinross’ AC (17) and current HP (92 after fireball)
+  - Isari (24)
+    - Cast Burning Hands at 4th level to burn through the floor
+      - Kept it minimally focused to avoid setting too large a fire
+      - Nat-20 to contain the fire
+      - 25 fire damage, successfully burned a hole
+    - Jumped into the room
+      - Sees a single bed, a burning green flame, and infernal writing on the walls
+      - We found Magic Boi Kinross’ room!
+  - Hars (21)
+    - Blight on Kinross, he failed the save for
+  - Solandyr (21)
+    - Telekinesis to take the staff from Kinross, divination forced a failed save, Kinross cast counterspell but it looks like it didn't work?
+  - Kinross (20)
+    - Cast Invisibility
+  - Navy (19): ran
+  - Relkul (17)
+    - Said they should stop fighting, Daddy agreed
+  - Daddy (15)
+    - Stood down
+  - Chase (7)
+    - Joined Isari
+    - Infernal writing protects from divination or scrying
+    - Footlocker under the bed
+    - Opened it, lots of scrolls and books
+      - Dumped it all in the bag of holding
+    - Investigation 20: not much more of interest, but any time we move closer to the green flame stand, the flame gets higher
+    - Green flame displays an empty room filed with ice and navy equipment
+      - Communication image
+      - Chase put their hand in to test it and took 3 fire damage
+  - Isari
+    - Checking out the other room, not much of interest
+  - Hars
+  - Sol
+    - Found Kinross in the next room
+  - Kinross
+    - Turns and moves out of sight
+  - Relkul
+    - Boots of haste
+    - Used rain to locate Kinross
+    - Action surge attacks!
+  - Daddy
+  - Chase
+    - Climbed out of the room and ship
+  - Isari
+    - Polymorphed into a bird and flew out of the room and ship
+  - Hars
+    - Hurts Kinross with more necrotic damage
+  - Sol
+    - Killed Kinross!!
+
+### 2022-05-21
+- Solandyr has a cool magical artifact!
+  - Staff with orb sitting on top
+  - Blackness of the staff absorbs light
+  - Intelligence check: the staff is suppressing the orb’s communication with its wielder
+  - Tried to remove the orb but athletics was so bad he dislocated his shoulder and took 2 damage to put it back
+- We set sail before the navy catches up with us
+- Isari checking in with Solandyr
+  - He says he’s fine
+  - She says she’s fine
+  - They’re lying
+  - Isari helped remove the orb from the staff
+- Orb is a Scottish dwarf
+  - He can help change damage types of spells
+  - Galnur Thundersmith
+    - But really he’s GalnORB
+- Touched orb to Kal’s sword
+  - They can now talk to each other!
+- 1 week travel to the equator
+  - Chase examining Kinross’ papers
+    - spell scrolls
+      - Expeditious Retreat
+      - Invisibility
+      - Gaseous Form
+      - Arcane Eye
+      - Legend Lore
+      - Teleportation Circle
+      - Chain Lightning
+    - Gave scrolls to Solandyr
+    - Reports addressed to Veltiuss
+      - Grand Admiral of the Navy!
+  - Training Waver by hunting rats
+    - Animal Handling 6: Waver wasn’t into it
+    - Chase let the rats roam free
+  - Relkul made a thin platinum gauntlet
+    - Got a nat-20 from Solandyr’s divination
+    - Star patterns across the knuckles
+    - Gave it to Chase!!!
+  - Isari’s giving things to party members
+    - Before she leaves 😭 (not permanent, character break)
+    - Gave Hars the Ioun stone of fortitude
+  - Teleportation Circle status: 181/365
+- Arrived in icy waters
+  - Group perception checks: icy domes with smoke coming from chimneys
+  - Igloos!
+- White-scaled kobold village
+  - They have fish to trade and don’t care about money
+  - Relkul gifted them with a hand crossbow design to use for distanced fishing
+  - Got my map filled out from the local kobold perspective
+    - ½ day travel over land is “abandoned dragon den”
+      - Apparently we killed their white dragon 😬
+  - 25 lbs of fish for Kal’s half-plate (can use as crab cage)
+  - Gave them 106gp, taught them to use the coins as fish bait/lures
+- To the white dragon lair!
+  - Chase and Relkul navigating up front
+- Found a pack of large white wolves
+- Wintery storm obscures our vision
+- BIG DOG FIGHT
+  - Chase (24)
+    - Ran between front wolves and activated arms of astral self
+    - Hit front wolf with ice spear
+      - 16 piercing, immune to cold, slowed
+    - Hit wolf in middle of second row
+      - 13 piercing, immune to cold, slowed
+    - Ran to wolf in middle of third row
+  - Kal (21)
+    - Ran up toward front wolf, about 10 feet away
+    - Javelin of lightning hit for 10 damage
+  - Hars
+    - Bless on everyone but Chase (since they ran ahead)
+  - Sol (17)
+    - Fireball centered on Chase
+      - Chase succeeded on save, no damage
+      - 51 damage, one got double and super-died
+  - Relkul (16)
+    - Boots of haste
+    - Ran past the pack leader to attack the super-damaged second-in-command, killed it
+    - Turned around to attack the pack leader
+    - nat-1
+      - Hit for damage
+  - Some wolves
+    - Cold breath on Chase, saved
+    - One tried to run past, Chase hit with claws and stunned it
+  - Isari cast _fire storm_, wiping out several enemies, Chase saved for no damage
+    - Bardic Inspiration to Chase (d8)
+  - Wolves ran past Chase and used cold breath on Kal
+  - Chase killed a wolf, stunned another, and blocked the path of a third
+  - Kal killed the stunned wolf
+  - Hars damaged the last wolf
+  - Sol cast _fire bolt_ to kill it
+- Kal skinned the wolves for pelts, Chase helped
+  - Got 2 wolf pelts
+- Isari pressed ahead toward the dragon’s den
+- Found the cavern about 300 feet ahead
+  - Chase stealth 22: made it to the entrance
+  - Perception 12: doesn’t look like anything’s been passing through
+- Treasures frozen in the walls
+  - Sol cast Sunbeam and changed damage type to fire to melt the ice walls
+  - drops: 250gp (melted), 2 greatswords, 1 spear, 1 great axe, 4 longswords, 1 shield made of metal (tri-colored with star in center)
+  - Sol cast Identify on the shield: +2 shield, can be used as thrown weapon, can bounce between 3 enemies, d6 bludgeoning on hit, returns to your hand at end of next turn
+- Sol cast fireball at point-blank to max damage
+  - Stacked a bunch of fire damage
+  - Found a magic whip
+    - soulsnap
+    - changes damage type based on the user’s alignment
+    - Extra damage is a dice equal to twice your proficiency (e.g. +2 would be a d4)
+    - 20 foot range
+- 13th level!!
+  - Chase took Ranger 2
+    - Hit point increase: 5 (total 82)
+    - Fighting Style: Blind Fighting
+    - Spells: Goodberry and Hunter’s Mark
+
+## 13th-level
+
+### 2022-10-22
+- 13th level!!
+  - Chase took Ranger 2 (hit point roll of 5, total 82hp, Fighting Style: Blind Fighting, spells: Goodberry and Hunter's Mark)
+- Went back to kobold village
+- 1 day's travel to naval base
+  - Long rest, Chase gave boots of haste to Relkul
+- Small port
+  - area for quick restocking
+  - Spotted the man-o'-war we know to be Admiral Tower's flagship
+  - Isari left her magical equipment behind
+- Rowing ashore, leaving Hars on the ship
+  - Bad strength checks, rowing takes awhile
+  - Group perception: crew on the ship is making fun of us
+- Relkul had bad deception but Chase saved it with intimidation
+- Isari and Relkul's father is likely on the docked man-o'-war
+  - Went to ask permission to board
+  - Spoke to Admiral Tower
+- Captain Doom was summoned to bring us to Jekesh
+  - Tiefling in chain mail with a barbed tail
+  - Chase insight 15 to see if they can better identify him: he's a feral tiefling
+  - Magical cannons on top level as we descend
+  - Chase convinced Doom to wait outside the door while we speak to Jekesh/Rashid
+    - Told him he smelled like eggs in Infernal
+  - Isari squeezed Ziyathai's hand and consoled her in Primordial
+  - Cornered Jekesh and confronted him with Ziyathai
+  - He'll take Ziyathai and get her work with the navy so she can stay with him
+- Isari stayed behind to chat with Tower
+  - Told him his father is the Pirate Lord Mead
+  - Asked for passage back to her home island to see her mother
+    - He said the SS Cutthroat is heading that way soon
+  - Asked her to provide a location for Loudmouth the Mute in exchange for passage
+    - She and Solandyr both failed to _scry_ on him to locate him
+    - Offered info on Whiteboard
+- Isari left items in the captain's quarters
+  - Boots of Haste
+  - Light Dragonscale Armor (Studded Leather Armor +1)
+  - Ollamh Harp
+  - One half of the pair of "seeing eyes" she purchased in the previous port (allows scrying on the owner of the other seeing eye, could communicate if both halves are activated)
+- Isari left Chase a note explaining she needed to connect with her family and step away for awhile
+  - Chase had Kal set sail
+- Went back at night to steal a magic cannon from the man-o'-war
+  - Kal and Chase rowing, Solandyr and Relkul controlling water to move the boat faster
+  - Group perception: no one on guard tonight
+  - Teleported cannon to our ship
+  - Hars knocked the gangplank over causing a ruckus
+  - Relkul poked a hole in the hull and got sucked inside
+    - Found magic cannon fuel boxes
+    - Tied it to himself with rope to tow it behind him
+  - Lookout spotted us so Solandyr telekinesis-pulled him into the water where he likely drowned (thanks to Silvery Barbs)
+  - Solandyr cast Fireball on the deck for more distractions
+  - Escaped!
+- Skipping the Adamantine Reef and heading for a port 1 week out
+
+### 2022-11-05
+- 1 week travel to port
+  - _teleportation circle_ status: 188/365
+  - Chase called BlackEyes
+    - Told her Isari is away for the time being and that they are in charge
+    - She said to bring the cannon to her island
+      - It's two weeks away
+      - Told her we'd be three weeks
+- Arrived in port town
+  - Chase, Sol, and Kal going shopping for supplies
+    - Hars asked for alcohol
+    - Went to Magic & Beyond
+      - Drow male shopkeep with black emo hair
+      - Asked for solutions to Hars' overdrinking
+      - Amulet of the drunkard for 50gp, Tankard of sobriety for 150g (bought both)
+      - Ammit walked in!!!
+        - Was about to be overcharged for a component pouch, we stopped them and called out they were being cheated
+          - They paid anyway and told the shopkeep to find a better career
+          - Got three extra component pouches, gave one to Chase on request
+        - Ammit's full name was reduced (as a punishment?)
+        - Will meet us at our ship later
+    - Kal wants bandages for his bloodletting scrapes
+      - Went to the Righ-Taid
+        - Bought healer's kit (5gp)
+        - Chase asked for an ointment that can heal Kal's cut scars
+          - 200 doses for 20gp
+        - Bought out all their potions for 300pp
+          - Was also given instructions for Kal's salve
+    - Getting food supplies
+      - Also want more coffee
+      - 3 weeks, halved since we forage for fish: 21gp
+      - 5lb coffee (5sp apiece): 25sp
+  - Sol visiting family BUT ACTUALLY LEFT US 😭
+  - Another dragonborn met us at the Friend Ship III
+    - Tall female chromatic green
+    - Serpentine in appearance
+    - Serys, Solandyr's sister
+    - retainers:
+      - Greg (elf), Grog (dwarf), Grug (human)
+    - She's traveling in Sol's stead while he's away
+  - Ammit wants to join the crew too
+    - Seems to be one with darkness and hides a shadowy past
+- Gave Hars the tankard of sobriety
+- Sailing toward Arrendi
+  - Bad storm, group perception check with disadvantage for reduced visibility
+    - Chase 19: only one that sees giant tentacles emerging from the ocean
+    - "To arms! Many arms, dead ahead!"
+- OCEAN FIGHT
+  - Ammit
+    - Ran to kraken at front of ship, readied _blight_ for when the enemy is visible and in range
+  - Kal
+    - Rage, readied action for enemy in range
+  - Hars
+    - Cast _haste_ twinned to Kal and Ammit, backed away from kraken
+  - Serys
+    - Cast _blink_, disappeared
+  - Chase (7)
+    - Ran across ship and jumped to kraken, activated arms/visage/body of astral self, hit twice for 27 force damage
+  - Kraken
+    - Lightning storm on ship, moved up to ship
+      - Ammit hit for necrotic damage, Kal hit with javelin for 10 damage
+  - Ammit
+    - Dealt 79 damage with divine smite, regained spell slot
+  - Legendary action: hit Ammit for 18 bludgeoning and grappled, _hellish rebuke_ hit it back for 18 fire damage
+  - Kal
+    - Hit with axe a few times
+  - Legendary action: hit Kal for 9 damage and grappled
+  - Hars
+    - _blight_ for 25 damage
+  - Legendary action: threw Ammit out to sea, they skipped across the water thanks to their ring of water walking, took 26 fall damage
+  - Serys
+    - Reappeared, cast _delayed blast fireball_, didn't disappear
+  - Chase
+    - Cast _hunter's mark_, missed attacks but turned one into a hit, dealt a total of 12 force damage
+  - Kraken
+    - Flung Kal behind it away from ship, hit Chase for 20 damage and grappled them breaking concentration, hit Serys for 26 damage and grappled them breaking concentration, which set off her fireball, Chase took 18 fire damage (after failing on save but taking half damage for evasion, then reducing with Deflect Energy reaction), moved toward Ammit
+  - Ammit
+    - Stood up, dealt damage, it's under 200hp
+  - Legendary action: lightning storm, DC23 dex save, Chase passed with a 28, evaded, Ammit did self-damage and cast Blades of Blood as a reaction, dealt necrotic damage
+  - Kal
+    - Swam and ran back, anointed front ballista (will last 3 rounds in the rain), ballista missed
+  - Hars
+    - Ran across deck facing kraken, _toll the dead_, kraken saved
+  - Serys
+    - _dimension door_ brought Chase back to the ship, _blink_-ed away
+  - Legendary action: hit Ammit for 26 damage and grappled
+  - Chase
+    - Ran 10 ft away from it on the water, soul snap missed twice, claws hit twice, brought under ¼ total hp
+  - Kraken
+    - Lightning storm: Chase got 23 with Ammit's bonus and saved for no damage, moved to front of ship, Chase opportunity attack hit for 12 magic slashing
+  - Ammit
+    - Hit twice plus divine smite for 58 damage (it's under 100hp)
+  - Legendary action: lightning storm, Chase saved for no damage, Hars failed save dropping _haste_
+  - Kal + Friend Ship III
+    - Lethargy for no actions, ballista missed
+  - Hars
+    - _cure wounds_ twinned to Hars and Ammit, healed 33hp
+  - Legendary action: hit Hars and grappled
+  - Serys
+    - Reappeared, polymorphed it into a chicken
+  - Chase
+    - Grabbed it and brought it on the ship, _hunter's mark_ targeting chicken!kraken
+  - Ammit
+    - Regained spell slot, cast _aura of vitality_ (4 heals to Hars, 2 heals to Chase (+19), 1 heal to Kal, 3 heals to Serys)
+  - Kal
+    - Anointed the other ship weapons and readied them
+  - Chase
+    - Readied attack
+  - Serys
+    - cast _arcane gate_ to drop the chicken from 500 feet, chicken took 77 fall damage (1 for chicken), kraken had < 50 and died
+- Do krakens have hoards or lairs? Nature checks
+  - No hoards but the area tends to have sunken ships
+  - But the storm is going to make it hard to do any diving (plus we don't have anyone with water breathing available at the moment)
+- Kal anointed the oars since we can't run the sails
+  - Moving slowly through the storm
+- Two days to get out of the storm
+- Long rest!
+
+### 2022-12-09
+- Relkul found footprints on the ship's deck
+  - Chase Survival 33 with Kal's help: goblin tracks (not fiendish), headed toward the inside of the ship
+  - 1 goblin, made in the past minute
+- Headed downstairs
+  - Perception 30: found invisible goblin hiding below-decks
+  - Releases a mouse as a distraction, Kal can't catch it
+  - Waver pins the mouse, Chase stuns the goblin
+- Goblin rogue with rapier
+  - Says they're on a job but not who they're working for
+  - Serys dominated the goblin
+  - They're here to kill Asari
+  - Working for Admiral Tower's mother (whose shop we burned down)
+  - Name is Groth
+- Serys modified his memory to think that the mother is the target
+- Sailed for 4 days to R&D island
+  - Returned the arcane cannon stolen from the Navy
+  - we'll likely be able to get the upgrade in a few weeks
+- Lady BlackEyes spoke with us
+  - Shows us a map with 3 locations marked of other magical items they want taken from the Navy
+    - 1 month away: Belt of Stone Giant Strength
+    - 1.5 months away: Blue Dragon Mask (resistance to lightning damage, other draconic abilities)
+    - 2 weeks away: Bowl of Commanding Water Elementals
+- Went to R&D department asking about new projects
+  - Say they're excited to try developing miniaturization tech using the cannon
+  - Chase got a prototype pistol and a fire canister
+    - Range 200/400 ft, 2d6 fire damage on a hit, uses our cartridges
+    - Only works with fire canisters at the moment
+    - ⅓ chance of exploding, releases all remaining charges on wielder
+  - Suggested R&D idea: pin to trigger a canister to explode intentionally and act as a grenade
+  - Got contact info to follow up with R&D gnome and report back on the pistol
+- Called Lord Mead
+  - Past Pirate Lord needs help
+  - Leads dwarven kingdom at South Pole
+  - Being besieged by “lava people” coming from the Four Former Forges
+  - 3 month journey one way
+  - Dwarven king is Lobrat Darkforged
+- Gave Hars 100pp to cover teleportation expenses and keep the circle drawing while we go on this mission
+  - Got a sigil to provide to the dwarves when it's time to come home
+- Teleported
+- Dwarves have all their memories locked away before some time period long ago
+- Four Former Forges were once used to create great weapons by adventurers who fused their souls (we know about these)
+- Went to magic shop
+  - Dwarf with shaved head
+  - Potion of fire resistance: 50gp
+  - Ring of fire resistance: 300gp
+    - Relkul bought 4
+  - Serys bought 3 magic detection crystals
+    - Glow purple if any magic or magic items are within 15 feet
+- Stayed at Prancing Pony But Gay
+  - 25 gp for 4 rooms
+  - Serys found oil of slipperiness, dwarven sex book, metal cucumber
+- Un-attuned from ice devil spear, attuned to ring of fire resistance
+
+### 2023-01-06
+- Serys gave me one magic detection crystal
+  - pocketed
+- Cast _goodberry_
+- Asked magic shop owner where the Four Former Forges is
+  - Doesn’t know, but military personnel have been gathering in the town’s rear entrance
+- Military took us to the general
+  - None of the dwarves have come back alive
+  - Found a rear route inside the fortress
+  - The four forges
+    - 1st chamber is a platform floating atop a pool of lava
+      - Using lava to power the forge
+    - Uncertain about the others
+    - Built 1000 years ago and locked away around when their memory was lost
+  - He thinks we could be effective with cold damage
+    - Attuned back to ice devil spear
+- Gave Ammit 5 greater potions of healing
+- Found some lava friends
+  - Relkul hears in Ignan that they’re being created in the forge (native to this plane, banishment would only be temporary)
+- LAVA MONSTER FIGHT
+  - Serys
+    - _Mind sliver_ on front lava monster
+      - Failed save
+  - Relkul
+    - Ran toward front monster, dodged
+  - Lava monsters
+    - Front monster closed in on Relkul
+      - Dealt some fire damage and set him on fire
+    - Others moved forward (they’re slow apparently)
+  - Chase
+    - Hit front monster
+      - It saved against stunning strike and slow spell
+      - Cold damage seems to use double
+      - 13 fire damage around it
+    - Ran to marked monster
+      - Turned miss into hit with ki point
+      - Hit for lots of damage
+      - It saved against slow
+  - Kal
+    - Ran to back-right monster
+    - raged
+  - Ammit
+    - Feline agility, ran behind front monster
+      - Hit it real hard
+      - It split into two monsters, each having the hit points remaining of the original monster
+    - Hit again, split again
+    - Cast spirit shroud
+  - Serys
+    - Mind Sliver on center monster, failed save
+  - Relkul
+    - Hit a bunch
+    - Took burning damage
+  - Lava monsters
+    - Hit Relkul a bunch
+    - Hit Ammit a bunch
+    - Hit Chase for 7
+      - Reaction reduced to 0
+      - Still on fire
+    - Missed Chase
+  - Chase
+    - Hit marked with spear for mixed damage
+    - Hit twice with fists
+      - Couldn’t stun
+    - Still on fire, 6 damage
+      - Reaction reduced to 0
+    - Monster reaction did 11 fire damage
+      - Maintained concentration
+  - Kal
+    - Hit one with sword, it split
+    - Hit one with thunder damage hammer (resisted but no split)
+  - Ammit
+    - Hit with axe, it split
+  - Serys
+    - Cast animate dead on some dwarf skeletons with ice swords (1 minute casting time)
+  - Relkul
+    - Switched rapier to cold canister
+    - Hit one a bunch
+  - Lava monsters
+    - The one being attacked by Relkul turned to flee
+      - Opportunity attacks from Ammit and Relkul
+    - Missed Chase twice
+    - Hit Kal a few times
+  - Chase
+    - Hit twice with spear
+    - Missed twice with claws
+    - Reaction reduced on-fire damage to 0
+  - Kal
+    - Dealt some thunder damage
+  - Ammit
+    - Attacked
+  - Serys
+    - Keeps casting
+  - Relkul
+    - Hit a bunch
+  - Lava monsters
+    - One ran from Ammit + Relkul, oppo attacks did a little
+      - Ran into the lava, healed a bit
+    - One ran into the lava toward Chase
+      - Lava healed it a bit
+      - Spit lava at Chase, missed twice
+    - Hit Kal
+    - Hit Ammit
+  - Chase
+    - Hit marked creature 4 times
+    - Reaction reduced on-fire damage from 4 to 0
+  - Kal
+    - Attacked
+  - Ammit
+    - Attacked
+    - Shouted to everyone to retreat
+  - Serys
+    - Disengaged
+    - Grabbed ice swords and ran
+  - Relkul
+    - Attacked a bit but ready to run
+  - Lava monsters
+    - Various attacks on Kal, Relkul, and Chase
+  - Chase
+    - Ran after Ammit and Serys
+    - Put out fire
+  - Kal and Relkul stayed behind until everyone was gone, then both slowly moved away as the lava monsters pursued and attacked them
+- Need to rethink strategy
+  - Get tech weapons from the pirates to arm the soldiers with cold damage
+  - Swarm the base
+
+### 2023-02-03
+- Villager assailed by a monster
+    - Ate its tail
+    - “Taily-po, taily-po, I want my taily-po”
+    - It started killing his dogs
+    - Chase gave the villager 10pp to stay at the Prancing Pony while the party stays at his house to wait for the monster
+- went to King Darkforged
+    - He’s Lord Mead’s old captain
+    - Requested cold hammers from the pirates
+        - Unknown timeframe
+    - Asked the blacksmith to mass-produce war hammers and spears for cold enchantment
+        - Will take a week
+        - Could climb to the top of the mountain to collect mithril for the enchantments
+- Rewards for helping gather the mithril
+    - Relkul asked for a dwarven rapier
+        - Gave Relkul our spool of platinum cord, pearls worth 100gp (x3), and ruby dust worth 50gp to accentuate the rapier
+    - Modifying the dragon scale bracer to incorporate the platinum gauntlet
+    - Ammit’s getting their axe tech-upgraded
+- Gave Ammit my yklwa to arm them while their weapon gets upgraded
+    - Also gave psychic elemental canister (50 charges)
+- Long rest at the cottage to recharge before meeting the monster
+- Made pour-over coffee for our all-nighter
+- Monster’s here!
+- Pair of bright red eyes staring down from a vent in the kitchen wall
+    - Looks like an aye-aye but gigantic
+    - Wants to kill the dwarf and reconstitute its tail
+    - Clocks as fiendish
+    - Ranger favored enemy history check: sounds like stories I’ve heard before
+        - Doesn’t have magical damage but teeth and claws are venomous
+        - Doesn’t speak infernal or abyssal
+        - The stories never end peacefully
+- It said it would follow our scent back to the dwarf and started to crawl back into the vent
+- Kal grappled it by the tail stub
+- TAILY-PO FIGHT
+    - Chase (17)
+        - Activated all astral self stuff
+        - Hit once with ice devil spear for 10 piercing and 10 cold damage, slowed
+    - Ammit (17)
+        - Switched yklwa to psychic damage
+        - Crit for 64 damage, hit again for 19 damage
+    - Relkul (15)
+        - Hit for 14 damage, missed, hit for 15 damage, trip attack for 6 damage, knocked prone
+    - Taily-Po (11)
+        - Broke grapple
+        - Tried to run, oppo attacks from Chase (hit for 10 piercing/10 cold) and Kal ( 21 damage, added 4th level smite foe 33)
+        - Saved against slow
+    - Kal (11)
+        - Hit for 14 damage, missed
+    - Chase
+        - Jumped above and dropped in front of the creature
+        - Hit for 11 piercing + 10 cold ( saved against slow), nat-20 killed it
+- Body was trying to reform
+- we extracted 7 taily-po claws
+- Relkul decapitated it and kept the head to taxidermy it
+- Threw the body in the fire, glowing body stopped
+- Short rest (regained hit points)
+    - Told Ammit the story of my name
+    - Ammit’s story
+        - Name means “devourer of the dead” in their tribe’s language
+        - Tribe saw fit to give it to them
+        - Their power comes from their god who betrayed them
+        - Fought back against their tribe who wanted them to perform a blood sacrifice and siphon their god’s soul into their body
+        - Every drop of blood Ammit spills furthers their god’s return to the world
+        - Warned against “Zaltec”, the core of Ammit’s betrayal
+    - Chase showed that the yklwa has their journey carved into it, including their brief relationship with Isari and their breakup accentuated with the symbol of Zariel
+    - Told Ammit that they seek to take down Zariel
+        - Relkul definitely overheard
+- Set out to the mountains the next morning
+    - Ammit cast gentle repose on the taily-po head to keep it from rotting
+    - Cast goodberry to reset berries
+- Mining!
+    - Chase used astral arms to convert str check to wis: 20
+    - Between all of us, collected 30 lb mithril (1 lb per warhammer)
+- Bought a bundle of deadly poisonous mushrooms for 2cp (paid 2pp)
+
+### 2023-03-03
+- Long rest!
+- Went to pick up rapier and bracers
+    - Wave of hot forge and coffee smells
+    - Rapier has platinum spiral with gems inset in hilt
+        - Cross-guard and pommel have layer of frost
+        - Called the Permafrost
+    - Got bracers
+    - Axe will take another 3 days
+    - Told us the king summoned us
+- King Darkforged
+    - In Hall of Monarchs asking advice of his ancestors
+    - Said BlackEyes blocked weapons requisition so Mead had to provide from his own supplies
+        - Only ~15 cold weapons
+        - Will take 3 days to provide
+    - Told King we’d scout out the fire elementals ahead of our attack
+    - We’re planning on attacking as soon as the weapons arrive
+- Kal and Relkul
+    - Shopping for groceries
+        - Seafood stew ingredients
+        - Earthenware clay pots
+    - Cooks up a meal borrowing the Prancing Pony kitchen
+        - Dex check with tools: 20, very nice fish stew!
+- Ammit and Chase
+    - scouting party
+        - I rolled nat-1 stealth
+        - Creatures got surprise hits on us
+            - Crossbow bolt hit Ammit for 41 damage (!) from a warforged hidden in the back
+                - Rogue
+                - Rusty metal
+            - Tactical retreat!
+        - Cast Goodberry and gave them all to Ammit
+            - They laid on hands for the rest
+    - The dwarves probably worked on the warforged ages ago, plus they’d know about the layout of the forges, but they don’t remember anything
+    - Searched for old records
+        - Investigation 13: took awhile but found a building that predates the memory loss
+        - Asked for books about the history of building constructs and forge floor plans, but their ongoing curse prevents them from retaining any knowledge from their past
+        - Ammit asked about restricted records
+            - Harold resisted but Ammit rolled intimidation nat-20 for 30, he gave us the skeleton key
+        - Harold was too scared, sent Joanna the assistant to help us translate titles since we can’t read Dwarvish
+        - Joanna searching our topics
+            - “Four Forges of Fortitude” about the forges, seems to be the original name
+                - Many small vents (no bigger than 1’ square) throughout the forges
+                - Chamber 1
+                    - 300-foot walkways leading to other rooms
+                - Chamber 2 (left of 1)
+                    - Several times bigger than room 1
+                    - Filled with molten mithril
+                - Chamber 3 (right of 1)
+                    - Filled with molten steel
+                - Chamber 4 (above 1)
+                    - “no name for the substance floating in this room. It’s only known that it has magical properties when turned into weapons and armor.”
+                - Long tunnel coming down from chamber 1 platform
+                    - Addition to the forge long after its construction
+                    - Magical gravity allows upward and downward movement
+                    - Below is a table with Kal’s sword, Solandyr’s orb, and the other special weapons
+                    - “This chamber was added to infuse the weapons of great warriors with their life essence”
+                - Four warforged depicted in the book
+                    - Defenders of the forges in case of invasion of the town
+                    - Skulker (rogue who shot Ammit), Crusher (fighter, great sword and great axe, full plate armor), Jet (monk with quarterstaff, can wield light as a projectile), Protector (barbarian, longsword and shield)
+                    - The warforged are independent thinkers, so they’re either being charmed or have been coerced
+            - Restricted section
+                - Necronomicon is chained shut
+                    - Gave people vampirism with its bite once
+                    - Contains rituals on summoning Vecna who would destroy the world
+                - Journal of a serial killer from around the memory loss
+                    - Mentions that he doesn’t remember his family’s deeds or trade but wants to kill
+                - Magical research papers
+                    - Detailed instructions on transferring souls into weapons, from 3-4 years before the memory loss
+                    - How to change spell damage types (effect of Solandyr’s orb)
+                    - Imbuing weapons with diving smiting magic
+                - Political history books
+                    - 10 years before demon war ended, a party of brave warriors pushed back the fiends, and they transferred their souls to the weapons to protect the world when it happened again
+                    - One was a dwarven mage (from the orb)
+                - How to travel to the Hells
+                    - Planeshift spell requires a tuning fork from that destination
+                        - The local archmage Arkhan could potentially help there
+                        - Lives in a wizard tower some ways from the castle
+                        - Eccentric
+- Kal asked the sword (Cildonn) about the dwarven memory loss
+    - She doesn’t know what caused the memory loss
+    - Galnar Thunderfist performed the rituals and would know the most about it (she’s in Sol’s orb)
+- Ammit thinks we could check the vents for degradation and dig through for a new entrance
+    - Problem: it’s 150 feet of solid rock
+- Checked on Isari with the seeing eye (turned out I could do this the whole time)
+    - She’s chained behind icy iron bars
+    - Decorated military person walks in
+        - The Grand Admiral
+    - Being interrogated for sinking a naval ship
+        - Seems to be hunting our crew down
+    - Knows she is allied with Zariel
+    - Can read Infernal
+    - mentioned the gnome imprisoned by the naval base at the equator
+- Teleportation Circle status (as of 27th of Sesk 982): 208/365
+- Called Hars, asked her to form a pirate crew and sail the Friend Ship III to Mead’s base
+- Called Mead, asked him to help us teleport to his base after we fight the elementals to meet with the Friend Ship III
+- Ammit gave the blacksmith 1000gp to switch the axe project to cap the blades with ice mithril (convert to bludgeoning/cold damage)
+
+### 2023-03-17
+- Serys prep
+    - made a simulacrum
+    - stuffed dwarf corpses in bag of holding
+- Setup at front door of fire elementals
+    - Serys + simulacrum cast Animate Dead on dwarf corpses to make 6 skeletons + 6 zombies
+    - Chase cast Goodberry, gave to Relkul, Serys 1, Serys 2, Kal
+    - Chase, Relkul, and Serys snuck to the door successfully
+        - Relkul spotted warforged
+        - Chase cast Hunter’s Mark on it, was heard by a guard
+        - Serys dropped Arcane Gate outside entrance and at back of room, folks started running through it, undead charged front door
+- ELEMENTAL FIGHT - ROOM ONE
+    - Serys Prime (24)
+        - Mind sliver on nearest elemental, it failed save, 7 psychic, next saving throw has penalty
+    - Seryulacrum (20)
+        - Mage armor
+    - Relkul (16)
+        - Ran through gate to back of room and dashed to Skulker
+        - Hit Skulker 3 times for 52 damage, knocked prone
+    - Kal (16)
+        - Raged and ran up to Skulker
+        - Grapple missed, hit for 19 magical slashing
+            - Reaction halved damage to 10
+    - Zombies (16) (aka zombozos)
+        - Shuffled forward, one missed attack. Others dashed to surround elemental 1
+    - Skulker (13)
+        - Stood up
+        - Missed Relkul
+            - riposte reaction hit for 20 damage
+        - Hit Kal for 9 damage halved to 5
+            - Serylacrum Silvery Barbs, still hit, gave advantage to Chase
+            - Moved away (fucking Mobile feat)
+    - Skeletons (11) (aka skellies)
+        - Moved up, missed all attacks
+    - Chase (9)
+        - Hit elemental for 22 damage (with Silvery Barbs advantage)
+        - Ran at Skulker
+        - Arms+visage+body
+        - Missed Skulker
+    - Lava monsters (8)
+        - Crit Chase for 19 fire damage (resist to 9), hit Chase for 11 fire (resist to 6), set Chase on Fire
+            - Reaction to reduce crit by 6 to 3
+        - Hit a bunch more things, killed a zombie
+    - Ammit (5)
+        - Ran up to Chase’s elemental, hit once, stacked 3rd level Divine Smite, 16 bludgeoning + 4 cold + 20 radiant
+        - Restored 3rd level spell slot
+    - Serys Prime
+        - Mind sliver hit elemental, -1d4 to its next save
+    - Seryulacrum
+        - Telekinesis on Skulker, slammed him into cover shield, 6 bludgeoning
+    - Relkul
+        - Boots of haste
+        - 24 damage on first attack
+        - Maneuvering attack moved Chase flanking with Skulker (my reaction), hit for 48 damage
+        - Hit for 22 damage, killed Skulker, dropped its onyx rapier
+        - Took fire damage
+    - Kal
+        - Loaded ice canister
+        - Hit elemental three times with cold damage
+    - Zombies hit
+    - Skeletons hit and crit
+    - Chase
+        - Hit lava monster with spear for 8 cold + 8 force + 11 piercing
+        - Flurry of blows hit twice for force damage, backed 5 feet away
+        - Burned for 11 halved to 6
+    - Lava monsters
+        - Killed some zombies
+    - Ammit
+        - Hit stuff probs, healed self
+    - Serys Prime
+        - Dropped arcane gate, moved toward Chase, shape water put out their fire
+    - Seryulacrum
+        - Restrained an elemental
+    - Relkul
+        - Used Create or Destroy Water to rain on self, Kal, Ammit, and elemental
+        - Second Wind to heal
+    - Kal
+        - Hit a bunch
+    - Zombies
+        - Hit and crit
+    - Skeletons
+        - Targeted restrained elemental, some hits
+    - Chase
+        - Hit for 8 piercing + 12 cold + 3 force, hit with force fists, saved all stuns
+    - Lava monsters
+        - Set Ammit on fire
+    - Ammit
+        - Hit and smite
+    - Serys Prime
+        - Mind Sliver, elemental fighting Chase + Ammit failed save, 5 psychic and -1d4 to next save
+    - Serylacrum
+        - Maintained telekinesis
+    - Relkul
+        - Ganged up on elemental with Kal, hit a bunch
+    - Kal
+        - Hit ganged-up elemental 3 times
+    - Zombies
+        - Hit a bunch
+    - Skellies
+        - Running toward east room and focusing fire on restrained elemental, some hits
+    - Chase
+        - Spear hit once for 6 piercing+10 cold+2 force, unarmed strike hit once
+    - Lava monsters
+        - Hit a bunch
+    - Ammit
+        - Hit
+    - Serys Prime
+        - Mind Sliver, elemental failed, 9 psychic damage, -1d4 to next save
+    - Seryulacrum
+        - Maintained telekinesis
+    - Relkul
+        - Hit a bunch
+    - Kal
+        - Killed an elemental! Hit restrained one twice for more
+    - Zombies
+        - Missed
+    - Skellies
+        - Hit restrained
+    - Chase
+        - Missed spears, hit twice with arms for 13+11 force
+    - Lava monsters
+        - Hit Kal for 5
+    - Ammit
+        - Hit and smite
+    - Serys Prime
+        - Moved up to draw some fire from Kal’s elemental
+    - Seryulacrum
+        - Telekinesis broken
+    - Relkul
+        - hit
+    - Kal
+        - Three hits
+    - Zombies and skeletons did more attacks
+    - Chase
+        - Hit twice, killed
+        - Ran to another and hit twice for 26 force
+    - Lava monsters attacked zombies and skellies
+    - Ammit
+        - Hits
+    - Serys Prime
+        - Mind sliver on Ammit’s elemental, failed save, 9 psychic and -1d4 to next save
+    - Seryulacrum
+        - Telekinesis restrained Ammit’s elemental
+    - Relkul
+        - Hit, won the fight!
+- Dwarves protected the area to allow a potential rest
+
+### 2023-04-14
+- Went down the thought elevator to the weapon forge
+- Strong magical connection but no objects in the room
+- Serys communed with her relic to learn about the room
+    - Not much new to say
+- Serys animated Skulker
+- Long rest!
+- Chase scouted to the east
+    - Jet (monk warforged), two lava monsters, two blazes
+- Serys opened arcane gate to Jet so we can pull them through and separate them from allies
+- Chase cast hunter’s mark targeting Jet
+- FIGHT
+    - Serys (27)
+        - Arcane gate in Jet’s face
+        - Stayed on other side of gate
+    - Lava monsters (22)
+    - Relkul (21)
+        - Hit Jet multiple times for 43 damage and knocked them prone
+    - Skeletons (21)
+        - Two hit Jet
+    - Kal (18)
+        - Rage
+        - Failed to grapple even with rage and Serys’ silvery barbs
+    - Seryulacrum (17)
+        - Telekinesis + silvery barbs pulled Jet through the portal
+    - Ammit (16)
+        - Hit + smite for 61 damage
+        - Cast wrathful smite
+    - Jet (13+)
+        - Surprised
+    - Chase (13)
+        - Ran through portal and knocked out Jet
+        - Took Jet’s bo staff
+        - Moved hunter’s mark to a lava monster
+    - Zombies
+        - Blocking portal for all but allies
+    - Blazes (4)
+        - Surprised
+    - Serys
+        - Keeping portal open
+    - Lava monsters
+        - Hit Relkul for 14 fire damage (resisted for half)
+        - Hit Kal for 20 fire (resisted for half)
+    - Relkul
+        - Disengaged and jumped through portal
+    - Serys cast modify memory on Jet to think he’s been spying for us and planned to aid us against the elementals, and gave him a goodberry
+    - Chase laid down oil of slipperiness
+    - Serys
+        - Came to aid
+    - Lava monsters
+        - One slipped in the grease
+        - Other hit me once for 11 fire damage (resist to 5) but then slipped in the grease
+    - Relkul
+        - Did a bunch of damage to lava monsters, moved Chase between lava monsters and blazes
+    - Skeletons
+        - Ran up
+        - Hit a blaze 3 times for 16 damage
+    - Kal
+        - Rage
+        - Hit a bunch
+    - Seryulacrum
+        - Banished blaze 2
+    - Ammit
+        - Feline agility ran up
+        - Hit the dudes
+    - Chase
+        - Hit and slowed lava monster 1
+    - Serys
+        - Banished other blaze
+    - Lava monster
+        - 1 hit Relkul for 7, saved against grease
+        - 2 missed Kal and Ammit, failed against grease
+    - Relkul
+        - Killed lava 1
+    - Skeletons
+        - No clear shot
+    - Seryulacrum
+        - Ice fireball on lava 2 + Chase, lotsa damage
+    - Ammit
+        - Hit lava 2 a bunch
+    - Jet
+        - Failed to break out of ropes
+    - Kal
+        - Hit lava 2
+    - Chase
+        - Hunter’s mark moved to lava 2
+- Vampiric bo staff
+    - +2
+    - +3d6 necrotic
+    - Unless construct/undead target, regain health equal to necrotic, if at full, regain temp hp instead up to ¼ my total health
+    - Infernal weapon
+- Asked Jet why his brothers allied with the elementals
+    - A dwarf who made a deal to become a demon convinced the warforged that the dwarves abandoned them and gave them vampiric weapons
+    - Protecter is behind a door unlocked by the fiendish weapons
+    - Crusher is to the west and is a fighter with size changing power
+- Short rest to heal up before we go after Crusher
+    - Jet made the canister rapier his dedicated weapon dealing monk damage
+- Approached Crusher
+    - Chase brought out body of astral self
+    - Jet tried to persuade Crusher to stand down so we can unite against the common enemy, brought the ice sword as a peace offering from the dwarves
+    - Bad rolls all around but Jet beat Crusher
+    - Elementals unhappy, jumped at the party
+- FIGHT
+    - Serys (31)
+        - Banished both blazes
+    - Crusher
+        - Surprised
+    - Relkul (23)
+        - Surprised
+    - Skellies (22)
+        - Surprised
+    - Blazes (20)
+        - Banished
+    - Simulserys (14)
+        - Turned lava 1 into a chicken
+    - Ammit (14, dex +1)
+        - Surprised
+    - chase (13, dex +4)
+        - Surprised
+    - Jet
+        - Surprised
+    - Lava (13)
+        - Chicken ran toward Crusher
+        - Lava 2 spit at Crusher, hit and set on fire
+    - Kal (5)
+        - Broke surprise with rage
+        - Brutal critical plus cold = 96 damage
+    - Zombies (3)
+        - Surprised
+    - Serys
+        - Fire bolt as cold damage at lava 2 hit for 40 cold
+    - Crusher
+        - Grew big
+        - Hit lava 2, split into 2+3 but both have super low health
+    - Relkul
+        - Buncha damage, killed lava 2
+    - Skellies
+        - All attacks miss
+    - Blazes
+        - Banished
+    - Simulserys
+        - Missed
+    - Ammit
+        - ?
+    - Chase
+        - Stuffed chicken in the bag, it suffocated to death
+        - Stabbed lava 3 to death
+
+### 2023-04-28
+- FINAL FIGHT IN THIS TERRIBLE PLACE
+    - Serys clone (32)
+        - Suggestion on Protector to “go stand in the corner and wait until the end of combat”
+    - Chase (21)
+        - Ran at devil across room with Feline Agility
+        - Activated astral self, devil saved
+        - Ice devil spear hit for 9 piercing + 13 cold (resisted)
+            - devil failed save and is slowed
+        - Unarmed strike hit for 15 force
+    - Crusher (19+)
+        - Shot at something
+    - Ammit (19)
+        - Ran at blaze 1 with Feline Agility
+        - Hit blaze 1 for 29 damage, + divine smite
+    - Lava monsters
+        - 1 hit Chase for 12 fire damage (resist to 6) and on fire, cloak of displacement suppressed
+        - 1 hit Chase for 7 fire damage (resist to 3)
+        - 2 hit Chase for 9 fire damage (resist to 4)
+        - 2 missed Chase
+    - Zombies (16)
+        - Attacked blaze 1
+    - Serys (14)
+        - Banished blaze 2 and lava monster 1 (upcast)
+    - Jet (13+)
+        - Ran at lava monster 2
+        - hit with rapier (ice canister) for 16 cold (vulnerable for 32)
+    - Kal (13)
+        - Rage
+        - Dashed toward devil lady
+    - Skellies
+        - Killed blaze 1, it dropped a blaze rod
+        - Ran at lava monster 2
+    - Relkul (9)
+        - Double dashed to devil lady
+    - Protector
+        - Walked off to the corner
+    - Blazes
+        - banished
+    - Devil
+        - Hit Chase for 9 slashing and a grapple (ongoing piercing at start of turn)
+        - Saved against slowed
+            - Serys Silvery Barbs forced reroll, now failed, gave advantage to Chase
+    - Serys 2
+        - Flipped off devil
+    - Chase
+        - Start of turn: 12 fire damage (resist to 6) + 8 piercing
+        - Broke grapple
+        - Cast Hunter’s Mark on devil lady
+    - Crusher
+        - Ran up
+    - Ammit
+        - Took blaze rod
+        - Restored spell slot
+        - Cast Crown of Madness, devil failed saving throw
+    - Lava monsters
+        - 1 banished
+        - 2 hit Chase twice for 14 fire (resist to 7) and 10 fire (resist to 5), cloak suppressed
+    - Zombies
+        - Dashed up to lava monster
+    - Serys
+        - Fire bolt (transmuted to lightning) at devil, hit
+    - Jet
+        - Hit once
+    - Kal
+        - Ran past lava monster and hit devil three times, killed her, she disappeared in a cloud of blue mist, lava monster lost form and spilled into lava
+- Told king his dead sister became a devil
+    - Not great
+    - 1000pp
+    - Got teleported to Mead to wait for our ship, boarded and headed for the equator
+- Long rest
+    - Advanced to 14th level!
+- 3 weeks travel to Isari, downtime
+    - Serys scryed on Isari
+        - She’s clearly been tortured
+    - Serys cast Dream with Isari
+        - Grand admiral tortures her every day
+    - Relkul removed the ice block from Ammit’s axe
+        - Relkul’s punchy about Serys’ evil acts (animating the dead, creating an ice clone and then killing it)
+        - Said Ammit had to smack Serys in the back of the head
+    - Chase training with Kal for Athletics proficiency
+    - 3 weeks of Teleportation Circle advancement
+
+## 14th-level
+
+### 2023-04-28
+- 14th level!
+    - Took Ranger 3, Beast Master
+    - Learned jump
+
+### 2023-05-12
+- Cast goodberry the night before we arrived
+- Sneakin’ around the prison, group Stealth
+    - Chase 19, Waver 8
+- No guards at the door
+    - Is this a trap? Relkul investigation (with Kal help) 23: there were guards here at some point but they seem to have walked around the tower for some reason
+    - Relkul found a storm cellar entry in the back of the tower where guard footprints lead
+- Chase scaled the wall to a 3rd floor window
+    - Room is at the top of a stairwell and has a door across the way
+        - No one inside
+        - Door leads to hall of mirrors
+    - Snuck down the stairs
+        - 2nd floor: hallway full of closed doors
+    - no one inside all the way to the front door
+        - Arcana 4: no traps or alarms on the front door
+        - Opened the door
+- Checked out 2nd floor
+    - 5 rooms on each side of hall
+    - L1: bunks made neatly with footlockers
+        - Chase+Kal Investigation 23 checking footlockers: uniforms, hidden snacks
+            - Chase took chocolate bars
+    - L2: bigger room with 4 beds and 4 footlockers
+        - Investigation 20: more uniforms, more candy, dirty magazine (actually dusty), diaries
+            - Diary mentions Isari and suggests she’s on an upper floor, they get an eerie feeling whenever they pass through the mirrored hallway, say it’s required to get to the stairs further up
+            - Chase took dirty magazine and a diary
+    - One door is another stairwell up and down
+- Everyone checked out the mirror room
+    - Reflections aren’t quite moving with us
+    - Chase, Relkul, Serys, Kal, Hars, Ammit from L-R in mirror (so R-L IRL)
+    - Doors will only let assigned people in so we started entering
+    - Serys gave an orb to Relkul
+- Ammit vs Nega-Hars (icy eyes)
+- Hars vs Nega-Kal (icy eyes)
+- Kal vs Nega-Relkul (icy eyes)
+- Serys vs Nega-Chase/Nega-Waver (icy eyes)
+- Relkul vs Nega-Serys (icy eyes)
+- Chase vs ISARI (icy eyes)
+- SHADOW FIGHT
+    - Nega-Serys
+        - Telekinesis lifted Relkul in the air (restrained)
+    - Serys
+        - Telekinesis lifted Nega-Chase in the air (restrained)
+    - Nega-Kal
+        - Rage
+        - Hit Hars for damage
+    - Kal
+        - Rage
+        - Crit Nega-Relkul for 76 damage and hit for 29 more
+    - Relkul
+        - Missed crossbow
+    - Nega-Relkul
+        - Hit Kal with sneak attack + trip attack for 15 damage (halved for rage) + 4 cold
+        - Hit Kal with feinting attack for 18 piercing + 5 cold
+    - Hars
+        - Sunbeam, Nega-Kal saved for 17 radiant
+    - Chase
+        - Hit Isari for 9 damage, she saved against the stun, I took 7 damage
+            - reaction: hit me for 8 lightning and 14 necrotic damage, healed 14hp
+        - Astral self, Isari dodged
+        - Waver missed
+    - Nega-Isari
+        - Eldritch blast hit Chase (missed twice) for 16 force damage
+            - Reaction to reduce to 10
+        - Enthralling Performance, Waver failed save but is immune
+    - Nega-Chase
+        - Waver attacked Serys, shield blocked
+        - Waver grappled Serys
+        - Nega-Chase activated astral self
+    - Nega-Hars
+        - Hit Ammit for 11 radiant
+        - Flew up in the air
+    - Ammit
+        - Hit Nega-Hars
+    - Nega-Serys
+        - Dropped Relkul to the ground, fall damage and prone
+        - Blink
+    - Serys
+        - Dropped Nega-Chase, reaction to remove all fall damage
+        - Cast Dominate Person, Nega-Chase failed save, told them to kill Nega-Waver
+    - Nega-Kal
+        - Hit Hars more
+    - Kal
+        - killed Nega-Relkul, can see into neighboring rooms
+        - hit Nega-Kal
+    - Relkul
+        - Stood up
+        - Create/destroy water to make it rain in the room, Nega-Serys not there (blinked)
+    - Hars
+        - Flew 30 feet up
+        - Hit Nega-Kal
+    - Chase
+        - Hit Isari for 19 force
+            - Reaction hit Chase for 10 lightning (reduced to 3) + 15 necrotic
+        - Hit Isari for 8 force, stunned
+        - Took Isari’s weapon
+        - Drank supreme potion of healing for +42 hit points
+    - Nega-Isari
+        - stunned
+    - Nega-Chase
+        - Hit Waver twice, Waver missed reaction
+    - Nega-Hars
+        - Attacked Ammit
+    - Ammit
+        - Smacked Nega-Hars a bunch, killed it
+        - Ammit went to Kal/Nega-Kal/Hars room, ran up to the Kals
+    - Nega-Serys
+        - Took exhaustion to force failed save for spell and fucked up Relkul
+        - Failed to blink away
+    - Serys
+        - Finger of death Nega-Chase (didn’t end charm)
+    - Nega-Kal
+        - Hit Kal
+    - Kal
+        - Killed Nega-Kal
+    - Relkul
+        - Blinked away with the gift from Serys
+    - Hars
+        - Flew to Serys room
+        - Cast cure wounds
+    - Chase
+        - Hit Isari for 12 force, took 4 back, saved stun
+        - Hit Isari for 14 force, took 8 back, saved stun
+        - Nat-20 hit Isari for 16 force, took 4 back, saved stun
+        - Hit Isari for 12 force, took 7 back, stunned
+    - Nega-Isari
+        - Stunned
+    - Nega-Chase
+        - Killed in reaction attack from Nega-Waver
+    - Nega-Waver
+        - Moved Serys into prone position
+        - Hit twice with tentacles
+    - Ammit
+        - Feline agility ran at Nega-Waver and hit them with smite for 37 damage
+    - Nega-Serys
+        - Held Fireball 6th-level for when Relkul enters material plane
+    - Serys
+        - Polymorphed Nega-Waver, failed save, they’re now chicken
+    - Kal
+        - Dashed to Nega-Serys
+        - Tried to hit but miss was forced
+    - Relkul
+        - Blinked back in Nega-Serys’ face
+        - Lightning fireball went off, Relkul and Kal (and Nega-Serys) took massive damage but are still up
+        - Killed Nega-Serys
+        - Action surge and hit Nega-Isari several times
+    - Hars
+        - Dashed to last room
+    - Chase
+        - Kitty asked Nega-Isari how Isari really feels about Chase
+            - She said she loved them more than anything in the world, but Kitty ruined that
+        - Killed Nega-Isari
+        - She dropped an amulet which Chase picked up
+    - Ammit killed Nega-Waver
+- Stairwell heading up the building
+
+### 2023-05-26
+- Hars cast Raise Dead on Isari but failed
+    - Relkul is angy about it
+    - most likely it isn’t working because Isari’s soul is locked away from returning, possibly Zariel’s doing
+    - need to go to Avernus to get Isari back
+    - Hars is gonna stay on the ship to keep the teleportation circle going
+- Avernus options
+    - Chase’s amulet from Nega-Isari was an amulet of the planes
+        - could be used to get to Avernus
+    - Kal could pull a favor with Xaltrax
+        - doable but not sure what xe would want in exchange
+- Serys used Detect Magic on Isari, then let it ride in the below-decks and found Chase’s soul coins
+- Kal and Chase discussing options since they’re the only two to have visited Avernus
+- Plan is for Chase to try using the amulet
+
+### 2023-06-09
+- Rolled for amulet travel targeting the Bathys
+    - DC 15 intelligence: rolled 10, Serys forced re-roll for 16, succeeded
+    - Got to the Bathys
+- Negotiating with Brutus, the new captain of the Bathys
+    - 100 soul coins to go directly to Zariel for the inherent danger, 25 to go close
+    - Serys trying to talk down to 7 soul coins: persuasion 20 succeeded
+- Dredd scried us through Brutus’ orb
+    - Caught her up
+    - She told us Isari gave her the ring of mind shielding
+    - She’ll meet up with us after landfall
+- 5 days travel by ship, 1 week on foot
+    - Relkul took post in the crow’s nest
+    - Kal and Relkul chat and make up with hugs and tears
+    - Relkul feels abandoned by Isari, Kal says we’re bringing her home
+- 1st night watches
+    - Ammit perception 24 (nat-20): sees multiple winged creatures approaching, wakes the crew
+        - Devil came demanding protection money
+        - We intimidated them into backing down
+    - Chase perception 25: clear waters
+        - Asked crew about the power balance down here:
+            - Xaltrax still making a comfortable living as an arms dealer for all sides
+            - Zariel’s #2 was slain in battle by an agent from Levistus’ army
+                - Levistus has the best shot at taking her down
+            - Tiamat’s trying to push back on Zariel’s control
+            - Bal always sparring with Zariel
+        - Checked in with Relkul to get his input
+            - Consensus is to cause chaos to make Zariel lose her footing and put us in a better position to bargain for Isari
+    - Kal perception 14: female form with feathered wings and black armor
+        - Erinyes who’s dating Brutus
+    - Discussing plan on who to sic against Zariel
+        - Serys is very anti-Tiamat
+        - Tabling discussion until later
+    - Serys perception 6 but changed to success for 1 level exhaustion
+        - Something climbing against the metal hull
+        - Serys climbed in apparatus of the crab to investigate
+        - Found a metal lizard-cat-looking thing
+- ASSASSIN ROBOT FIGHT
+    - Serys (30)
+        - Nature check: assassin robot, very angry to see you
+        - Polymorph made it a fish
+        - She grabbed it with the crab claws and threw it in the soul engine
+        - Creature reverted and crawled out of the engine
+    - Chase
+        - Hit with punch, stunned it, punched again, activated astral self and dealt force damage
+    - Relkul
+        - Ran downstairs, hit with crossbow, tripped it prone but it’s immune to nonmagical physical damage
+    - Ammit
+        - Ran downstairs, wrathful smite
+    - Lizard
+        - Stunned
+    - Kal
+        - Ran downstairs, raged
+    - Serys
+        - Finger of death + silvery barbs, it failed but resists necrotic for half
+    - Chase
+        - Hit three times, stunned again
+    - Relkul
+        - Ran up and hit a bunch
+    - Ammit
+        - Killed it with a crit and kicked it back into the soul coin furnace
+- Set up camp
+    - Chase survival 32: caught 20 abyssal chickens
+    - Relkul and Kal kept watch overnight
+- Dredd found us in the morning
+    - On a cart pulled by two nightmares
+    - Wearing ring of mind shielding
+    - Zariel has replaced her second in command with Isari
+    - Tells us we’ll smell burning flesh and hear screams as we enter Zariel’s domain
+    - Secured us an audience with Zariel, unclear what it cost but she alluded to doing freelance work
+
+### 2023-07-07 - Xaltrax’s Angels - Ice Heist Baby one-shot
+- Mission
+    - Xaltrax has hired a team of fiendish mercenaries to steal some of Levistus’ imprisoning ice from Mephistopheles to use for a special ritual
+- Background
+    - 10th-level one-shot
+    - Need to steal the Tombfrost Core from Mephistopheles
+        - Mephistopheles developed an arcane formulation of ice called tombfrost which is indestructible after solidifying
+        - Asmodeus utilized tombfrost to imprison Levistus within Stygia
+        - The first successful formulation of tombfrost exists as a cylinder of ice that Mephistopheles keeps within his tower Mephistar within Cania as a trophy
+        - Xaltrax wants the Tombfrost Core so xie can use it in a modified simulacrum ritual to create a permanent living clone of Kal from his severed hand
+- Party
+    - Jon: Dread (warlock tiefling)
+    - Tea: Nietzha aka “Love” (tiefling inquisitive rogue)
+    - Aire: Rilaan (Zariel tiefling psi warrior fighter)
+    - Alec: Skalwyn (dragonborn paladin)
+    - Toaster: Gymnor (human scribes wizard/knowledge cleric)
+- Hook
+    - Xaltrax: “Welcome, my dearest friends! I have gathered and geas-ed you all here today to run a little errand for me. I should say, this task might be considered somewhat challenging, perhaps even suicidal to lesser folk, but I am confident that this crack team I have assembled is readily up to the task. A few layers down from here, in an eternal roiling storm of cold death known as Cania, there is a special artifact kept within the tower Mephistar, a priceless object known as the Tombfrost Core. I am close to a breakthrough on a sophisticated arcane ritual, and I require the Core as a component in my research. You will go to Cania, infiltrate Mephistar, retrieve the Tombfrost Core, and bring it to me.
+    - “I have obtained a map of the tower from an informant of mine working on the inside, an imp named Krux. Use this to find your way to the Core and try your best to avoid detection from Mephistopheles or his lackeys.
+    - “Once you have completed this task, not only will your geas be lifted, but your reward shall be an end to your contracts with me. That’s right, I’ll be freeing you from your collective bondages… unless, of course, you come back begging for more, in which case we can continue pursuing our professional relationship. The choice will be yours, should you be successful.”
+- Map note
+    - “This is as detailed a map as I could find; the Core’s location is marked with an X. Do not dally, as the Lord of Cania will return from his latest errand any day now. If you need my assistance, blow this whistle while in Mephistar to summon me. —K.”
+    - the map is rolled around a small jet-black whistle carved out of obsidian in the shape of a raven
+    - blowing the whistle while in Mephistar will summon Krux, an imp with the following changes:
+        - Krux’s Charisma is 18 (+4), his proficiency bonus is +4, and he has 50 hit points.
+        - Spellcasting. Krux is an 11th-level warlock (spell attack modifier +8, spell save DC 16) and can cast the following spells:
+            - cantrips: eldritch blast
+            - 1st-3rd level (3 5th-level slots): hellish rebuke, fireball centered on self, sending, suggestion
+            - 1/day: disintegrate, faerie fire, geas
+        - Spell Shield. Krux has advantage on saving throws against spells. If he succeeds on such a saving throw, he gains temporary hit points equal to the spell’s level.
+        - He is permanently stuck in raven form (speed 20/fly 40) due to a curse placed on him by Xaltrax for a prior slight. Short of a wish spell or the act of a deity, the curse can only be removed if Xaltrax dies or removes it willingly.
+- Rilaan failed geas save
+- Nietzha took the whistle
+- Party was teleported to Cania in a cube of water that was torn apart by winter storms
+- Nietzha activated cloak of elvenkind
+- Gymnor disguised as devil for detection magic
+- Cold wind blasted the party as they ran to the tower
+- Skalwyn walked in the front door
+- Ag’dramur let them pass by kissing Love (who signaled that Krux gave them the map)
+- Lots of loot in store room and Neitzha intentionally led people in there to take more time
+    - Love secretly swapped the whistle out for another from the store room
+- Frost salamander attacked Gymnor and Dread
+- SALAMANDER FIGHT
+    - Skalwyn (19)
+        - Dashed and misty stepped downstairs (now 10 ft away)
+    - Love (14)
+        - Moved upstairs
+    - Sally (13)
+        - Freezing breath on Skalwyn, Gymnor, and Dread for 43 cold damage
+    - Gymnor (13)
+        - greater healing potion
+        - Commanded salamander to flee, failed save, it has to move away on its turn
+    - Rilaan (4)
+        - Moved upstairs
+    - Dread (2)
+        - Eldritch blast x2 hit for 16 force
+    - Skalwyn
+        - Baited opportunity attack, claws hit for 8 piercing
+        - Grabbed Dread and yeeted out of room
+    - Love
+        - Continued upstairs
+    - Sally
+        - Fled to back of room
+    - Gymnor
+        - Walked out and closed door
+- Love lock picked testing chamber 2 then continued up with Rilaan
+- OBLEX FIGHT
+    - Birb
+        - Flew to Love+Rilaan and said “Downstairs, experiment room 2” but looks confused
+    - Love (22)
+        - 150 feet upstairs
+        - Super dashed 90 feet
+    - Skalwyn (18)
+        - Grappled Oblex-Love and swung her toward the others
+        - Hit her for 9 damage
+    - Gymnor (17)
+        - Dispel magic on oblex, no effect
+        - Spotted the oblex’s tether
+        - Asking everyone to leave
+    - Dread (15)
+        - Eldritch blast hit for 10 force
+        - Stood outside door
+    - Oblex (9)
+        - Hit Skalwyn once but failed to eat memories
+    - Rilaan (6)
+        - Psionic jumped downstairs but tripped and fell, took 32 points of fall damage but got to the door prone
+        - Flew upward and cast thaumaturgy, flew toward oblex
+    - Birb
+        - Flew downward
+    - Love
+        - Dashed to door and hid with stealth 30
+    - Skalwyn
+        - Shield of faith
+        - Retrained self and oblex
+    - Gymnor
+        - afk
+    - Dread
+        - Eldritch blast hit x2 for 18 force
+    - Oblex
+        - Melted away and moved under back door
+            - oppo attack hit for 5 damage
+    - Rilaan
+        - Second wind
+    - Love
+        - Heads upstairs
+    - Skalwyn
+        - Left it
+- Lab door is locked
+    - Voices inside say Mephisto will return within the hour
+    - Love intentionally broke her lock pick in the lock to jam it then pretended it was an accident when the group arrived
+        - Dread picked up on it
+    - Skalwyn cast zone of truth
+        - Love is being evasive but eventually the party realized she betrayed them
+- Love escaped from the party
+- Party retrieved Core and Xaltrax used it to create a Kal clone
+
+### 2023-08-18
+- Two days travel to prep for meeting with Zariel
+    - Lair effects
+        - Hear screams and smell burning meat
+        - Pillars of flame shooting out of the ground
+        - 2 miles - 500 feet away: area filled with smoke (heavily obscured)
+    - Chase asked the nightmare if they could ride it (spoke Infernal), persuasion 13: allowed!
+        - Helped steer the cart through the smoke
+    - Serys made a simulacrum
+- Dread can’t work with us during the talk
+- Chase activated visage of the astral self
+- Relkul pissed Zariel off so she’s set a deal of fighting Isari plus minions to win her back
+- Serys convinced Zariel to fight us instead
+    - Isari nodded at Rilaan to jump into the fray
+- ZARIEL FIGHT
+    - Zariel (34)
+        - Horrid Touch fucked Relkul over
+        - Javelin missed Rilaan
+    - Serys (27)
+        - Polymorph on Zariel, forced fail, Zariel legendary resistance
+    - Relkul (20)
+        - Dodged
+        - Saved against Horrid Touch
+    - Isari (20)
+        - Chase secretly told Isari to get close to the group
+        - Did something secret with some crystals, Relkul healed 8hp
+        - Humming discordantly while walking, it’s her song about Chase, gave them bardic inspiration
+    - Lair (20)
+        - Skip
+    - Seraculum (19)
+        - Walked up
+        - Gave self fire immunity
+    - Chase (17)
+        - Used Amulet of the Planes, nat-1 on the int check, group teleported to random location in Elysium with Zariel (without Isari or the imps)
+        - hunter’s mark on Zariel
+    - Kal (17)
+        - Rage
+        - Hit for 19 slashing + 31 radiant (smite)
+        - Hit for 16 slashing
+    - Imps (12)
+        - Not on this plane
+    - Ammit (5)
+        - Missed w/20, hit w/21 (found the AC) for 20 slashing + 20 radiant (smite)
+        - Cast Spirit Shroud
+    - Legendary action: teleported
+    - Rilaan (5)
+        - Missed and hit
+    - Zariel
+        - Missed Rilaan
+        - Hit Rilaan, Serys cast Silvery Barbs, still hit, silvery advantage to Relkul, did slashing and fire damage (resisted)
+    - Serys
+        - Polymorph, forced failure, 2nd legendary resistance to save
+    - Legendary action: told Serys to combust, Serys saved
+    - Relkul
+        - Clicked boots of haste
+        - Ran to flanking position
+        - Hit Zariel a bunch and knocked her prone
+        - Action surge + haste attack got a crit and some misses
+    - Legendary action: teleported in the air, asked us to call off the fight
+- We’re making a contract for her to sign
+    - Isari is freed from her service to Zariel and has her life and free will restored
+    - Zariel will swear no ill will or path of vengeance upon us or our families
+    - Zariel will assist us any time we wish to travel through Avernus to ensure safe passage
+    - A friendly handshake for Relkul
+    - Serys gets the Tome of Clear Thought (int +2)
+    - Chase gets the Tome of Understanding (wis +2)
+    - Rilaan gets assistance searching for their wife and daughter
+    - Relkul gets magic resistance
+    - Chase went back to Avernus to bring Isari back to set her own terms
+        - Stay away from her and her friends
+        - “I don’t even want to hear your name”
+        - Also punched her in the nose
+    - We get her longsword and javelin
+    - Ammit asked for the removal of the ritual that binds them to their god
+        - Zariel gave them info about the creature that removed memory from the dwarves that they might use it to remove the ritual from the world
+    - She must kneel and kiss our hand
+- Deal is done!
+    - Isari revived back on Friend Ship III (-4 to rolls, penalty reduced by 1 after each long rest)
+- Teleported back (with bardic inspiration)
+    - Rilaan fell to his knees with relief at seeing the sky
+- Relkul’s brooding and venting to Isari
+    - He’s frustrated that everything has revolved around Isari and she took too much on her shoulders
+        - She apologized for what she’s done
+    - He wants to go find his family and keep them safe from the navy
+    - He’s torn since he’s also committed to Kal, will decide what to do along the way
+    - Isari asked if she could do everything in her power to make things right between them and he was open to it
+    - Relkul’s mothers’ names are Ithai and Exkix
+- Advanced to 15th level!
+
+## 15th-level
+
+### 2023-09-01
+- 15th level!
+    - Took Monk 12
+    - Ability Score Increase: Wisdom +2
+- 2 weeks travel/downtime to Relkul’s home island
+    - Teleportation Circle status (as of 8 Qom 982): 250/365
+- Kal + Relkul
+    - Reconciled in Relkul’s cabin
+    - Relkul says we’re off to meet his mothers
+- Isari + Serys
+    - Serys holed up in the robot crab
+    - Isari confronting Serys about the simulacrum killing her
+    - Asked Serys to not use fire on her again
+    - Not sure she’s ready to forgive yet, but assumes the crew will do given time
+- Chase + Rilaan
+    - Rilaan seeks out his family
+- Perception 17: smoke on the horizon, smell of sulphur
+    - History nat-1: unknown cause, but alerted others
+    - Serys history 20: heading toward Pagoda Rhombus, a place where ships are known to get lost due to its perpetual smoke
+    - Travel time is doubled if we sail around
+    - Crew voted to go through the Rhombus
+- Rhombus day 1, Chase making Survival checks (+14 for favored terrain) and Kal making sailing check (Dex water vehicle proficiency)
+    - Chase Nat-20 for 34: success, found large tree branches in the water, Kal sailing 16
+    - 21: success, nat-20 sailing
+    - Nat-20 Survival, 25 sailing, branches getting thicker, finding ships and people tangled in the branches
+    - 30 Survival, 15 sailing, leaves scraped Kal and cut into his fur, razor sharp branches
+- Isari and Relkul diving underwater to check out the tree growth
+    - Investigation 12 and 15: trees growing toward the surface, but only ~6 feet tall and thus growing from a shallow sea (~12 feet deep), trunks are blood-red underwater
+    - The trees are native to the Rhombus
+    - Serys nature 27: similar to a rainforest tree that feeds on the blood it scrapes off of living creatures
+    - Long rest to recuperate after the day’s travel
+- Branches grew overnight and started to obstruct the ship so we cut them back around us
+    - Dex saves for whoever worked on this
+        - Chase 11, Rilaan 4: 16 slashing damage, blood seeps down the leaves and into the branches
+    - Chase saw some dripping red berries, activated arms of astral self and foraged 50 bloodberries
+- Rhombus day 2, new Survival/sailing checks
+    - 27 Survival, 13 sailing: Kal gets close to the brush, Chase dex save 21 to avoid getting pricked
+    - 30 Survival, 22 sailing: easy moving but branches are getting thicker
+    - 16 Survival, 16 sailing: missed a branch, it smashes into the hull but doesn’t cause damage beyond scratched paint
+    - 30 Survival, 26 sailing: great!
+    - Pushing it: 29 Survival, 19 sailing: close but no damage
+- Rhombus day 3, new Survival/sailing checks
+    - More bramble growth
+    - Serys setting the branches on fire while we cower in Isari’s tiny hut
+        - Smell of burning flesh (that’s the trees)
+    - 25 Survival, nat-20 for 27 sailing: branches getting less dense, starting to get through
+    - 26 Survival, 20 sailing: progress, getting toward rocky terrain
+    - 23 Survival, 18 sailing: out of the branches
+    - 28 Survival, 14 sailing: avoided rocks, out of the Rhombus!
+- Isari + Kal
+    - Writing a song together
+- Isari + Relkul
+    - Isari forming pact bond with Relkul and borrowing several fighter abilities as they train together
+- Isari + Rilaan
+    - Vibed
+- Isari’s Zariel/Hells intel
+    - Zariel referred to a legend of a fiendish bard who created the original barrier that separated the planes
+    - The barrier would drop when the Styx froze over
+- Chase tastes a bloodberry, tastes like blood
+- Chase got 1 level of exhaustion but was able to complete the tome of understanding
+- Arrived in Relkul’s sleepy fishing village!
+    - Toaster on-the-fly lore for Relkul’s hometown: magic shop named Etrial's Magical Entrails
+
+### 2023-09-15
+- Met Exkix!
+    - Tiefling
+    - horns decorated with bits and baubles
+    - Purple skin, red eyes
+    - Dark hair in short ponytail
+    - Tall, muscular
+    - Her eyes are puffy with tears (JON I SWEAR TO GOD)
+- Ithai is dealing with an illness
+    - Regenerated venomous troll poisoned her
+    - Clerics unable to heal her, give her ~2 days to live
+    - Chase Medicine 22: need a venom sample to develop an antidote
+- Trolls are on Bog Island
+    - Need to capture a venom troll and bring it back
+    - Watch out for ghostly troll
+- Ithai is sleeping restlessly
+    - Kal Medicine 19: made a potion to help reduce her symptoms
+- Arrived at Bog Island
+- Chase Survival 21: no troll tracks on the beach
+- The good plan
+    - Relkul offering gold for the troll’s venom
+    - Chase will be the front line, resist the poison, and draw out the troll’s attacks
+    - Isari and Relkul will shape water to capture the poison
+- Serys found two sets of troll prints (other is probably the ghost troll)
+- Kal Investigation 26: see the trolls ahead in a clearing
+    - Passed vials around
+- Chase+Waver hid behind NW boulder
+- Relkul shook his coin purse
+    - Troll sprayed poison in Kal+Relkul’s direction
+    - Rilaan reduced damage
+- Isari made major image of red dragon attacking
+- TROLL FIGHT
+    - Serys
+        - dominate monster on venom troll, failed save, told to sit down
+    - Isari
+        - Mantle of Majesty
+        - Cast command on spirit troll, told it to flee
+    - Relkul
+        - shape water spellcasting check 11: got a vial ¼ full
+    - SimuSerys
+        - polymorph on spirit troll, failed save, is now frog
+    - Dire troll entered the scene
+    - Chase
+        - Activated astral self
+            - Venom troll took 8 force damage, poison came off
+        - Survival 12: sopped up poison in fine clothing, filled vial ¼ full (plus some dilution from water)
+    - Venom troll
+        - Got back venom spray and regenerated
+    - Kal
+        - Hit dire troll a bunch
+    - Ammit
+        - confusion on dire troll, failed save
+    - Rilaan
+        - Psi-powered leap to fly to the dire troll, hit it a bunch
+    - Spirit troll (frog)
+        - Hopped into river
+    - Isari
+        - Ran toward venom troll (stopped in river)
+        - shape water to collect venom, spellcasting check 12: got a vial 2/5 full
+    - Relkul
+        - shape water 20: vial is 3/5 full
+    - SimuSerys
+        - Dropped polymorph
+        - Cast banishment on dire troll and spirit troll, both failed saves
+    - Dire troll
+        - Confused in other realm
+- Determined that we can’t lose this fight so we collected the rest of the venom and booked it before banishment wore off
+- Sailed back to the home island
+- They made the potion and cured Ithai
+- Gave Isari 50pp to go shopping
+    - Bought an enchanted music box with Relkul
+    - Bought platinum rings for casting warding bond
+- Chase and Serys thought about selling their manuals to the local shopkeep
+    - Chase Persuasion 20: recounted the story of how they acquired the manuals from Zariel
+    - Still not great, only getting 2500gp
+    - declined
+- Rilaan bought a magic shield for 55pp (discounted since Chase sold amulet of the drunkard)
+
+### 2023-09-29
+- Long rest!
+    - Teleportation Circle status (as of 9 Qom 982): 251/365
+- Isari + Kal
+    - Isari looking at the south-pointing star
+    - Confessed she’s been avoiding Chase
+    - Worked on a song with Kal
+- Grand Admiral/Levistus cast dream on Isari
+    - Mostly intimidating her with threats
+    - She failed spell save, took psychic damage and lost long rest benefits (but saved against exhaustion)
+- Smell of breakfast meats in the morning
+- Isari caught up Chase who checked with Serys
+- Serys is checking Isari for tracking items within her magnificent mansion
+    - None on her person
+    - Isari gets her long rest in
+- We’re 1.5 weeks away from Lady BlackEyes’ base
+- Isari + Chase shopping for 1000gp gem-encrusted bowls (components for heroes’ feast)
+    - Investigation 22: found 2, bought ‘em
+- Isari reconciled with Kitty and Chase
+    - Told Kitty she thinks of them as part of the crew and found family
+    - Suggested they come up with a name for themself not tied to Chase and Isari’s relationship
+- Relkul bonding with mothers
+    - They told him to kick Levistus’ ass
+- Rilaan + Relkul
+    - Relkul made armor out of Rilaan’s hellish amulet
+- Party friendly spars
+    - Chase vs Relkul
+    - Isari vs Serys
+    - Kal vs Rilaan
+- Spell prep
+    - Serys cast mage armor
+    - Chase cast hunter’s mark targeting Relkul
+- FRIENDLY FIGHT
+    - Serys
+        - Reality break on Isari
+            - She failed badly
+    - Relkul
+        - Missed then hit for 20 piercing + 2 cold damage
+    - Kal
+        - Hit Rilaan
+    - Isari
+        - Mantle of majesty, Serys saved
+        - Rapier hit a few times
+    - Chase
+        - Activated astral self
+        - Spear hit for 10 piercing + 15 cold
+            - stunned
+        - Waver grappled and pulled prone
+    - Rilaan
+        - Smote Kal
+        - Shoved Kal prone
+    - Serys
+        - Buncha spell damage on Isari
+    - Relkul
+        - Stunned
+    - Kal
+        - Stood up and fought
+    - Isari
+        - knocked out but Serys took it back with chronomancy and dropped concentration
+        - Eldritch blast hit Serys 3x
+        - Ollamh harp, went invisible
+        - Feline agility, ran 60 ft
+    - Chase
+        - Hit and crit
+            - Realized that Relkul should have done sneak attack damage, adjusted and re-saved, lost concentration on hunter’s mark
+        - Bonus action dodge
+    - Rilaan
+        - Hit Kal, he retaliated
+        - Dropped shield
+    - Serys
+        - Polymorphed self into T. Rex
+    - Relkul
+        - Broke grapple (Waver rolled Athletics 5)
+        - Stood up, disengaged
+    - Kal
+        - Hit Rilaan
+    - Isari
+        - Dispelled polymorph
+        - Second wind
+        - Cast shatter, Serys counterspelled
+    - Chase
+        - Hit Relkul for 18 damage, knocked out
+    - Rilaan
+        - Hit Kal
+
+### 2023-10-13
+- Long rest!
+- Departing Relkul’s island for the pirate lords
+- Storm on the horizon
+    - Kal nature 25: difficult but navigable
+- Kal asked Relkul’s parents for their blessing when the mission is over
+    - They gave him rings!!!
+- Stormy weather checks
+    - Kal steering check 20: able to power through
+- Isari asked Chase for a captain discussion before talking to the crew
+    - Talking about the idea of asking for lordship titles from the pirates
+    - Chase supports her fully (kind of a lot)
+- Storm calms but yields to fog
+    - Chase went to front to blindsight through the fog, Perception 24 avoided an iceberg
+    - Kept watch overnight, took a level of exhaustion
+- Isari called Lady BlackEyes to give a heads-up
+    - Told her to assemble all the lords for an important meeting
+- Told the crew our plan
+    - We should all share a lordship title
+    - Isari’s going to be our spokesperson but we’ll make all decisions together before casting pirate lord votes
+- Lighting dealt 21 damage to the sails
+    - Kal navigation 24 got us through
+- Teleportation Circle status (as of 16 Qom 982): 258/365
+- Arrived at pirate island with 1 week travel
+- Summoned by BlackEyes
+    - Belltrix also in the room, other lords are remotely present
+    - Lords were hesitant to accept our lordships, so Chase recommended we be made nonvoting members of the council with full decision-making power and armada-controlling as admirals, but without taking away the odd numbered council
+    - Isari Persuasion 33 (advantage, expertise, guidance): they agree to publicly replace us with Lord Loudmouth the Mute but still let them make decisions on the council, we get our autonomy and authority
+- Lord Isari Plainleaf!
+    - Isari cast ceremony to make it official
+    - 20 longships to our name
+- Offered the amulet of the planes to R&D to help refine their planar teleportation technology and allow both targeted planeshifting and moving entire ships through
+- Downtime stuff
+    - Chase and Kal have been training in Athletics with Relkul
+        - Chase finished!
+        - Kal Athletics training 4/10
+    - Serys looking for scrolls
+        - Found a gnome wizard offering a whole mess of spells
+        - Chase and Serys sold their magic tomes to the wizard for 50000gp each
+    - Kal buying rum cake and taking odd jobs
+    - Rilaan building a pub in the ship
+    - Isari
+        - hiring playwrights for the ship theater
+        - Sending some of our longships to guard over our families and to find Odalis
+- Asking for next steps
+    - Pirate lords: attack a navy garrison
+    - Gnome tinkerers: collect magic items for R&D
+    - Also need to look into the lost relics
+        - Sending Ammit to lead this research
+- Ship upgraded with bastion facilities (2 weeks)
+- Teleportation Circle status (as of 30 Qom 982): 272/365
+
+### 2023-11-24
+- Setting sail for the permanent storm cloud (which has grown since we went to the Hells) (1 week travel)
+- Teleportation circle status (as of Tybn 6 982): 279/365
+- Kal making dex checks to keep the ship on course
+- Cloud giants on shore with banner waiting for us (called out Rilaan and ship by name)
+    - The Grandmother told of our coming
+- Ruins of a city from a past siege
+    - Rilaan seems familiar with it
+- Brought to the Grandmother
+    - They say Rilaan is destined to retrieve one of the heroic relics
+    - a lightning katana with delusions of grandeur, will require a test of wills
+    - Sword is only a hilt but should be restored to a worthy wielder
+- Chase asked about information from our future, but the visions are clouded and uncertain beyond today
+- Rilaan revealed he was a paladin of Lathander who fell from grace when the city fell
+- Hilt is off in the mountains, about 3 hours from the giant settlement
+- Food gave us a +3 to con checks and saves for 24 hours, Isari also cast heroes’ dessert to give us more buffs
+- Mountain climb in rain, some party members making climbing checks with disadvantage (Chase can climb)
+- Hilt sticking out of the ground surrounded by scorch marks from lightning
+- Sword refers to itself as “Yusi, God of the Storm” (he/him)
+- Kal had Jonah connect to Yusi
+    - He only thinks of himself as a god and doesn’t remember his mortality since no one has spoken to him
+    - His radiant energy was changing to lightning by a strike, which brought the endless storm, which drew in the cloud giants
+    - Cloud giants started worshipping him until the vision told them of his true nature
+- Successful con checks, they resisted Yusi’s influence and convinced him of his mortal nature as a living weapon
+    - Storm slowly subsides
+- Grandmother told Rilaan of his family
+    - His wife was slain when he went to the Hells
+        - Her name is Rose
+    - His daughter survived as a paladin of Lythander
+        - Amelia Everbrook
+        - Works with the navy
+- Rilaan visited his wife’s grave
+- Grandmother gave two general possible locations of Kal’s lightning lance
+    - One away from the naval garrison, one near it
+    - Isari delegating another pirate vessel to look at the farther location while we check en route to the garrison
+- Rilaan and Chase investigating the ruins for any valuables
+    - Investigation 19: great sword with holy energy
+    - Holy Avenger! No one can use this right now!
+- Setting sail!
+
+### 2023-12-08
+- Cannons upgraded to arcane cannon (Explorer’s Guide to Wildemount): https://www.dndbeyond.com/magic-items/1434252-arcane-cannon
+- Sea travel
+    - Chase
+        - Bastion turn: Empower (3BP) (no secondary effect)
+    - Rilaan
+        - Bastion turn: Research
+    - Kal
+        - Bastion turn: Harvest
+    - Tea
+        - Scrying on Rilaan’s daughter
+            - She’s on a ship, so probably done with naval training and going on missions
+            - Sparring with a crew member
+            - Likely assigned to Admiral Tower’s fleet and headed for the equator (so the base is less defended)
+    - Relkul
+        - Bastion turn: Craft (grappling hook)
+    - Teleportation circle status (as of Tybn 13 982): 286/365
+- Other ship called to report they found the javelin but were attacked by a kraken
+    - Sent two ships to collect the javelin and survivors
+- Relkul investigation 21: dove into waters, couldn’t find javelin but found a long-extinct fish
+    - Chase reached out to an unknown entity from the Astral Plane via contact other plane, succeeded on save, learned that a contact of the navy’s could assist with researching the deep sea creature (also the entity is my friend)
+- One week from supposed javelin site to naval training base
+    - Teleportation circle status (as of Tybn 20 982): 293/365
+- Isari cast hallucinatory terrain on the ship to make it look like ocean and skyline and conceal our approach
+- Group Stealth passed to get from docks to the building
+- Disguised as Isari’s father (via visage of astral self) in naval uniform to get past the guard
+    - Isari cast charm person, guard failed save
+- Warding bond on Chase and Kal (+1 AC and saving throws, resist damage but Isari takes all damage we take)
+- Went to admiral’s quarters, convinced that guard to help the charmed guard at the front gate
+    - Relkul Investigation 31: found officer deployment records, also a secret compartment in the admiral’s desk with a “small black dagger with pure black leather sheathe, pommel in shape of a human skull”
+    - Relkul saved against something when grabbing it
+- Went to the library, avoided patrol guards
+    - Kal and Rilaan found Amelia in a yearbook
+    - Chase and Relkul found books by Krilliam C. Gillbert, endangered fish scientist, lives in the dwarven society
+        - Took one book about endangered and extinct species
+    - Isari found a book, “The Saviors of Hell’s Original Incursion”
+        - details the heroes who became weapons (now we could potentially scry and find them)
+        - Book also claims all the planes of existence were sourced from the Hells
+            - This was due to a powerful spell that required the caster to sacrifice their body
+    - Found a binder with current reports on the war of the Hells vs Soul Moon
+        - Notes from all naval battles
+        - Someone seems to be benefitting from both sides of the battle
+    - Kal found a basic herbology book
+    - Serys found various paladin scrolls
+
+### 2024-01-05
+- We celebrated Relkul’s birthday!
+    - Isari and Kal cooked his favorite meal, mushroom soup
+- Relkul opening doors in the naval ship hulls to sink them
+- Chase fired the arcane cannon at the library
+    - Set fire to the facility to burn the library, munitions room, and admiral’s quarters
+- Isari and Serys attempt to scry on one of the heroic relic weapons
+    - Ganu Frightfrightener
+        - goliath rogue
+        - Second in command of the original party
+        - Could be a rapier?
+    - Sword failed save
+    - Scry reveals a dark dead forest of rotted trees
+        - rapier with jet black blade, curved hilt, skull on pommel, bone-colored cross guard, wrapped in leather
+        - Serys nature 24: necrotic death on the trees
+        - Person in black robes approaches the sword
+            - skin looks malnourished, flat ass
+            - Saying something in Deep Speech (German accent?)
+- German accents are associated with earth genasi
+- Serys investigation in her library regarding the dead forest
+    - Investigation 24: three potentials, but one in particular seems likely, in the center of a large southern continent (about a week’s travel in)
+- 10 days travel to kraken site (where the lightning javelin lies)
+    - Teleportation circle status (as of Tybn 30 982): 303/365
+    - Bastion Turns
+        - Chase: Empower Observatory (8BP, total 11BP) (no secondary effect)
+            - Cast contact other plane to talk to my Astral Plane friend, succeeded on save (it doesn’t have stakes in the fiend/Soul Moon war, it doesn’t want to visit us or be visited by us)
+        - Tea: Empower Theater (we all gained a d8 bardic inspiration that lasts until used or replaced)
+        - Relkul and Kal: crafting a wagon
+- No sign of ships at the kraken site
+- Isari and Relkul dove under to look for remnants: spot two masses of tentacles, one red and one purple
+- Krakens woke up but haven’t spotted us
+- Ship sailed away from immediate vicinity with nat-20 stealth
+- Hars will teleport to the javelin with Isari and Relkul, who will maintain an air bubble around her long enough to grab the javelin and teleport back
+- Snuck away from the kraken!
+- Called Arrendy
+    - Teleport tech still in progress
+    - Lady BlackEyes left angrily to look into an attack on her childhood home
+- Stopped for materials to build a carriage
+    - lumber: 10gp
+    - canvas: 2gp
+- Kraken to lumberyard to southern continent: 24 days
+    - 3 bastion turns, rolled 17BP (total 28BP) and granted supernatural charms: Charm of Vitality to Serys, Charm of Heroism to Kal and Hars
+- Teleportation circle status (as of Acus 24 982): 327/365
+
+### 2024-01-19
+- Arrived at southern continent
+- Serys cast find greater steed and summoned a pegasus (speaks Draconic) to pull the wagon
+- 2 days travel from coast to forest, uneventful
+- Forest is dense with dead black trees, no leaves
+- Nature 12: this forest is dead, no animals to talk to
+- Stealth 13 and perception 28: group of robed people with two-headed dogs that don’t register me
+    - Stealth 22 (and Waver nat-20) to duck out of sight: success
+    - 3 two-headed dogs, 5 robed individuals
+- Isari approaching for diplomacy, Chase and Waver staying hidden
+    - Enthralling Performance, all the humanoids failed saves
+    - Their boss visits the rapier at a shrine in the center of the forest
+    - Gave us directions, it’s a day away
+- Chase staying up overnight
+    - Kal watch: Chase saw a dragon with holes in its wings
+    - Rilaan watch: 20 foot tall humanoid being coming toward us
+        - Chase stealthed up: giant blue-skinned creature covered in wounds, not moving toward the cart
+        - I asked the pegasus to pick up the pace
+    - Relkul watch: spotted both creatures from before plus a beholder, decided we should fight, Chase woke the party and snuck ahead
+- ZOMBIE FIGHT
+    - Chase (surprise)
+        - Ran between beholder and necro and activated astral self, they failed save, 7 force damage to both
+        - Waver ran up and grappled necromancer, pushed prone, and attacked with tentacles
+        - Chase hit beholder with ice devil spear, 13 piercing + 16 cold, slowed it
+    - Serys Prime (31)
+        - Dominate monster, necromancer failed save
+    - Chase + Waver (24)
+        - Waver release necromancer, grappled beholder, then hit for 14 bludgeoning + 4 piercing damage and dragged it 20 feet west away from the party
+        - Chase hit beholder for 6 piercing 13 cold
+    - Necromancer (22)
+        - Serys commanded to kill its underlings, cast circle of death on frost giant, it saved for half damage
+    - Relkul (21)
+        - Hit giant a bunch
+    - Kal (20)
+        - Raged, hit giant a bunch
+    - Simuseryscrum (15)
+        - Pelted giant with scorching ray
+    - Isari (15)
+        - Vicious mockery killed giant
+        - Hex on dragon
+    - Rilaan (15)
+        - Bulwark of force, half cover to Isari, Chase, Serys, and Kal
+        - Threw rock telekinetically at dragon for some damage
+    - Beholder (13)
+        - Disintegration ray, Waver saved, no effect
+    - Frost zombie: dead
+    - Dragon (2)
+        - Fire breath at Kal and Relkul
+    - Cultists (19) and doggos (3) joined the fight
+    - Serys Prime
+        - Fireball on all the new incoming monsters (one cultist and a doggo saved but silvery barbs from Serys and Simuserys cancelled, advantage to Isari and Chase), all died
+        - Serys moved up, says necromancer isn’t the scry target
+    - Chase
+        - Waver: killed beholder
+        - Chase: hit dragon, flurry of blows, stunned
+    - Necromancer
+        - Commanded to give his spellbook and component pouch to Serys (plus his clothes)
+    - Relkul
+        - Hit dragon a bunch, almost to death
+    - Kal
+        - Killed dragon, killed necromancer
+- Platform with sword is just ahead
+- Isari thinks the sword will be “stubborn” and may not work with us easily
+    - Black blade and skull on hilt
+    - Called the Harmonic Dueler
+    - Sword’s actually happy to come along with
+- Chase learned the weapon’s properties and spoke with Ganu inside, learned that he rewards performance with attack and damage bonuses
+    - They presented the Dueler to Isari as a suitable recipient
+
+### 2024-02-02
+- 4 days travel to the mountain where we think a base or treasure might be
+    - Teleportation circle status (as of Acus 30 982): 333/365
+    - Chase survival 25: nothing lives here so no foraging is possible
+- Well-traveled path up the mountain
+    - Relkul investigation 22 for traps: found a rune embedded in the ground
+    - Serys arcana 23: glyph of warding only allowing cultists or the lich
+    - We decided to skip the path as we keep finding more glyphs
+        - leaving the cart behind
+        - Chase climbed, Isari flew, and pegasus is ferrying others
+- Chase set off hunger of Hadar at cave entrance, Isari dispelled it after we took some damage
+- Dark corridor, Isari lit torches as we descended
+- Cast goodberry
+- Destroyed statues and pillars in a chamber
+    - Bone throne in the back
+    - 4 glowing crystals in the corner brightly illuminating the room
+        - Crystals look similar to what were in Zariel’s layer
+    - Mr. No-Ass is here!
+    - Chase snuck up
+- LICH FIGHT
+    - Chase
+        - Hunter’s mark on lich
+        - Waver flanking lich with party
+        - Grappled and slowed
+    - Serys
+        - Fireball lich
+    - Lich epic action: dominate monster on Waver, slow effect prevented spell from going off unless he spends another action (but if he does, failed save and released grapple)
+    - Relkul
+        - Hit a bunch, lich broke concentration on dominate so it’s wasted
+    - Lich epic action: activated crystal, it deactivated and healed him
+    - Kal
+        - Raged
+        - Hit a bunch
+    - Lich epic action: Disrupt Life, Chase and Waver failed, 24 necrotic (half to whoever saved)
+    - Serys2
+        - Scorching ray hit a bunch
+    - Lich epic action: 2nd crystal activated to heal
+    - Isari
+        - Holding action until after lich’s epic action
+    - Lich epic action: failed to break grapple
+        - Isari held action: animate objects throne into giant skeleton and iron maiden, both moved to lich and one hit
+    - Lich
+        - No longer slowed
+    - Chase
+        - Hit a bunch
+    - Lich epic action: paralyzing touch hit Relkul, he saved against paralysis
+    - 2nd crystal reactivated
+    - Serys
+        - Blink
+    - Lich epic action: feebleminded Relkul, Isari counterspelled
+    - Relkul
+        - Hit a bunch, learned lich resists cold/lightning/necrotic and is immune to nonmagical bludgeoning/piercing/slashing
+    - Lich epic action: deactivated crystal to heal
+    - Kal
+        - Hit a bunch
+    - Lich epic action: disrupt life, Chase failed, Waver passed, 22 damage for failed
+    - Serys2
+        - Blink
+    - Lich epic action: paralyzing touch hit Relkul
+    - Isari
+        - Sent animated objects to attack rear crystals, did good damage
+    - Lich epic action: paralyzing touch missed Relkul
+    - Lich - no actions
+    - Chase
+        - Hit a bunch, crit twice
+    - Lich epic action: activated far crystal to heal
+    - Serys
+        - Reality break, lich failed
+    - Lich epic action: plane shift, Serys counterspelled
+    - Relkul
+        - Hit a bunch
+    - Lich epic action: activated last crystal to heal
+    - Kal
+        - Hit and smite, lich disappeared
+- Phylactery was the skull on the bone throne
+- Serys doesn’t tell us about the phylactery but helped us find a human skin-bound tome
+    - It tried to bite me but nat-20 dex save avoided it and Serys2 dispelled it
+    - Book describes what items were required
+- Lava doesn’t destroy it (1/10 chance)
+- Isari investigation 17: found contract signed by the lich (Nihilus) as terms with Levistus
+    - Levistus agreed to protect the phylactery from afar
+- Advanced to 16th level!
+
+## 16th-level
+
+### 2024-03-01
+- Advanced to 16th level!
+  - Chase: Ranger 4
+    - Feat: Skill Expert (Wisdom +1, proficient + expertise in Athletics)
+- Serys is holding wax-sealed parchment
+  - Wax symbol of a rapier encased in a block of ice
+  - "Thank you, crew of the Friend Ship. You've made it easier for me to increase the power of my ally. Look forward to my upgrades."
+- Group found some goodies and lots of coin
+- _Feather fall_-ed (_feather fell_?) down our cart and headed back to the ship
+- 7 days travel back to the ship
+  - Isari talking to Ganu
+    - One artifact is orange hand wrappings from the monk Angelo
+    - Wondered what happened with the "spell that split the planes" (recap: Zariel referred to a legend of a fiendish bard who created the original barrier that separated the planes, the barrier would drop when the Styx froze over) but we don't have any intel on that
+  - Isari tried to explain spells to Relkul using the spoons metaphor but the party doesn't get it
+    - Isari turned Relkul into a rabbit
+    - Sir Buncool, First of his Name, Lord of the Bundles of Floof, and Protector of the Realm
+  - Kal had dream convo with Levistus
+    - He tried to give the party an out to be left alone when he enters the world
+    - Kal turned it down
+    - Dealt psychic damage through _dream_ spell and forced him awake
+  - Isari generated an image of Angelo's hand wraps and Serys _scry_-ed on it
+    - Found the wrappings worn by a drow underground
+    - Drow is physically strong
+    - communicating with an elder brain
+    - Working to conquer the Underdark in the next month
+- _Teleportation circle_ status (as of Sran 7 983): 340/365
+- Called Arrendy
+  - Planar teleporter is ripping testers into a thousand pieces, so not gonna be finished any time soon
+  - Updated on the lich and the Underdark
+  - Lady Belltrix's health corp is dealing with an incurable disease that causes pustules
+    - Medicine 25: chicken pox? Chase said to talk to the Steadfast Trees
+  - Safe Underdark entrances: one in a religious city that houses religious artifacts (but they cut ties due to rogue agent thefts, aka where we stole Jona), also one on the first island we played in this campaign
+
+### 2024-03-29 - Roll for Shoes one-shot
+
+- rats
+    - Jon: Gus-Gus
+    - Fawn: Mercutio
+- Became awakened through planar magic
+- ended up joining the devils pretending to be imps
+
+### 2024-04-12
+- Three weeks travel to Nunyabizniss (starting island)
+- Arrived in port town after 1 week
+- _Teleportation circle_ status (as of Sran 14 983): 347/365
+- Serys looking for magic shop
+  - Good check, very yes!
+  - Bought rings, potions, powdered ruby, scrolls
+- Kal picking up ship supplies and cake ingredients
+- Relkul picking up forge supplies
+- Chase asked about their Astral Plane contact
+  - Investigation 10: divination wizard in town named Nirin Lonefound
+  - suggested it could be an angel or a dragon, likely something good-aligned
+  - They'd know a lot about the Soul Moon because they can watch over it and see anywhere on our plane at any time, but they're generally uninterested in our problems
+  - Someone more experienced can help but Nirin's master is currently away on travel
+- 2 more weeks of travel to Nunyabizniss
+- Isari talking to Serys
+  - Learned that she's died many times in other timelines
+  - Serys gave her a spell scroll of _contingency_
+  - She'll make a _simulacrum_ of Isari
+- Bastion turns
+  - Turn 1
+    - Chase: empower (+5BP)
+      - Gave Charm of Heroism to Kal
+      - Sent Kitty to research the nature of the Astral Plane entity Chase has been talking to (trying to figure out its name and what type of being it is)
+    - Relkul: making stuff
+    - Serys: researching the spell that saved the world from the Hells, gets nine previously unknown facts
+      - 9th-level spell
+      - Only can be cast by a bard
+      - Material component: caster's life
+      - Casting time: 2 minutes
+      - Originally cast by a jester in Asmodeus' court
+      - Spell creator was a human
+      - Name was Jimmy Gold
+      - Jimmy's favorite color was black
+      - The spell's cost could be circumvented with development
+  - Turn 2
+    - Chase: empower (+3BP)
+      - Gave Charm of Vitality to Serys
+  - Turn 3
+    - Chase: empower (+6BP)
+      - No charm
+  - Chase: 42BP
+- Isari talking to Chase and Kitty
+  - Their name is now Syzygy
+  - They're working with Chase to track down the Astral Plane entity
+  - They're worried about how safe it is but Chase is confident it's their friend and might help the party in a time of great need
+- Isari's becoming more distant and reserved as time goes by
+- Isari talking to Relkul
+  - Confided that she's worried about needing to sacrifice herself to save the world
+- Pirate lords told Isari to rendezvous with a tabaxi agent named Veil
+- Extraplanar entity research: being is likely an astral dragon
+- _Teleportation circle_ status (as of Sran 28 983): 361/365
+- Nunyabizniss Island
+  - Goblins wiped each other out
+- Chase cast _find greater steed_ and channeled the magic into Waver, making him into the greater steed with all its benefits (celestial, INT 6, understands Common, Chase can communicate telepathically within 1 mile)
+- Barely passed on stealth
+- Relkul Perception 31, Chase 28: found a town with duergar and svirfneblin enslaved by mind flayers
+- Chase, Waver, and Serys snuck up on the mind flayers
+- Kal threw javelin to pin wagon in place
+- MIND FLAYER FIGHT
+  - Surprise round
+  - Isari (21)
+    - _Crown of madness_ on mind flayer, Bardic Inspiration to Kal
+  - Serys (18)
+    - _Steel wind strike_ hit a bunch
+  - Kal (14)
+    - Raged, killed mind flayer
+  - Chase + Waver (13)
+    - Arms of Astral Self, Serys gave _silvery barbs_ advantage to Waver who shoved mind flayer prone, Chase hit it
+  - Relkul (10)
+    - Killed rest of mind flayers
+- Prisoners say some drow partnered with the mind flayers and came through this town a few days ago
+  - This was the last group being transported out of the town
+- Isari considering casting _animate objects_ on a mind flayer corpse to help us sneak into their camp
+  - Chase cast speak with animals, got directions from a rat
+  - Group will take the mind flayer cart
+
+### 2024-05-10
+- Isari History 16: mind flayers are in the slave trade (like how they were trying to enslave Hars and the tabaxi) and prefer telepathic speech
+- Long rest in Serys' magnificent mansion = no elder brain mind control! Get fucked, elder brain!
+- Fort has two mind flayer guards
+- Isari made Relkul invisible and Chase snuck up to the fortress with him
+  - Relkul Stealth 24, Chase Stealth 16: unnoticed
+- Chase looked inside the fortress: several drow with weapons drawn, mind flayers, intellect devourers, giant brain
+  - Offered to strike from above when combat kicks off
+- Isari took Mask of Many Faces and disguised herself as a mind flayer, wants to cast message to communicate with them
+  - Oops problem: turns out Isari doesn't know mind flayer languages
+  - Solution: she casts message to convey the messages to Kal who translates for her to speak back
+  - More problem: this takes a very long time (about 2 rounds per sentence and reply)
+  - Solution: Isari tries to say she's suffered damage which is affecting her ability to talk
+  - Lots of rolling struggles, but with Kal's help and Serys' time magic, she's sorta doing okay
+  - Chase cast _jump_ when Isari gave the jenga signal
+- MIND FLAYER FIGHT
+  - Chase (23) - surprised mind flayers
+    - Step of the wind, jumped from top of wall directly on top of elder brain, hit with ice devil spear, it failed save, slowed
+  - Waver
+    - Hit left mind flayer guard twice
+  - Relkul (6) - surprised mind flayers
+    - Permafrost, enemies failed con save for cold damage, action surge attacked and let Kal and Isari move closer, did over 120 damage on the turn
+  - Serys
+    - Cast banishment at 8th level targeting all mind flayers, silvery barbs to negate one's nat-20 save, they all failed save
+  - Isari
+    - Misty step to flank the elder brain with Chase, Silent Singer hit and stacked on sneak attack damage, action surge to hit again
+  - Chase
+    - Astral self, elder brain and monk failed save for force damage, hit elder brain for more damage
+  - Waver
+    - Grappled south intellect devourer from 10 ft away and hit it for some damage
+  - Drow
+    - Two of them hit Serys (maintained concentration and resisted poison with back-to-back nat-20 saves), one hit Isari (saved against poison)
+  - Mind flayers: Banished
+  - Brain
+    - Mind blast (INT save 18), Chase and Relkul failed for 28 psychic damage and stunned 1 minute, failed slow save
+  - Intellect devourers
+    - Flanked Serys but missed, hit Kal but failed to devour intellect, third one devoured Waver's intellect
+  - Monk
+    - Hit stunned Relkul for some damage
+  - Relkul
+    - Failed stun save
+  - Kal
+    - Rage, killed a drow
+  - Serys
+    - Surrounded by two drow and an intellect devourer, cast steel wind strike, killed everything within 30 feet
+  - Isari
+    - Jumped down and cast shatter, elder brain failed for 23 thunder damage, drow and monk succeeded for half, elder brain died and dropped mind blast effect, Mantle of Majesty cast command "grovel", monk failed
+  - Chase
+    - Cast hunter's mark on monk, hit twice with ice devil spear and attempted two stunning strikes alongside two slow spells, monk saved all four times
+  - Drow
+    - Dashed and ran away
+  - Monk
+    - Seems to shift to a childlike mentality, confused about what's happening, like the fight's gone out of him, fell prone
+  - Relkul
+    - Caught up with fleeing drow, couldn't communicate but trying to stop him from running
+  - Kal
+    - Nat-20 stone-cold murdered the running drow
+- Isari interrogated the monk, but it turns out he was a child when the elder brain took over his body years ago and was currently under the wraps' control
+  - Wraps were cool with me taking them, which restored the child's mind
+  - Name is Elden
+  - Talked about going back to the surface but a minute passed and the mind flayers reappeared
+- MIND FLAYER FIGHT
+  - Serys
+    - Finger of death on one mind flayer, failed save for 61 necrotic
+  - Isari
+    - Fire storm hit two mind flayers for 46 fire damage, mantle of inspiration granted 11 temp hp, Elden started running north
+  - Chase
+    - Hit mind flayer with ice devil spear, saved cold but failed stunning strike, killed left mind flayer, stunned right mind flayer
+  - Mind flayers
+    - Mind blasts on the party, multiple people failed save and are stunned
+  - Elden: Still stunned
+  - Relkul
+    - Saved from stun
+  - Kal
+    - Saved from stun
+  - Serys
+    - Steel wind strike damaged two southern mind flayers and killed the stunned ones
+  - Isari
+    - Shatter at 6th level, one mind flayer failed for 37 thunder and died, the other succeeded for half, bardic inspiration to Chase, ran up to last mind flayer
+  - Chase
+    - Ended stun
+  - Mind flayer
+    - Mind blast, everyone but Isari saved, she's stunned, ran south
+  - Elden
+    - Failed save
+  - Veil
+    - Appeared out of nowhere and sniped the mind flayer, damaged but still up
+  - Relkul
+    - Knocked out mind flayer
+- Chase tied up the mind flayer while Kal moved Waver onto our cart
+- Veil has info about the secret spell but we need to focus on the mind flayer first
+- Chase cast goodberry and fed one to the mind flayer to wake it up, but it's tied up and face down to avoid mind blast and hands are bound to avoid somatic components
+- Kal translating Undercommon while Relkul and Isari interrogates
+- Mind flayer was uncooperative so Relkul smacked him to death
+- Chase convinced Elden to come back with us
+- Veil will travel with us
+  - Has a cool bowstring
+- Short rest on the cart
+  - Chase attuned to the Wraps of Angelo (RIP ice devil spear) and rolled 4 ranger hit dice
+- Veil: Knowing the questions are coming, Veil rights a note of everything he knows about the spell From the person he heard it from and explaining it was taken with a grain of salt. " The spell that split the realms all the information I have has come from an insane old dwarf named Galnar Thunderfist Jr. I listened but found some of it hard to believe. He has made some odd instrument that looks like a lute but isn't a lute (acoustic guitar), has the sheet music and lyrics, and some odd rings that look to be made from the same material as the instrument. I dont have this with me Galnar Kept it. If you need me call my name but I'll be around this home" After writing the note, Veil would hand the note to Isari. After which Veil goes back to what he knows best, Lingering unnoticed and would like to study the party more within the comforts of their relaxation and use Hide In Plain sight to blend in with what's around him. 31 on the stealth for That.
+- Advanced to 17th level! We'll interrogate Veil next time
+
+## 17th-level
+
+### 2024-05-10
+- Advanced to 17th level!
+  - Chase: Monk 13
+
+### 2024-05-17
+- Serys cured Waver by casting _wish_ but lost consciousness from exhaustion and the spell's effects
+
+### 2024-06-07
+- Isari cast _thunderwave_ to wake up Serys
+- Isari talked to Galnar Thunderfist about his son Jr.
+  - doesn't know what happened to him after he went into the dworb
+  - He'd be back in the dwarven capital
+  - Galnar gives Isari a mental image of the teenaged Galnar Jr. to grant more familiarity for the _sending_ spell
+- Isari asked Veil for a visual description of Galnar Jr.
+  - Veil failed history check, Serys turned it into a success for a fifth level of exhaustion
+- Isari stepped outside the mansion and cast _sending_ to Galnar Jr. several times:
+  - Isari: "hey Galnar, so we know your dad, he's an orb, and we want to know about the spell that you know fixes the barrier."
+  - Galnar Jr.: "I have a dad? I told people I had a dad! No one believed me that I had a dad! Who are you? What do you want to—"
+  - Isari: "My name's Isari Plainleaf. I'm the co-captain of the Friend Ship III. I work for the pirates, and I'm trying to save the world."
+  - Galnar Jr.: "I have done research on that spell. I know a little bit about it. I believe I have the music and lyrics to it figured out, but need a bard to—"
+  - Isari: "I am a bard. We are in the Underdark. But once we get out, if you can teleport to us, we have a circle."
+  - Galnar Jr.: "You need to be able to cast the most powerful of spells. If you describe the runes around the circle, I might be able to—"
+  - Isari: "We will be back at our ship in about 2 or 3 days. I will send these to you then. Where are you?"
+  - Galnar Jr.: "I am in Blackforge, the capital of the dwarven kingdom at the southern pole of the world."
+- Long rest!
+- Chase gave _soul snap_ to Isari
+- Isari _sending_ to Hars
+  - Isari: "Hey Hars, how are you doing? We are on our way back up. We will see you soon!"
+  - Hars: "The circle is done. Serys already knows the runes. You can come back instantly if you so choose."
+- _Teleportation circle_ complete!!!
+- Serys creating a simulacrum of Isari to help with future _wish_ casting experimentation (we could beta test riskier wishes on snow clones)
+- Isari cast _sending_ to the captains of the battalion vessels under our command: "are any of you warriors? Can any of you speak Undercommon? We need someone to come clear a bunch of mind flayers from Underdark."
+  - One crew responds as able to assist
+  - Isari ordered two ships to Nunyabizniss to start an assault on the mind flayers, left the other three to protect our families
+- The four drow refugees we rescued are the only people left in the village
+- Refugees would rather stay in their towns than go to the surface, but Isari intimidated them with a 29
+- Current date as we leave the Underdark: 2 Nax 983
+- While we wait for nightfall, Isari suggested Two Truths and a Lie as a team-building exercise
+  - Isari: I learned what the sailing constellations mean while hitchhiking; I originally joined Mead to ask him for help finding her father and protect her mother; I really like to play the drums and they're my second favorite instrument after the lyre (lie, the lyre is her favorite and she doesn't know how to play the drums)
+  - Veil: not comfortable sharing
+  - Chase: my childhood name was Chases the Butterflies Around the Steadfast Trees; my childhood rival, Poison Quills, Healing in the Shade of the Steadfast Trees, was named for an altercation with a venomous porcupine (lie, Quills had an altercation with a pufferfish); my mother, Reeds in the Shallows, Sheltered by the Steadfast Trees, recently terminated a relationship with a warlock patron after we rescued her from poachers
+  - Kal: I can speak 3 languages; I like chocolate (lie); I have had a necklace in my shoe for the past 18 years
+  - Serys: I have always been a very powerful chronurgist (lie, was once a diviner); despite the length of time it's been, I can remember my original life in perfect detail (lie, don't remember where I came from); my favorite spell is _prestidigitation_
+- Walked back to the ship under cover of night
+- We let the pirates know that Hars is bringing the refugees to them and that we need assistance dealing with the Illithid invasion
+  - Asked them to help restore Elden's youth
+- Said our farewells to Hars and asked her to stay close to the pirates and to keep in touch
+
+### 2024-07-19
+- magnificent mansion lights start flickering, we awaken isolated in our own rooms
+- lights flashing in a morse code pattern: `-- ..- ... .. -.-.   .-. --- --- --`
+  - Relkul translated it to "music room"
+- there's a music room in the hallway so we hopped in
+  - note: "play dead", so Isari played D-E-A-D on the piano
+- library has full-length mirror on wheels, desk, and bookshelves
+  - "put back what is out of place"
+  - books on shelf are in this order: blue, orange, violet, red, indigo, green, yellow, but reflection is in chromatic order, matching mirror opened door
+- kitchen has a pedestal, a sink, a 5-gallon jug, and a 3-gallon jug
+  - Chase is dragging the mirror to each room and checking reflections
+  - "you need to get 4 gallons of water to sit on the pedestal"
+  - solved by moving water between the two jugs
+- parlor: several chairs, table in the center, cryptex with 6 letters or blank
+  - note: "I can make people happy, I can make people cry, I can make people want me, I can drive people crazy. What am I?"
+  - solved with "love"
+- Isari checked in on Kal but got no response
+- dining room
+  - 6 mugs filled with brown liquid, note: "one of these mugs has the key to true love inside, the rest contain poison, you must drink the liquid to empty it."
+    - hand-carved wood stein with ebony handle
+    - silver chalice
+    - large glazed clay mug with stained interior
+    - ceramic tea cup and saucer with handle
+    - wood with rapier handle and "pirates and gin" written on it
+    - broken mug with silver inlay
+  - Kal's mug is unmodified, the others don't match our normal mugs
+  - Relkul drank out of the mug and the door opened
+- garden
+  - Kal standing amidst hedges and a gazebo under a starry sky
+  - Kal modified the nice outfit!!!
+  - presents Relkul's heirloom rings
+  - a beautiful proposal
+- mansion is dispelled and we all appear back on the ship surrounded by enemies
+- MEET CUTE FIGHT
+  - Serys
+    - _steel wind strike_
+  - Veil
+    - _hunter's mark_ Grand Admiral
+    - Sharpshooter shot twice, missed even with a 19
+  - Grand Admiral Levistus
+    - blizzard dealt area damage (force+cold), Chase failed save but Evasion halved, Waver saved and Evasion meant no damage
+  - Isari
+    - _misty step_ behind Levistus, missed with Silent Singer, Action Surge attacked and missed again, Chronal Shift but missed again
+  - Relkul
+    - hit Levistus twice
+  - Gith warriors
+    - hit Relkul and Isari
+  - Dragonborn soldiers
+    - hit Kal and frightened him so he reaction hit back
+    - hit Isari so she cast _hellish rebuke_ back
+    - Chase and Serys saved against breath weapon for half necrotic damage
+  - Kal
+    - rage, hit dragonborn, anointed deck which flung one warrior into the ocean
+  - Chase
+    - Astral Self, three enemies failed save for 5 force damage
+    - drew opportunity attack from dragonborn as I ran to swap places with Isari and shield her from Levistus
+    - hit Levistus twice (one crit)
+  - Warlocks
+    - 1 cast _command_ on Waver, but he has no language and isn't affected
+    - 2 missed Waver three times
+    - 3 hit Veil with magic
+  - Dire lich
+    - flat ass is rocky now???
+    - _magic missile_ hit Serys for 8 force damage
+  - Serys
+    - _steel wind strike_ again
+  - Veil
+    - missed twice with Sharpshooter
+  - Levistus
+    - hit Relkul
+  - Isari
+    - _command_ "kneel" on gith, saved
+    - teleported away with Serys
+  - Relkul
+    - hit Levistus, Second Wind
+  - Gith
+    - 1 hit Chase, Chase used 5 charges from wraps to regain 30hp
+    - 2 cast _plane shift_ and bailed out
+  - Dragonborn
+    - 1, 2, and 3 cast _plane shift_ to bailed out
+  - Kal
+    - Johna crit smote Levistus for 134 damage, he melted away as the sword sliced through a seal that was holding Levistus away, he laughed as he melted saying we did exactly what the real Levistus wanted
+    - javelin crit
+    - Frenzy crit
+  - Chase
+    - Waver killed gith
+    - Chase killed warlock 1, hit and stunned warlock 2, hit warlock 3 who saved stun, Feline Agility ran at lich
+  - Warlocks
+    - 3 cast _plane shift_
+  - Dire lich
+    - cast _blight_ on Chase, Serys cast _counterspell_ at 8th level to negate
+    - Isari trying to convince the lich to flee
+  - Serys
+    - cast _wish_ to make the lich "hail and alive and healthy again, free of your phylactery", casting _reincarnate_
+    - lich reincarnated into an archmage
+  - Veil
+    - moved _hunter's mark_ to archmage and hit with magic bowstring
+  - Isari
+    - cast _misty step_ to teleport behind the mage and held a blade to his neck, told him to work with us instead of against us, Persuasion 35
+  - Relkul deferred to Isari
+  - Kal readied an attack
+  - Chase grappled the stunned warlock and held him up to the mage
+  - Warlock
+    - 3 _plane shift_, Serys cast _counterspell_ and succeeded on roll
+  - Archmage
+    - cast _time stop_
+    - cast _globe of invulnerability_, _mind blank_, _fire shield_, _mage armor_, then upcast _lightning bolt_ on warlock who failed save for lightning damage
+  - party bypassed round to give the mage another shot at the warlock
+  - Archmage cast _cone of cold_ on warlock who saved for 12 cold damage
+  - Serys cast _finger of death_ on warlock, killed and comes back as a zombie
+  - Archmage cast _teleport_ to escape
+  - Serylacrum cast _wish_: "I wish that the teleportation spell that just occurred was reversed with the exception of all the user's clothing and items"
+- tied up the mage
+
+### 2024-08-02
+- one-shot to playtest new Isari build (Warlock 13 Bard 4)
+- she practically solo'd an ancient amethyst dragon
+
+### 2024-09-05
+- mid-session, party was allowed to optionally switch classes, subclasses, and spells to PHB2024 versions
+  - Chase
+    - changed monk and ranger classes and Beast Master subclass to PHB2024 versions
+    - updated ranger spells to new versions, additionally prepared _cure wounds_ and _ensnaring strike_
+    - switched Mobile feat to Speedy
+    - Deft Explorer: Infernal and Abyssal languages, Expertise in Survival
+
+### 2024-09-21
+- Levistus simulacrum used our teleportation circle so this is now an ongoing threat
+- Serys had a simulacrum cast wish to cast glyph of warding holding magic circle, set to activate when a hostile creature uses our teleportation circle
+- called R&D: amulet of the planes tech is still imperfect (now bodies are misting but they go where they want at least!), we told them we'll collect the amulet if they don't get it working soon
+- call from dwarf to Isari: I traded my guitar and music sheet for my memories
+  - Isari: can you tell me anything about this party? Where they went? Who they are? And still teleport back to us?
+  - dwarf: I can teleport to you. The party that has the materials now is a magus dragon. She lives on a mountaintop with some wizards.
+  - Isari: then get over here and tell us as much about them as you can. I swear to god, if you—
+- Isari cast sending to dwarf: are you coming or what?
+  - dwarf: working on restoring my people's memories, will be a few days
+- goals:
+  - save Veil's father from the Feywild
+  - retrieve artifact from the Feywild
+  - kill-stab Levistus
+- ship sailed over a fairy ring, hearts feel warm and taste of sugar in the air, and we've teleported elsewhere
+  - amber sea surrounded by swamps
+  - ship ran aground
+- found a fairy named Puck trapped by a tiger lily, set it free and they agreed to take us to someone powerful in exchange, that we might get back home
+- Veil has a guidebook with lessons from the Feywild
+- Chase caught a flydragon (fly-sized dragon) but let the go when they said they needed to go feed their family
+- Puck brought us to Kevin, the Archfey of Vibes who can read our vibes and desires
+  - Relkul's armor relic is owned by a hag coven
+  - gauntlet of ogre strength is in the Feywild too, someone named Ronald has them, he eats frustration
+  - Veil's father's made many deals with Kevin and is studying the wilds currently, his open deals with Kevin keep him from going home
+    - for him, only a month has passed
+- Kevin will teleport Veil's father back to act as a guide in exchange for a happy memory or a favor
+  - Veil giving his memory of when his father first taught him how to use a bow
+  - this will clear one of dad's favors
+- dad's name is Shadow That Hides
+- Isari gave a memory of her, Chase, and Odalis sailing together in their early pirate careers in exchange for a watch that keeps us in sync with the Soul Moon as long as we check it once a day
+- Chase and Kal wondered if Kevin brought us here, which would give us leverage to demand reciprocity when trying to get back home after collecting the relic and gauntlets
+- while resting in the mansion, Isari cast ceremony on Kal and Relkul to marry them 😊
+- Serys granting wishes to the party
+  - Kal wished for the effects of the Wedding rite to be permanent
+  - Isari wished to be a more capable combatant, switched to warlock 13 bard 4
+- we fed Ronald with frustration while trying to pick the lock on his magical chest, he gave Kal the gauntlets of ogre power (KAL STRENGTH 29 LET'S GOOOOO)
+
+### 2024-10-05
+- walking toward the hags
+- feasted on mushy fruits
+- Waver killed a bulldograt and ate it
+- Waver took Serys' next _wish_ and got a laser pointer Chase can use
+- dwarf tried to teleport to us but couldn't since we're in the Feywild
+  - Isari said we'd contact him when we're back on the Soul Moon
+- Serys' simulacrum tried to get us to wish for her to become a real person, but instead Isari wished for a simulacrum of Waver
+  - Waver simulacrum appeared, has a dead-eyed stare but generally seems friendly and shares the features of Waver
+  - had a good laser pointer session
+- Isari bonded with Kal over their upbringing
+- Chase named the simulacrum Wavering Logic of the Land of Fey (still Waver for short)
+- hags speaking to us through ravens
+  - Kal grabbed a chicken hut, the hags say it's a child of Baba Yaga's hut
+  - call them the Nevermore Coven
+  - they agreed to let us meet in person if we promise to not aggress against them before they do against us, we also agreed
+- 2Waver dissolved into dust in the night
+- Chase wished for Waver to have legendary resistance
+- discussed the hags' desired deal for the armor
+  - they want us to bring Cadaver Collector ("Cece") to the Hells intact within one week or else the armor is teleported back to them
+  - we don't love this deal so Serys told Puck to attack them to kick things off, he caused one hag to run into the corner in confusion
+- next session will start with HAG FIGHT
+
+### 2024-11-02
+- HAG FIGHT
+  - Veil (27)
+    - ran up to center row of enemies and cast piercing arrow at cranium rat, raven, and annis hag (killed raven), misty stepped back to party
+  - Isari (26)
+    - boots of haste, shatter killed another raven, hit annis hag and subtracted 11 from her next saving throw, action surge attack with ice devil spear hit annis hag again and slowed her
+  - Chase + Waver (23)
+    - Waver failed wisdom save and focused fire on blink dogs, killed one and ran toward another
+    - Chase stunned annis hag and hit second hag
+  - Serys (21)
+    - steel wind strike wiped out the blink dogs and killed annis hag
+  - green hag
+    - bestow curse (coven spells intact even with dead coven member) but counterspelled
+  - bheur hag
+    - ice storm on Kal, Chase, and Relkul, all saved for half (none for Chase with Evasion)
+    - ran to back rooms, Waver missed grapple opportunity attack
+  - Relkul (17)
+    - laid into green hag and killed her
+  - Kal
+    - raged and frenzied, ran after the bheur hag, sees a demon Frankenstein in the next room, hammer of thunderbolts knocked hag prone
+  - cadaver collector
+    - walked into Relkul's range, reaction attack hit, paralyzed Waver (Relkul saved)
+  - Puck
+    - cast sleep, cadaver collector auto-saved and cranium rat swarm saved
+  - cranium rats
+    - confusion on Isari, failed save
+    - commanded Veil to flee
+    - commanded Relkul to flee
+  - Veil
+    - feed, got bit in opportunity attack
+  - Isari
+    - confusion burned turn
+  - Chase
+    - wailed on cranium rat swarm to drop concentration on Isari's confusion, Waver still paralyzed
+  - Serys
+    - dominated cadaver collector, checked out demon corpse
+  - bheur hag
+    - wall of ice but counterspelled by Serys
+    - ran into back room, Kal hit with opportunity attack and smacked down again
+  - Relkul
+    - crit and killed cranium rats
+  - Kal
+    - crit hag
+  - cadaver collector wandered about
+  - Puck in hiding
+  - cranium rat swarms
+    - missed Isari (too low to cast)
+    - failed to command Puck
+  - Veil
+    - hit cranium rats a few times
+  - Isari
+    - killed cranium rats, borrowed Serys' steel wind strike
+  - Chase
+    killed last cranium rats
+- Puck released the magic armor from the ceiling
+- hut search, Relkul investigation 42: found broom with note on how to make it fly, varnished eyeball, 10 jewels worth 100 gp each, book of how to make a stitched devil, book of rizz (gave to Isari)
+- hag search, Chase investigation 20: component pouches, bheur hag's graystaff (gave to Serys), 300 gp
+- Chase studied the stitched devil guide and learned that it would obey us if we completed the ritual to awaken it
+  - party was mixed but Isari suggested holding onto the body for now, so Chase put it in the bag of holding
+  - Relkul added "and Holds the Bag of Holding" to Chase's full name
+- Isari discovered through her friendship bond to Serys that she turned into a dragon using her last wish
+- Veil got a fey boon for completing the quest!
+- advanced to 18th level!
+
+## 18th-level
+
+### 2025-01-11
+
+- one week's travel to Wizard Town
+- group of robe-wearing folk
+  - Chase borrowed one of Serys' robes to fit in
+- said they were expecting us, the dwarf called ahead
+- flew up to the magus dragon lair on Serys' back
+- magus dragon is named Lady Margaret
+- told us a story of the events that led to the splitting of the world
+  - the world and multiverse used to be one plane divided into realms
+  - Asmodeus found pleasure in torturing his jester with death and resurrection
+  - Jimmy Gold suffered this for some time before tiring of this loop
+  - he tried to make a pact with Asmodeus' other tortured servants to share a portion of their life force through a spell of his creation
+  - they betrayed him, causing him to give all of his life force in sacrifice for his spell
+  - erected the barriers between planes
+  - Dworb Jr. and Lady Margaret have been researching the spell to recreate it
+  - rings made from the bard's guitar are used to share life force for the spell
+- gave us the sheet music, rings, and guitar
+- spell has a 2 minute casting time
+- unknown if the spell will do what we expect and split our life force as there's no way to test it, so it's a risk
+- Lady Margaret offered the use of her ballroom for our end of the world party, we agreed
+- the party convinced Chase to pare down their invite list
+  - they started tearing off sections of name rejects, a seagull tried to steal it, and Veil killed it to reveal it was an imp trying to gather intel
+- stained glass depiction of the original fiendish incursion
+  - outlines of the original heroes with their relics on their persons, fighting demons back through a portal
+  - demons and devils joined by a white dragon and a kraken, with Levistus through the portal already
+- Chase asked that the mages move the ballroom to an extradimensional space to secure the space, they can do it with a ten-person ritual
+- Isari and Kal shopping for supplies for the final fight
+  - 5 holy water flasks per party member (can imbue a weapon with holy damage for three hits, or use it as a water source for Create Water)
+  - tuning fork for Stygia and Soul Moon
+  - spell materials
+  - buncha potions
+- Chase returned to the ship to reach out to Arrendy, scrying orb has a message from Lady BlackEyes
+  - Levistus broke out of his ice and he's on the Material Plane
+  - called back for info
+  - navy amassing fleets in three locations: one not far from Skull Island, one by Mead's base, smallest is in an area with no known island (1 week's journey away)
+  - pirates are sending large fleets to Skull Island and Mead's base, I said we'd check out the smaller fleet
+- call R&D
+  - tech is ready
+  - it's a portal ring that causes stabby pain but otherwise can open a gate between two planes of existence
+  - ring doesn't travel through the portal with you (so someone needs to stay back to operate it)
+  - they sent the ring to us
+- Chase summoned the party back to the ship for next steps
+- Kal helped rig up the portal ring
+- Serys scried on Levistus
+  - with Veil's drawing + Chase's naval uniform, Levistus failed save
+  - dumptruck ass
+  - they're distracting the pirates with the other two groups while making their main attack with their small fleet
+  - includes an ancient white dragon, several demons, some large shadow in the ocean beneath the ships
+- current game plan
+  - set sail toward coordinates of Levistus' ship
+  - Serys wish-cast Simulacrum to replicate our crew to act as a diversion and to operate the ship and portal ring
+  - sail normally to Levistus
+  - Serys distracts white dragon
+  - rest of party teleports inside Levistus' ship and wreck shit: Relkul floods the hull to either take out the crew and ship or occupy the dragon holding it afloat
+
+### 2025-02-05
+
+- party advanced to 20th level between sessions to prep for the final fight!
+
+## 20th-level
