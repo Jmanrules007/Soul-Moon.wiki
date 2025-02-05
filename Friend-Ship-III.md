@@ -1,5 +1,3 @@
-# Friend Ship III
-
 ## 3rd-level
 
 ### 2020-01-20 -  (PBP - Nunyabithnus Island Surface)
