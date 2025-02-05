@@ -1,5 +1,1 @@
-Welcome to the wiki for The Soul Moon!
-
-## Session notes
-
-- [Friend Ship III](Friend Ship III/)
+Welcome to the wiki for The Soul Moon! Session notes for each adventuring party can be found in the sidebar.
