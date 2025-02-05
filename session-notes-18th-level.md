@@ -55,3 +55,7 @@
   - sail normally to Levistus
   - Serys distracts white dragon
   - rest of party teleports inside Levistus' ship and wreck shit: Relkul floods the hull to either take out the crew and ship or occupy the dragon holding it afloat
+
+## 2025-02-05
+
+- party advanced to 20th level between sessions to prep for the final fight!
