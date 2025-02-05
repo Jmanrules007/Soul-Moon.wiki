@@ -6,13 +6,13 @@
 > This is a recounting of the early days when we were running play-by-post and weren't taking notes!
 
 - First session
- - We arrive on the beach of the starting island, unnamed at the time (note: now known as "Nunyabithnus" | note: LINK). We recall our invitation to meet the Pirate Lord Mead (note: LINK).
+ - We arrive on the beach of the starting island, unnamed at the time but later known as "[Nunyabithnus](https://github.com/Jmanrules007/Soul-Moon/blob/main/regions/nunyabithnus.md)". We recall our invitation to meet the Pirate Lord Mead:
    - We met each other and Mead at a banquet of which we and one of his retainers were the only guests. He acknowledged the small names we'd made for ourselves and hired us to retrieve a magical item (note: LINK) from the within the ruins of temple on a completely untouched island.
-     - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
+   - He added a condition that success would allow us to join as part of his crew, and failure would cause us to be hunted by his Armada.
 - The party is accosted by Goblins set up on an extremely rickety 7ft tall watchtower.
   - The Goblins are shouting. The Goblins are shouting in French. The Goblins are French. Chase casts Silence to silence the Goblins. Good
     - We quickly dispatch of the goblins with no issues, Odalis decapitates the final one. Chase loots a ram alarm horn from them, and Odalis finds a map of the island with several x's on it under a hatch in the tower
-    - Chase passes the horn to Isari and says "“I figured if anyone could make a tune come out of that thing, it’d be our troubadour”, and so starts the Chasari back-and-forth
+    - Chase passes the horn to Isari and says "I figured if anyone could make a tune come out of that thing, it’d be our troubadour", and so starts the Chasari back-and-forth
 - We're going to follow the X's to see if there's more treasure!
   - Chase is excited! "On The Trail We Blaze" is inexplicably playing in the background
 - We found smoke and murmuring voices at the first X. The party, sans Isari, decide to start being stealthy. Isari supposedly didn't hear this decision and started playing her lute, like a dumbass (note written by Tea)
@@ -3487,7 +3487,7 @@
 - ended up joining the devils pretending to be imps
 
 ### 2024-04-12
-- Three weeks travel to Nunyabizniss (starting island)
+- Three weeks travel to Nunyabithnus (starting island)
 - Arrived in port town after 1 week
 - _Teleportation circle_ status (as of Sran 14 983): 347/365
 - Serys looking for magic shop
@@ -3500,7 +3500,7 @@
   - suggested it could be an angel or a dragon, likely something good-aligned
   - They'd know a lot about the Soul Moon because they can watch over it and see anywhere on our plane at any time, but they're generally uninterested in our problems
   - Someone more experienced can help but Nirin's master is currently away on travel
-- 2 more weeks of travel to Nunyabizniss
+- 2 more weeks of travel to Nunyabithnus
 - Isari talking to Serys
   - Learned that she's died many times in other timelines
   - Serys gave her a spell scroll of _contingency_
@@ -3538,7 +3538,7 @@
 - Pirate lords told Isari to rendezvous with a tabaxi agent named Veil
 - Extraplanar entity research: being is likely an astral dragon
 - _Teleportation circle_ status (as of Sran 28 983): 361/365
-- Nunyabizniss Island
+- Nunyabithnus Island
   - Goblins wiped each other out
 - Chase cast _find greater steed_ and channeled the magic into Waver, making him into the greater steed with all its benefits (celestial, INT 6, understands Common, Chase can communicate telepathically within 1 mile)
 - Barely passed on stealth
@@ -3700,7 +3700,7 @@
 - Serys creating a simulacrum of Isari to help with future _wish_ casting experimentation (we could beta test riskier wishes on snow clones)
 - Isari cast _sending_ to the captains of the battalion vessels under our command: "are any of you warriors? Can any of you speak Undercommon? We need someone to come clear a bunch of mind flayers from Underdark."
   - One crew responds as able to assist
-  - Isari ordered two ships to Nunyabizniss to start an assault on the mind flayers, left the other three to protect our families
+  - Isari ordered two ships to Nunyabithnus to start an assault on the mind flayers, left the other three to protect our families
 - The four drow refugees we rescued are the only people left in the village
 - Refugees would rather stay in their towns than go to the surface, but Isari intimidated them with a 29
 - Current date as we leave the Underdark: 2 Nax 983
