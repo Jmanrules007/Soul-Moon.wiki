@@ -4026,5 +4026,7 @@
 ### 2025-02-05
 
 - party advanced to 20th level between sessions to prep for the final fight!
+  - Chase: Monk 16 Ranger 4
+    - Ability Score Improvement: Boon of Combat Prowess (WIS +1)
 
 ## 20th-level
