@@ -4023,10 +4023,14 @@
   - Serys distracts white dragon
   - rest of party teleports inside Levistus' ship and wreck shit: Relkul floods the hull to either take out the crew and ship or occupy the dragon holding it afloat
 
+## 20th-level
+
 ### 2025-02-05
 
 - party advanced to 20th level between sessions to prep for the final fight!
   - Chase: Monk 16 Ranger 4
     - Ability Score Improvement: Boon of Combat Prowess (WIS +1)
 
-## 20th-level
+### 2025-02-08
+
+- 
