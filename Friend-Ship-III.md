@@ -4033,4 +4033,4 @@
 
 ### 2025-02-08
 
-- 
+- Levistus brought the fight to us! Combat progresses steadily, will continue with part 2 in next session
