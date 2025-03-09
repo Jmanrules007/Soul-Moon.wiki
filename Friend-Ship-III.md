@@ -4034,3 +4034,13 @@
 ### 2025-02-08
 
 - Levistus brought the fight to us! Combat progresses steadily, will continue with part 2 in next session
+
+### 2025-03-08
+
+- LEVISTUS FIGHT CONTINUED
+  - party killed the ancient white dragon, Levistus started hovering on the metal plate for a fly speed
+  - Serys cast Heat Metal to distract Levistus, turns out this also disabled his regeneration
+  - Kal rolled three crits and killed Levistus!
+- headed back toward the mage island
+- Lady BlackEyes called (she lost an eye in their fight), said she would send a bard to help cast the spell separating the planes, they'd teleport to our ship tomorrow
+- post-fight RP postponed for technical issues
