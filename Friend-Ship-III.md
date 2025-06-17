@@ -4043,4 +4043,4 @@
   - Kal rolled three crits and killed Levistus!
 - headed back toward the mage island
 - Lady BlackEyes called (she lost an eye in their fight), said she would send a bard to help cast the spell separating the planes, they'd teleport to our ship tomorrow
-- post-fight RP postponed for technical issues
+- we saved the world!
